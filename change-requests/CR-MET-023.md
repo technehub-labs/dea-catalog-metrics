@@ -5,6 +5,7 @@
 | Status | Proposed (this document) |
 | Target repository | `technehub-labs/dea-catalog-metrics` |
 | Author | Emmanuel A. Otchere |
+| **Reviewer** | Emmanuel A. Otchere |
 | Date | 2026-11-06 |
 | Depends on | CR-MET-009 (catalog establishment); CR-MET-014 (description field); CR-MET-015 (field dimensions); CR-MET-016 (seed-scale pipeline rules) |
 | Blocks | none |

@@ -5,6 +5,7 @@
 | Status | Proposed (this document) |
 | Target repository | `technehub-labs/dea-catalog-metrics` |
 | Author | Emmanuel A. Otchere |
+| **Reviewer** | Emmanuel A. Otchere |
 | Date | 2026-10-25 |
 | Depends on | CR-MET-009 (catalog establishment); CR-MET-014 (description field, PR #6) |
 | Blocks | none |

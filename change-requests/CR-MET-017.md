@@ -5,6 +5,7 @@
 | Status | Proposed (this document) |
 | Target repository | `technehub-labs/dea-catalog-metrics` |
 | Author | Emmanuel A. Otchere |
+| **Reviewer** | Emmanuel A. Otchere |
 | Date | 2026-10-26 |
 | Depends on | CR-MET-015 (field dimensions, alias registry); CR-MET-016 (seed ingestion) |
 | Blocks | the unit-entity slice in dea-metamodel (Q20), which admits the canonical names |

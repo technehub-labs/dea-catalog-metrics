@@ -5,6 +5,7 @@
 | Status | Proposed (this document) |
 | Target repository | `technehub-labs/dea-catalog-metrics` |
 | Author | Emmanuel A. Otchere |
+| **Reviewer** | Emmanuel A. Otchere |
 | Date | 2026-10-18 |
 | Depends on | CR-MET-001 (merged 2c445e4); CR-MET-002 (merged 84f10f4); CR-MET-005 (merged 9fdf356); CR-MET-007 (merged c319ea5); CR-MET-008 (merged 1fa04ef) |
 | Blocks | CR-MET-010 (governance on Metric/Measurement); CR-MET-011 (calculation lineage on the catalog); CR-MET-012 (analytics on the catalog); CR-MET-013 (programme closure) |

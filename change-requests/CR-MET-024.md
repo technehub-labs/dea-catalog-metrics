@@ -5,6 +5,7 @@
 | Status | Proposed (this document) |
 | Target repository | `technehub-labs/dea-catalog-metrics` |
 | Author | Emmanuel A. Otchere |
+| **Reviewer** | Emmanuel A. Otchere |
 | Date | 2026-11-08 |
 | Depends on | CR-MET-009 (catalog establishment); CR-MET-016 (seed-scale pipeline rules); CR-MET-018 (domain and sector reconciliation input, which rules the ECF mapping deliberately unresolved); CR-MET-021 (whose `external_references` enrichment ruling R6 preserves) |
 | Blocks | future seed tranches (CR-MET-020 plan) are harder to review on a truncated directory; future cross-catalog consumers that resolve records by path |
