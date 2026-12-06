@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sustainability Target Attainment** (ST
 - **Name:** Sustainability Target Attainment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STA
 
 ## 2. Definition

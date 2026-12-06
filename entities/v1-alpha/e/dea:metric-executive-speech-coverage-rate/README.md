@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Executive Speech Coverage Rate** (ESCR
 - **Name:** Executive Speech Coverage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESCR-C
 
 ## 2. Definition

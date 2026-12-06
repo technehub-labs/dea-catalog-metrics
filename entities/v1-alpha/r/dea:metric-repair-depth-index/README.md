@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Repair Depth Index** (RDI-RM) in the O
 - **Name:** Repair Depth Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDI-RM
 
 ## 2. Definition

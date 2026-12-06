@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Database Availability** (DBAVL) in the
 - **Name:** Database Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DBAVL
 
 ## 2. Definition

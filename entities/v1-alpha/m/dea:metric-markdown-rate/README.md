@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Markdown Rate** (MDR) in the OpenDEAM 
 - **Name:** Markdown Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDR
 
 ## 2. Definition

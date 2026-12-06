@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Denial Overturn Rate** (DOR) in the Op
 - **Name:** Denial Overturn Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DOR
 
 ## 2. Definition

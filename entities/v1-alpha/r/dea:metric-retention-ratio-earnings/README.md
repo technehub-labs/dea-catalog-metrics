@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Retention Ratio (Earnings)** (RRE) in 
 - **Name:** Retention Ratio (Earnings)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sales Efficiency Ratio (Deep Dive)** (
 - **Name:** Sales Efficiency Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SERD
 
 ## 2. Definition

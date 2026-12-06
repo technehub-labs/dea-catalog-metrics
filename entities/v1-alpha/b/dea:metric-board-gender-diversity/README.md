@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Board Gender Diversity** (BGD) in the 
 - **Name:** Board Gender Diversity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BGD
 
 ## 2. Definition

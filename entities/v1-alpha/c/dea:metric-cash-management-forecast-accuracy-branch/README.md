@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cash Management Forecast Accuracy (Bra
 - **Name:** Cash Management Forecast Accuracy (Branch)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CMFA
 
 ## 2. Definition

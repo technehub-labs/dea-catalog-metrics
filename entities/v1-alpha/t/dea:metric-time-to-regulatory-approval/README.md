@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Regulatory Approval** (TTRA) i
 - **Name:** Time to Regulatory Approval
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTRA
 
 ## 2. Definition

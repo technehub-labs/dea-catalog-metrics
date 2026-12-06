@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Test Point Success Rate (Aerospace)** 
 - **Name:** Test Point Success Rate (Aerospace)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPSA
 
 ## 2. Definition

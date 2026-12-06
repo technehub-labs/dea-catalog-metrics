@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Workforce Diversity Representation by 
 - **Name:** Workforce Diversity Representation by Level
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WDRL
 
 ## 2. Definition

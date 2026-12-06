@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ad Impressions Delivered** (AID) in th
 - **Name:** Ad Impressions Delivered
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AID
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Device Upgrade Conversion Rate** (DUCR
 - **Name:** Device Upgrade Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DUCR
 
 ## 2. Definition

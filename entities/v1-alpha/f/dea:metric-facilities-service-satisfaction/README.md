@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Facilities Service Satisfaction** (FSS
 - **Name:** Facilities Service Satisfaction
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSS
 
 ## 2. Definition

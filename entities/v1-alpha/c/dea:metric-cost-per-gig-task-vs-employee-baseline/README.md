@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Gig Task vs Employee Baseline
 - **Name:** Cost per Gig Task vs Employee Baseline
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PGC
 
 ## 2. Definition

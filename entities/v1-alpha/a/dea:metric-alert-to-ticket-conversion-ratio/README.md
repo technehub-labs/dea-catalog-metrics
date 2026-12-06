@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alert-to-Ticket Conversion Ratio** (AT
 - **Name:** Alert-to-Ticket Conversion Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATTR
 
 ## 2. Definition

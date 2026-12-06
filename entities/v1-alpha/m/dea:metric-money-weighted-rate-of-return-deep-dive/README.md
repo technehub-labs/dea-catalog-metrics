@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Money-Weighted Rate of Return (Deep Di
 - **Name:** Money-Weighted Rate of Return (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MWRR-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CSPM Finding Recurrence Rate** (CFRR-C
 - **Name:** CSPM Finding Recurrence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFRR-CS
 
 ## 2. Definition

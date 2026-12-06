@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Return on Capital Employed** (ROCE) in
 - **Name:** Return on Capital Employed
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ROCE
 
 ## 2. Definition

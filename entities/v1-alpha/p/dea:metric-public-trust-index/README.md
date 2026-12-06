@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Public Trust Index** (PTI) in the Open
 - **Name:** Public Trust Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTI
 
 ## 2. Definition

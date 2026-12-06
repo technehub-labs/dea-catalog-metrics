@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loan-to-Value Ratio (Deep Dive)** (LTV
 - **Name:** Loan-to-Value Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LTVDD
 
 ## 2. Definition

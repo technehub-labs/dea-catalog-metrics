@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reinsurance Recovery Timeliness** (RRT
 - **Name:** Reinsurance Recovery Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRT-I
 
 ## 2. Definition

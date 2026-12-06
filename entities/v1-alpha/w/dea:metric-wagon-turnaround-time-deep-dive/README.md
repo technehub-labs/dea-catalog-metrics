@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Wagon Turnaround Time (Deep Dive)** (W
 - **Name:** Wagon Turnaround Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WTT-D
 
 ## 2. Definition

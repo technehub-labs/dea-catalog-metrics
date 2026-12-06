@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost Savings from Improvement Projects
 - **Name:** Cost Savings from Improvement Projects
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSIP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Application Response Time** (ART2) in 
 - **Name:** Application Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ART2
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Breach of QoS Policy Count** (BQPC) in
 - **Name:** Breach of QoS Policy Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BQPC
 
 ## 2. Definition

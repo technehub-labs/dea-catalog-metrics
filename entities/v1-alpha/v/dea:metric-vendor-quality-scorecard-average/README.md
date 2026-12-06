@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Quality Scorecard Average** (VQ
 - **Name:** Vendor Quality Scorecard Average
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VQSA
 
 ## 2. Definition

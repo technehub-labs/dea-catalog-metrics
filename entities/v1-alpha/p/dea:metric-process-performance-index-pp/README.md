@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Performance Index (Pp)** (PPS)
 - **Name:** Process Performance Index (Pp)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPS
 
 ## 2. Definition

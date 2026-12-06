@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Match Rule Recall** (MRR-MD) in the Op
 - **Name:** Match Rule Recall
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRR-MD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CI Pipeline Success Rate** (CIPSR) in 
 - **Name:** CI Pipeline Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIPSR
 
 ## 2. Definition

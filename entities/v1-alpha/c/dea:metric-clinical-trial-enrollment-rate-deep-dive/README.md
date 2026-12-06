@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Clinical Trial Enrollment Rate (Deep D
 - **Name:** Clinical Trial Enrollment Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTER
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Governance Council Cadence Compli
 - **Name:** Data Governance Council Cadence Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DGCC
 
 ## 2. Definition

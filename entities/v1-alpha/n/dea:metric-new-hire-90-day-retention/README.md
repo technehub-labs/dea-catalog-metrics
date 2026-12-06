@@ -8,7 +8,7 @@ Candidate Performance Metric record for **New Hire 90-Day Retention** (NH90) in 
 - **Name:** New Hire 90-Day Retention
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NH90
 
 ## 2. Definition

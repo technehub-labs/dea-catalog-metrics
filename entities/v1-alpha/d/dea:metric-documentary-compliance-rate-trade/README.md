@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Documentary Compliance Rate (Trade)** 
 - **Name:** Documentary Compliance Rate (Trade)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCRT
 
 ## 2. Definition

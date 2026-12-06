@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Claim File Audit Pass Rate** (CFAP) in
 - **Name:** Claim File Audit Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFAP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Onboarding Time for New Developer** (O
 - **Name:** Onboarding Time for New Developer
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTND
 
 ## 2. Definition

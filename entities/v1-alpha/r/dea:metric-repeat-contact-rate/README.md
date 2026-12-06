@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Repeat Contact Rate** (RCR-CC) in the 
 - **Name:** Repeat Contact Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCR-CC
 
 ## 2. Definition

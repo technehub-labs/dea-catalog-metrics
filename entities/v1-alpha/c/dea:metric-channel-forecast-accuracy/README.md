@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Channel Forecast Accuracy** (CFA-CD) i
 - **Name:** Channel Forecast Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFA-CD
 
 ## 2. Definition

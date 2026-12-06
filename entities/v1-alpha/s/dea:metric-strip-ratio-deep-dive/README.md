@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strip Ratio (Deep Dive)** (SR-D) in th
 - **Name:** Strip Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SR-D
 
 ## 2. Definition

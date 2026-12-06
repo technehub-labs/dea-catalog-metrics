@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patient Falls per 1,000 Patient Days**
 - **Name:** Patient Falls per 1,000 Patient Days
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PF1K
 
 ## 2. Definition

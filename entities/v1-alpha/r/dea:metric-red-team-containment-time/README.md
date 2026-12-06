@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Red Team Containment Time** (RTCT) in 
 - **Name:** Red Team Containment Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTCT
 
 ## 2. Definition

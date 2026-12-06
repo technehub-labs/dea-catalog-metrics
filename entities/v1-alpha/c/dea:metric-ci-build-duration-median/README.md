@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CI Build Duration - Median** (CIBDM) i
 - **Name:** CI Build Duration - Median
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIBDM
 
 ## 2. Definition

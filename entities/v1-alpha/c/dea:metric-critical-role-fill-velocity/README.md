@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Role Fill Velocity** (CRFV) i
 - **Name:** Critical Role Fill Velocity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRFV
 
 ## 2. Definition

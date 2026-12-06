@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Aircraft Utilization - Block Hours per
 - **Name:** Aircraft Utilization - Block Hours per Day (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AUHD-D
 
 ## 2. Definition

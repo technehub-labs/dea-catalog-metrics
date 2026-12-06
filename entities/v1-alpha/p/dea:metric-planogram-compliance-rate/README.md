@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Planogram Compliance Rate** (PGCR) in 
 - **Name:** Planogram Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PGCR
 
 ## 2. Definition

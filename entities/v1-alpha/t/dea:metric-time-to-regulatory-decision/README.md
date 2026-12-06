@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Regulatory Decision** (TTRD) i
 - **Name:** Time to Regulatory Decision
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTRD
 
 ## 2. Definition

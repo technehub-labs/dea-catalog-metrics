@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Placement Retention at 90 Days** (PR90
 - **Name:** Placement Retention at 90 Days
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PR90
 
 ## 2. Definition

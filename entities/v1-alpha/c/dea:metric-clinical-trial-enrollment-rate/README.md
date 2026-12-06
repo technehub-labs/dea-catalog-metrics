@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Clinical Trial Enrollment Rate** (CTER
 - **Name:** Clinical Trial Enrollment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTER
 
 ## 2. Definition

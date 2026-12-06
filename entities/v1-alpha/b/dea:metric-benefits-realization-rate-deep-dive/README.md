@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Benefits Realization Rate (Deep Dive)*
 - **Name:** Benefits Realization Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRR-D
 
 ## 2. Definition

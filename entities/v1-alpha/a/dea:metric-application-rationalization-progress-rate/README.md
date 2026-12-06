@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Application Rationalization Progress R
 - **Name:** Application Rationalization Progress Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARRP-ITFM
 
 ## 2. Definition

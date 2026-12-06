@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Schedule Integrity Rate** (SIR-AT) in 
 - **Name:** Schedule Integrity Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIR-AT
 
 ## 2. Definition

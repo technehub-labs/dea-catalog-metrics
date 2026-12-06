@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Backhaul Link Utilization Peak** (BLUP
 - **Name:** Backhaul Link Utilization Peak
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BLUP
 
 ## 2. Definition

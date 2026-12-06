@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Life Extension Achievement** (AL
 - **Name:** Asset Life Extension Achievement
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ALEA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Executive Threat Briefing Cadence** (E
 - **Name:** Executive Threat Briefing Cadence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ETBC
 
 ## 2. Definition

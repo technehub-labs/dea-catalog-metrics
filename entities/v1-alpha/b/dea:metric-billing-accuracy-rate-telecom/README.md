@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Billing Accuracy Rate (Telecom)** (BAR
 - **Name:** Billing Accuracy Rate (Telecom)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BART
 
 ## 2. Definition

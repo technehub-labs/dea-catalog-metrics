@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Workforce Plan Accuracy** (WPA-WF) in 
 - **Name:** Workforce Plan Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WPA-WF
 
 ## 2. Definition

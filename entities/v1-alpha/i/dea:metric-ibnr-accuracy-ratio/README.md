@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IBNR Accuracy Ratio** (IBNR-AR) in the
 - **Name:** IBNR Accuracy Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IBNR-AR
 
 ## 2. Definition

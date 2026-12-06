@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Piotroski F-Score** (PIOF) in the Open
 - **Name:** Piotroski F-Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIOF
 
 ## 2. Definition

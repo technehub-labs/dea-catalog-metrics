@@ -8,7 +8,7 @@ Candidate Performance Metric record for **SOC Analyst Utilization Rate** (SAUR-S
 - **Name:** SOC Analyst Utilization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAUR-SOC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Automation Ratio** (AUTO) in the OpenD
 - **Name:** Automation Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AUTO
 
 ## 2. Definition

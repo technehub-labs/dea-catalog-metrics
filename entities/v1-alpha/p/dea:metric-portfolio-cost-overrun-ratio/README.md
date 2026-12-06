@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Cost Overrun Ratio** (PCOR-P
 - **Name:** Portfolio Cost Overrun Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCOR-PPM
 
 ## 2. Definition

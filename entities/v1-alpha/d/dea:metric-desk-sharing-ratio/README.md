@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Desk Sharing Ratio** (DSR) in the Open
 - **Name:** Desk Sharing Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSR
 
 ## 2. Definition

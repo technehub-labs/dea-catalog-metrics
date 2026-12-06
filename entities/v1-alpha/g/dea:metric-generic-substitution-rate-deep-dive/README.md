@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Generic Substitution Rate (Deep Dive)*
 - **Name:** Generic Substitution Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GSR-D
 
 ## 2. Definition

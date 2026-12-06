@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Production per Employee (Deep Dive)** 
 - **Name:** Production per Employee (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPE-D
 
 ## 2. Definition

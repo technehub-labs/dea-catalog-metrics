@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Abandonment Rate (Contact Center Deep 
 - **Name:** Abandonment Rate (Contact Center Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ABDD
 
 ## 2. Definition

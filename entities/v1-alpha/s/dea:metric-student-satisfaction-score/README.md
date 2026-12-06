@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Student Satisfaction Score** (SSS) in 
 - **Name:** Student Satisfaction Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSS
 
 ## 2. Definition

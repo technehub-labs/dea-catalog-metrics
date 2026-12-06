@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Upsell Conversion Rate (Hotels)** (UCR
 - **Name:** Upsell Conversion Rate (Hotels)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UCR-H
 
 ## 2. Definition

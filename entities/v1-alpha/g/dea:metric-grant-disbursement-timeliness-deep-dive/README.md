@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Grant Disbursement Timeliness (Deep Di
 - **Name:** Grant Disbursement Timeliness (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GDT
 
 ## 2. Definition

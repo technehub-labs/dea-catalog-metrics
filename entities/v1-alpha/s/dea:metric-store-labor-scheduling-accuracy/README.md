@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Store Labor Scheduling Accuracy** (SLS
 - **Name:** Store Labor Scheduling Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLSA
 
 ## 2. Definition

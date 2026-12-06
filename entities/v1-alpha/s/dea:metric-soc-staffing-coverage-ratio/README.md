@@ -8,7 +8,7 @@ Candidate Performance Metric record for **SOC Staffing Coverage Ratio** (SSCR-SO
 - **Name:** SOC Staffing Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSCR-SOC
 
 ## 2. Definition

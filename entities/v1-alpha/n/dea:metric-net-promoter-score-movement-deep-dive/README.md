@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Promoter Score Movement (Deep Dive
 - **Name:** Net Promoter Score Movement (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NPSM-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Labor Productivity (Construction)** (L
 - **Name:** Labor Productivity (Construction)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LPC
 
 ## 2. Definition

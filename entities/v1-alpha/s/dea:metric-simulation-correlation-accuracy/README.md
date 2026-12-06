@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Simulation Correlation Accuracy** (SCA
 - **Name:** Simulation Correlation Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCA
 
 ## 2. Definition

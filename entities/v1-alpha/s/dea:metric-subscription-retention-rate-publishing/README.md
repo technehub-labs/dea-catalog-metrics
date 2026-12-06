@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Subscription Retention Rate (Publishin
 - **Name:** Subscription Retention Rate (Publishing)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRR-P
 
 ## 2. Definition

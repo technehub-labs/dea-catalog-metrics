@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Installation Rework Rate (Telecom)** (
 - **Name:** Installation Rework Rate (Telecom)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRRT
 
 ## 2. Definition

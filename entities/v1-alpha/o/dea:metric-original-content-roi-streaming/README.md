@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Original Content ROI (Streaming)** (OC
 - **Name:** Original Content ROI (Streaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCR-S
 
 ## 2. Definition

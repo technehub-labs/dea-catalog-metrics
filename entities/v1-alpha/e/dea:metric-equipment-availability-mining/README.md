@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Equipment Availability (Mining)** (EA-
 - **Name:** Equipment Availability (Mining)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EA-M
 
 ## 2. Definition

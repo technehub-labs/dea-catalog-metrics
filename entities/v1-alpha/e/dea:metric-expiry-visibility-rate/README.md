@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Expiry Visibility Rate** (EVR-CL) in t
 - **Name:** Expiry Visibility Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EVR-CL
 
 ## 2. Definition

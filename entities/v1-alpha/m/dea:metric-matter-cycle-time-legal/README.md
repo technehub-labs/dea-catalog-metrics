@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Matter Cycle Time (Legal)** (MCT) in t
 - **Name:** Matter Cycle Time (Legal)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCT
 
 ## 2. Definition

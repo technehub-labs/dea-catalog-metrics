@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Threat Detection Coverage (MITRE ATT&C
 - **Name:** Threat Detection Coverage (MITRE ATT&CK)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDCA
 
 ## 2. Definition

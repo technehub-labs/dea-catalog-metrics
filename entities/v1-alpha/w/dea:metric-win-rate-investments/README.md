@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Win Rate (Investments)** (WRI) in the 
 - **Name:** Win Rate (Investments)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WRI
 
 ## 2. Definition

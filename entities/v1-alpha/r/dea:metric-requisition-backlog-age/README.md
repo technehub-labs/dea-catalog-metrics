@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Requisition Backlog Age** (RBA-TA) in 
 - **Name:** Requisition Backlog Age
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RBA-TA
 
 ## 2. Definition

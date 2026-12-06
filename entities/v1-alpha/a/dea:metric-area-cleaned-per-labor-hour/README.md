@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Area Cleaned per Labor Hour** (ACPH) i
 - **Name:** Area Cleaned per Labor Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACPH
 
 ## 2. Definition

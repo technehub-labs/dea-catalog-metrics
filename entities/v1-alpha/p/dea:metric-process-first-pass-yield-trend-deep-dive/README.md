@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process First-Pass Yield Trend (Deep D
 - **Name:** Process First-Pass Yield Trend (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPYT-D
 
 ## 2. Definition

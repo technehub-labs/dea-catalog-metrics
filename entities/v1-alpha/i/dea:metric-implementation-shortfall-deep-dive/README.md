@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Implementation Shortfall (Deep Dive)**
 - **Name:** Implementation Shortfall (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ISF-D
 
 ## 2. Definition

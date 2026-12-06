@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Time In-Full** (OTIF) in the OpenDE
 - **Name:** On-Time In-Full
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTIF
 
 ## 2. Definition

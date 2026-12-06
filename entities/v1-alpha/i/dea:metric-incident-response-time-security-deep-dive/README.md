@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Response Time (Security Deep 
 - **Name:** Incident Response Time (Security Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRT-SD
 
 ## 2. Definition

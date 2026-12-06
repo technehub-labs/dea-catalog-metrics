@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fuel per Nautical Mile (Deep Dive)** (
 - **Name:** Fuel per Nautical Mile (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPM-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Propensity Model Lift** (PML) in the O
 - **Name:** Propensity Model Lift
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PML
 
 ## 2. Definition

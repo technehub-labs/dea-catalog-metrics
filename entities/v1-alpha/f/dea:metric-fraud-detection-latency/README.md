@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fraud Detection Latency** (FDL-EF) in 
 - **Name:** Fraud Detection Latency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FDL-EF
 
 ## 2. Definition

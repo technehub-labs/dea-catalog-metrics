@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Prompt Injection Block Rate** (PIBR) i
 - **Name:** Prompt Injection Block Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIBR
 
 ## 2. Definition

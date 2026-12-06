@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lessons Learned Capture Rate (Deep Div
 - **Name:** Lessons Learned Capture Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LLCR-PM
 
 ## 2. Definition

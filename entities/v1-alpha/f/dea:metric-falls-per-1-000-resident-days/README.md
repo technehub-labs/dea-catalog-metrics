@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Falls per 1,000 Resident Days** (FPRD)
 - **Name:** Falls per 1,000 Resident Days
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPRD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost Variance - IT Budget (Deep Dive)*
 - **Name:** Cost Variance - IT Budget (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CVITB-D
 
 ## 2. Definition

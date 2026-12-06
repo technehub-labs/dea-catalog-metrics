@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rack Power Density** (RPD) in the Open
 - **Name:** Rack Power Density
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPD
 
 ## 2. Definition

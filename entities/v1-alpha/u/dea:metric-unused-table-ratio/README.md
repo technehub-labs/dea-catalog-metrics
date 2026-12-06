@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Unused Table Ratio** (UTR-DB) in the O
 - **Name:** Unused Table Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UTR-DB
 
 ## 2. Definition

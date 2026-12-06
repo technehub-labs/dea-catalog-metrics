@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Static Analysis Violation Density (Qua
 - **Name:** Static Analysis Violation Density (Quality)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAVD
 
 ## 2. Definition

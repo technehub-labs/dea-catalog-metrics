@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Safety Incidents (Chemicals)**
 - **Name:** Process Safety Incidents (Chemicals)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSIC
 
 ## 2. Definition

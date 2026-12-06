@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fatality and Serious Injury Rate** (FS
 - **Name:** Fatality and Serious Injury Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSIR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Segment NPS Delta** (CSND) in
 - **Name:** Customer Segment NPS Delta
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSND
 
 ## 2. Definition

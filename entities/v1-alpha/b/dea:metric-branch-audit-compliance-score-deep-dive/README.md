@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Branch Audit Compliance Score (Deep Di
 - **Name:** Branch Audit Compliance Score (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BACS-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **E-Discovery Collection Cycle Time** (E
 - **Name:** E-Discovery Collection Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EDCCT
 
 ## 2. Definition

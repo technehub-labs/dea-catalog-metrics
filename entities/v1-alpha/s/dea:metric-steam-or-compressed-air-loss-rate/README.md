@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Steam or Compressed Air Loss Rate** (S
 - **Name:** Steam or Compressed Air Loss Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCAL
 
 ## 2. Definition

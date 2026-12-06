@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Maturity Score (Deep Dive)** (
 - **Name:** Process Maturity Score (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMSD
 
 ## 2. Definition

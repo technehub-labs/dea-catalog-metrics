@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Undocumented API Discovery Rate** (UAD
 - **Name:** Undocumented API Discovery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UADR
 
 ## 2. Definition

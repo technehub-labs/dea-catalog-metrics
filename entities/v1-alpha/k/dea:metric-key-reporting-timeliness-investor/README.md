@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Key Reporting Timeliness (Investor)** 
 - **Name:** Key Reporting Timeliness (Investor)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KRTI
 
 ## 2. Definition

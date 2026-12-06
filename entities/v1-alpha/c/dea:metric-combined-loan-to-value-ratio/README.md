@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Combined Loan-to-Value Ratio** (CLTV) 
 - **Name:** Combined Loan-to-Value Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLTV
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Target Operating Model Realization Rat
 - **Name:** Target Operating Model Realization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TOMRR
 
 ## 2. Definition

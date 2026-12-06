@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Quality Rule Coverage** (DQRULE) 
 - **Name:** Data Quality Rule Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DQRULE
 
 ## 2. Definition

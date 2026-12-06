@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Identity Verification Pass Rate** (IVP
 - **Name:** Identity Verification Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IVPR
 
 ## 2. Definition

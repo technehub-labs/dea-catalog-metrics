@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Leak Test Pass Rate (Packaging)** (LTP
 - **Name:** Leak Test Pass Rate (Packaging)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LTPR-P
 
 ## 2. Definition

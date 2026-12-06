@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cycle Time per Shot (Injection Molding
 - **Name:** Cycle Time per Shot (Injection Molding)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTPS
 
 ## 2. Definition

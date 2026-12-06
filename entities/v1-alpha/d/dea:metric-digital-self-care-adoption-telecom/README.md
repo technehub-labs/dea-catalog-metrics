@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Self-Care Adoption (Telecom)**
 - **Name:** Digital Self-Care Adoption (Telecom)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSCA
 
 ## 2. Definition

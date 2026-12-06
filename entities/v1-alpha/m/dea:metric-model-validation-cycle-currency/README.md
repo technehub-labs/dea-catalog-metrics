@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Validation Cycle Currency** (MVC
 - **Name:** Model Validation Cycle Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MVCC
 
 ## 2. Definition

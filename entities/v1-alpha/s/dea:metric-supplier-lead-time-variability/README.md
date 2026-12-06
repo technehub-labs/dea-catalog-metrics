@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Lead Time Variability** (SLTV
 - **Name:** Supplier Lead Time Variability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLTV
 
 ## 2. Definition

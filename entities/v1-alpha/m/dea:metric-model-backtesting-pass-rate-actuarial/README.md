@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Backtesting Pass Rate (Actuarial
 - **Name:** Model Backtesting Pass Rate (Actuarial)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MBPR
 
 ## 2. Definition

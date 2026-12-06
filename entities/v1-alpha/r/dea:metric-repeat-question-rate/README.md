@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Repeat Question Rate** (RQR-KM) in the
 - **Name:** Repeat Question Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RQR-KM
 
 ## 2. Definition

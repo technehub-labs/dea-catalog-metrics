@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Complaint Resolution SLA Atta
 - **Name:** Customer Complaint Resolution SLA Attainment (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCRS-D
 
 ## 2. Definition

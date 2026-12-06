@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Drift Detection Rate** (DDR-CS) in the
 - **Name:** Drift Detection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDR-CS
 
 ## 2. Definition

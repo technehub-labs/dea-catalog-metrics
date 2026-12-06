@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Board Independence Ratio** (BIR) in th
 - **Name:** Board Independence Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BIR
 
 ## 2. Definition

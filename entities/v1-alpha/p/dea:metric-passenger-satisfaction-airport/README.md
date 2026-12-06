@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passenger Satisfaction (Airport)** (PS
 - **Name:** Passenger Satisfaction (Airport)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSA
 
 ## 2. Definition

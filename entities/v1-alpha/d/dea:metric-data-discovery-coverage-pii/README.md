@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Discovery Coverage (PII)** (PDDC)
 - **Name:** Data Discovery Coverage (PII)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDDC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IP Infringement Detection Lead Time** 
 - **Name:** IP Infringement Detection Lead Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IIDLT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Design-to-Cost Attainment** (DCA) in t
 - **Name:** Design-to-Cost Attainment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCA
 
 ## 2. Definition

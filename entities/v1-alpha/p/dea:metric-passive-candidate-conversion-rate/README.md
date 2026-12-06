@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passive Candidate Conversion Rate** (P
 - **Name:** Passive Candidate Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Founder Vesting Milestone Adherence** 
 - **Name:** Founder Vesting Milestone Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FVMA
 
 ## 2. Definition

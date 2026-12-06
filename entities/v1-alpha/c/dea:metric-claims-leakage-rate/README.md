@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Claims Leakage Rate** (CLR) in the Ope
 - **Name:** Claims Leakage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLR
 
 ## 2. Definition

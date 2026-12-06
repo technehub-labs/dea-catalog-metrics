@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mobile Feature Flag Hygiene Rate** (MF
 - **Name:** Mobile Feature Flag Hygiene Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MFFH
 
 ## 2. Definition

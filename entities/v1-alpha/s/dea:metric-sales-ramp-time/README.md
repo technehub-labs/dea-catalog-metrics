@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sales Ramp Time** (SRT) in the OpenDEA
 - **Name:** Sales Ramp Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attrition Rate in Contact Center** (CT
 - **Name:** Attrition Rate in Contact Center
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTR-AR
 
 ## 2. Definition

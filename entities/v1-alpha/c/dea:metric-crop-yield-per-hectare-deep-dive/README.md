@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crop Yield per Hectare (Deep Dive)** (
 - **Name:** Crop Yield per Hectare (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CYH-D
 
 ## 2. Definition

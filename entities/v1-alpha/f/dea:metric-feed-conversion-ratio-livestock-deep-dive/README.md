@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Feed Conversion Ratio - Livestock (Dee
 - **Name:** Feed Conversion Ratio - Livestock (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCR-D
 
 ## 2. Definition

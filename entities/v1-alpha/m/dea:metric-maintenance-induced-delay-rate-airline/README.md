@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maintenance-Induced Delay Rate (Airlin
 - **Name:** Maintenance-Induced Delay Rate (Airline)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MIDRA
 
 ## 2. Definition

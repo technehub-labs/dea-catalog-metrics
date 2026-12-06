@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inventory Accuracy Rate (CMDB Network)
 - **Name:** Inventory Accuracy Rate (CMDB Network)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IARN
 
 ## 2. Definition

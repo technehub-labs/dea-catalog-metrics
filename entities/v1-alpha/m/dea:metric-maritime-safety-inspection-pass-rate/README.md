@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maritime Safety Inspection Pass Rate**
 - **Name:** Maritime Safety Inspection Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSIP
 
 ## 2. Definition

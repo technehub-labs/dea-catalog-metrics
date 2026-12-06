@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Plant Operating Rate** (POR-C) in the 
 - **Name:** Plant Operating Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** POR-C
 
 ## 2. Definition

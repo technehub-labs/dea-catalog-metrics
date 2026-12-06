@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Downtime Duration** (DT) in the OpenDE
 - **Name:** Downtime Duration
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DT
 
 ## 2. Definition

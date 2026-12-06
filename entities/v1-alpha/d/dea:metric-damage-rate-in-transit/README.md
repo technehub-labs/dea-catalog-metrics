@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Damage Rate in Transit** (DRIT) in the
 - **Name:** Damage Rate in Transit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRIT
 
 ## 2. Definition

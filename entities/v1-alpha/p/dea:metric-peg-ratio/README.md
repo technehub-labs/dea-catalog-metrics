@@ -8,7 +8,7 @@ Candidate Performance Metric record for **PEG Ratio** (PEGR) in the OpenDEAM Met
 - **Name:** PEG Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PEGR
 
 ## 2. Definition

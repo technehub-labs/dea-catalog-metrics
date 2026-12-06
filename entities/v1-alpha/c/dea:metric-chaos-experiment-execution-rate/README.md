@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Chaos Experiment Execution Rate** (CEE
 - **Name:** Chaos Experiment Execution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CEER-SRE
 
 ## 2. Definition

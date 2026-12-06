@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost to Collect** (CTC) in the OpenDEA
 - **Name:** Cost to Collect
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Gain Chart Capture** (GAINCC) in
 - **Name:** Model Gain Chart Capture
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GAINCC
 
 ## 2. Definition

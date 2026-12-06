@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Performance Data Quality Score - Revie
 - **Name:** Performance Data Quality Score - Reviews
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDQS-OKR
 
 ## 2. Definition

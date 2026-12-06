@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Review Depth Score** (RDS-PR) in the O
 - **Name:** Review Depth Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDS-PR
 
 ## 2. Definition

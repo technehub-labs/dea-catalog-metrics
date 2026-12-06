@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Canary Analysis Accuracy** (CAA-CD) in
 - **Name:** Canary Analysis Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAA-CD
 
 ## 2. Definition

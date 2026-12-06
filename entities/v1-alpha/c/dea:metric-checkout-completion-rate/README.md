@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Checkout Completion Rate** (CCR-R) in 
 - **Name:** Checkout Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCR-R
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defect Opportunity Density** (DOD) in 
 - **Name:** Defect Opportunity Density
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DOD
 
 ## 2. Definition

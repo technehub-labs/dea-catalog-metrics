@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Retention Policy Compliance** (DR
 - **Name:** Data Retention Policy Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRPC
 
 ## 2. Definition

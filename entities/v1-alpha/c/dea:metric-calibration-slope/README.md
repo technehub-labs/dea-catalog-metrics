@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Calibration Slope** (CALS) in the Open
 - **Name:** Calibration Slope
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CALS
 
 ## 2. Definition

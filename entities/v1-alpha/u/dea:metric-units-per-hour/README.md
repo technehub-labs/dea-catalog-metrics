@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Units per Hour** (UPH) in the OpenDEAM
 - **Name:** Units per Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UPH
 
 ## 2. Definition

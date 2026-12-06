@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mortgage Offer Fall-Through Rate** (MO
 - **Name:** Mortgage Offer Fall-Through Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MOFTR
 
 ## 2. Definition

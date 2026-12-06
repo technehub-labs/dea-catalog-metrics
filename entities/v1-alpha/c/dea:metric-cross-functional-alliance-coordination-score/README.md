@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Functional Alliance Coordination
 - **Name:** Cross-Functional Alliance Coordination Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAACS
 
 ## 2. Definition

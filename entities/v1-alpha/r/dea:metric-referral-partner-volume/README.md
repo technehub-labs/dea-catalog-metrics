@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Referral Partner Volume** (RPV) in the
 - **Name:** Referral Partner Volume
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPV
 
 ## 2. Definition

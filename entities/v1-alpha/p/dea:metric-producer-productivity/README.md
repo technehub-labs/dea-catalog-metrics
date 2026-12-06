@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Producer Productivity** (PRP-I) in the
 - **Name:** Producer Productivity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRP-I
 
 ## 2. Definition

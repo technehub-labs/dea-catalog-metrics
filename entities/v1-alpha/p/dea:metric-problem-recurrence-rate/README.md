@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Problem Recurrence Rate** (PRR) in the
 - **Name:** Problem Recurrence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRR
 
 ## 2. Definition

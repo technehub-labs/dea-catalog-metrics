@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Review SLA Compliance** (RSLA-PR) in t
 - **Name:** Review SLA Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RSLA-PR
 
 ## 2. Definition

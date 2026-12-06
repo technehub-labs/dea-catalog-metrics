@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Intent Recognition Accuracy** (IRA) in
 - **Name:** Intent Recognition Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRA
 
 ## 2. Definition

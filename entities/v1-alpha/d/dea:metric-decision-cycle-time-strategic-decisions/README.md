@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Decision Cycle Time - Strategic Decisi
 - **Name:** Decision Cycle Time - Strategic Decisions
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCTSD
 
 ## 2. Definition

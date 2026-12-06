@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Paint Shop First-Pass Rate (Deep Dive)
 - **Name:** Paint Shop First-Pass Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSFP-D
 
 ## 2. Definition

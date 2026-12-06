@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Insight Latency** (INS-L) in the OpenD
 - **Name:** Insight Latency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** INS-L
 
 ## 2. Definition

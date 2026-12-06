@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Detect Model Failure** (M
 - **Name:** Mean Time to Detect Model Failure
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTTD-M
 
 ## 2. Definition

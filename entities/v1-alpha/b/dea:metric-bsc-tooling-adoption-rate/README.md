@@ -8,7 +8,7 @@ Candidate Performance Metric record for **BSC Tooling Adoption Rate** (BTAR-BSC)
 - **Name:** BSC Tooling Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BTAR-BSC
 
 ## 2. Definition

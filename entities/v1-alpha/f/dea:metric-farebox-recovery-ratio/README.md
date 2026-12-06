@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Farebox Recovery Ratio** (FBR) in the 
 - **Name:** Farebox Recovery Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FBR
 
 ## 2. Definition

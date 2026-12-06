@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Device Defect Rate** (DDR-MD) in the O
 - **Name:** Device Defect Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDR-MD
 
 ## 2. Definition

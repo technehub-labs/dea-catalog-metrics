@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crop Protection Timing Adherence** (CP
 - **Name:** Crop Protection Timing Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPTA
 
 ## 2. Definition

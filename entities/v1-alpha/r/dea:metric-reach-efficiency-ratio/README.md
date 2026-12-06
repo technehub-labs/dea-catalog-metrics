@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reach Efficiency Ratio** (RER) in the 
 - **Name:** Reach Efficiency Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RER
 
 ## 2. Definition

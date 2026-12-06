@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Freight Wagon Turnaround Time** (FWTT)
 - **Name:** Freight Wagon Turnaround Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FWTT
 
 ## 2. Definition

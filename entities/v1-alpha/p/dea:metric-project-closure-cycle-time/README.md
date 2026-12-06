@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Project Closure Cycle Time** (PCCT-PM)
 - **Name:** Project Closure Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCCT-PM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Early Payment Discount Capture Rate** 
 - **Name:** Early Payment Discount Capture Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EPDCR
 
 ## 2. Definition

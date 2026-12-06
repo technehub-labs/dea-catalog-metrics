@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Form Abandonment Rate** (FAR) in the O
 - **Name:** Form Abandonment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FAR
 
 ## 2. Definition

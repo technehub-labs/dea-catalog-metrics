@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Care Plan Review Currency** (CPRC) in 
 - **Name:** Care Plan Review Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPRC
 
 ## 2. Definition

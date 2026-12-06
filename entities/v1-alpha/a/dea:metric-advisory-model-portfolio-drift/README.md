@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Advisory Model Portfolio Drift** (AMPD
 - **Name:** Advisory Model Portfolio Drift
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AMPD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Lifetime Value** (CLV) in the
 - **Name:** Customer Lifetime Value
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLV
 
 ## 2. Definition

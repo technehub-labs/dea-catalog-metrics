@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Expansion Revenue Rate** (ERR) in the 
 - **Name:** Expansion Revenue Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERR
 
 ## 2. Definition

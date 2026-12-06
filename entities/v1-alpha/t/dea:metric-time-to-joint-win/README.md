@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Joint Win** (TTJW) in the Open
 - **Name:** Time to Joint Win
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTJW
 
 ## 2. Definition

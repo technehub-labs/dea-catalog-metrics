@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cut Order Plan Efficiency** (COPE) in 
 - **Name:** Cut Order Plan Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COPE
 
 ## 2. Definition

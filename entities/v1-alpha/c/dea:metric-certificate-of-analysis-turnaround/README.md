@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Certificate of Analysis Turnaround** (
 - **Name:** Certificate of Analysis Turnaround
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COAT
 
 ## 2. Definition

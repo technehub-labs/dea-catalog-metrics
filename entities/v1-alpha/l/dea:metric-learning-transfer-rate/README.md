@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Learning Transfer Rate** (LTR) in the 
 - **Name:** Learning Transfer Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LTR
 
 ## 2. Definition

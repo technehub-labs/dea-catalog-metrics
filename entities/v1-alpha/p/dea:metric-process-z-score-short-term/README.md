@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Z-Score (Short Term)** (PZST) 
 - **Name:** Process Z-Score (Short Term)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PZST
 
 ## 2. Definition

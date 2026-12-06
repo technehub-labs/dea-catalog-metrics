@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Compliance Score** (PCS-BSC) i
 - **Name:** Process Compliance Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCS-BSC
 
 ## 2. Definition

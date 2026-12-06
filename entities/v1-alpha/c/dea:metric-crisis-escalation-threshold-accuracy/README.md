@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crisis Escalation Threshold Accuracy**
 - **Name:** Crisis Escalation Threshold Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CETA
 
 ## 2. Definition

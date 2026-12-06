@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Belonging Index** (BI-DEI) in the Open
 - **Name:** Belonging Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BI-DEI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IaC Policy Gate Pass Rate** (IACPG) in
 - **Name:** IaC Policy Gate Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IACPG
 
 ## 2. Definition

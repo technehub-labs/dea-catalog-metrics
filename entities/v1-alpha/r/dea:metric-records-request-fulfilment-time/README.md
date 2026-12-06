@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Records Request Fulfilment Time** (RRF
 - **Name:** Records Request Fulfilment Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRFT-RM
 
 ## 2. Definition

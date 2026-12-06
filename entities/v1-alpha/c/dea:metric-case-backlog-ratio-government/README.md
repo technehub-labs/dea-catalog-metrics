@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Case Backlog Ratio (Government)** (CBR
 - **Name:** Case Backlog Ratio (Government)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CBR-G
 
 ## 2. Definition

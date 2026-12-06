@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Warranty Recovery Rate (MRO)** (WRR-MR
 - **Name:** Warranty Recovery Rate (MRO)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WRR-MRO
 
 ## 2. Definition

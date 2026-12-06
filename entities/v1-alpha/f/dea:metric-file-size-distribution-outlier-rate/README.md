@@ -8,7 +8,7 @@ Candidate Performance Metric record for **File Size Distribution Outlier Rate** 
 - **Name:** File Size Distribution Outlier Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSDOR
 
 ## 2. Definition

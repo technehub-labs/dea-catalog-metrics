@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Day 30 Retention** (D30R) in the OpenD
 - **Name:** Day 30 Retention
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** D30R
 
 ## 2. Definition

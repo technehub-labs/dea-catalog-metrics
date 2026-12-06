@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Conference and Banquet Utilization** (
 - **Name:** Conference and Banquet Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CBU
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Satisfaction Score Trend (Dee
 - **Name:** Customer Satisfaction Score Trend (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSATT-D
 
 ## 2. Definition

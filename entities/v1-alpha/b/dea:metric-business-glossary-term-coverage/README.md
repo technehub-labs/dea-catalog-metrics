@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Business Glossary Term Coverage** (BGT
 - **Name:** Business Glossary Term Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BGTC
 
 ## 2. Definition

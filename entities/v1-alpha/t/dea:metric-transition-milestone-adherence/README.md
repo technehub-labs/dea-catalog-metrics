@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Transition Milestone Adherence** (TMA)
 - **Name:** Transition Milestone Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TMA
 
 ## 2. Definition

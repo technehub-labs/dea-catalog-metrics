@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Venture Portfolio Return Multiple** (V
 - **Name:** Venture Portfolio Return Multiple
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VPRM
 
 ## 2. Definition

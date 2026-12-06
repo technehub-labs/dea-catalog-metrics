@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Overall Service Effectiveness** (OSE) 
 - **Name:** Overall Service Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OSE
 
 ## 2. Definition

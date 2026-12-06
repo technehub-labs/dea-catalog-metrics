@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Straight-Through Processing Rate (Auto
 - **Name:** Straight-Through Processing Rate (Automation)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STPA
 
 ## 2. Definition

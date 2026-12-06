@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Bill Right Rate** (FBRR) in the 
 - **Name:** First Bill Right Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FBRR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance Training Completion Rate** 
 - **Name:** Compliance Training Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTCR-CM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IT Cost as Percentage of Revenue** (IT
 - **Name:** IT Cost as Percentage of Revenue
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITCR
 
 ## 2. Definition

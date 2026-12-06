@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bug Discovery-to-Fix Lead Time (Gaming
 - **Name:** Bug Discovery-to-Fix Lead Time (Gaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BDFL
 
 ## 2. Definition

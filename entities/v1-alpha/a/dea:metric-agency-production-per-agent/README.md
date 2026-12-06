@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Agency Production per Agent** (APA-I) 
 - **Name:** Agency Production per Agent
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APA-I
 
 ## 2. Definition

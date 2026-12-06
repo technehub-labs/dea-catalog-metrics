@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Candidate No-Show Rate** (CNSR) in the
 - **Name:** Candidate No-Show Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CNSR
 
 ## 2. Definition

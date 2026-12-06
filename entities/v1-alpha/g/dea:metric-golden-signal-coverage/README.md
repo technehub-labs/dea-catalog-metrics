@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Golden Signal Coverage** (GSC) in the 
 - **Name:** Golden Signal Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GSC
 
 ## 2. Definition

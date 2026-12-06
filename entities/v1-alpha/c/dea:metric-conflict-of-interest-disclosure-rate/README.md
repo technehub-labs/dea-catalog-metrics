@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Conflict of Interest Disclosure Rate**
 - **Name:** Conflict of Interest Disclosure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COI
 
 ## 2. Definition

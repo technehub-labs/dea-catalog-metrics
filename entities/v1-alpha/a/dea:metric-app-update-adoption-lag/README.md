@@ -8,7 +8,7 @@ Candidate Performance Metric record for **App Update Adoption Lag** (AUAL) in th
 - **Name:** App Update Adoption Lag
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AUAL
 
 ## 2. Definition

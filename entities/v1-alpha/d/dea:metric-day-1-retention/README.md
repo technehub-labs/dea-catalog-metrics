@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Day 1 Retention** (D1R) in the OpenDEA
 - **Name:** Day 1 Retention
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** D1R
 
 ## 2. Definition

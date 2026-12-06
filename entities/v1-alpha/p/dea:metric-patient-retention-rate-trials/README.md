@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patient Retention Rate (Trials)** (PRR
 - **Name:** Patient Retention Rate (Trials)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRR-T
 
 ## 2. Definition

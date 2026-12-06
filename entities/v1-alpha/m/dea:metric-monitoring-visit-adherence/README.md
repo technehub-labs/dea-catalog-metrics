@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Monitoring Visit Adherence** (MVA-P) i
 - **Name:** Monitoring Visit Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MVA-P
 
 ## 2. Definition

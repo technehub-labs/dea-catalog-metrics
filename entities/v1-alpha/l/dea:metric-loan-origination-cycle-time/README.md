@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loan Origination Cycle Time** (LOCT) i
 - **Name:** Loan Origination Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LOCT
 
 ## 2. Definition

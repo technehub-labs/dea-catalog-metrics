@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Technical Pricing Uptake** (TPU) in th
 - **Name:** Technical Pricing Uptake
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPU
 
 ## 2. Definition

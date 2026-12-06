@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Innovation Revenue Share** (IRS) in th
 - **Name:** Innovation Revenue Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRS
 
 ## 2. Definition

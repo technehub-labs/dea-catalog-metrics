@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Field Safety Compliance Rate** (FSCR) 
 - **Name:** Field Safety Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Fulfillment Cycle Time** (OFCT) 
 - **Name:** Order Fulfillment Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OFCT
 
 ## 2. Definition

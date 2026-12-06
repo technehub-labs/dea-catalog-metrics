@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Forecast Iteration Count** (FIC-FP) in
 - **Name:** Forecast Iteration Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FIC-FP
 
 ## 2. Definition

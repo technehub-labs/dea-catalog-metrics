@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Human-in-the-Loop Intervention Rate** 
 - **Name:** Human-in-the-Loop Intervention Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HITL
 
 ## 2. Definition

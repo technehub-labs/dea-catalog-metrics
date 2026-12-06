@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Privacy Incident Recurrence Rate** (PI
 - **Name:** Privacy Incident Recurrence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIRR
 
 ## 2. Definition

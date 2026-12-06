@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Press Release Pickup Rate** (PRPR) in 
 - **Name:** Press Release Pickup Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRPR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Quote Start-to-Finish Rate (Digital In
 - **Name:** Quote Start-to-Finish Rate (Digital Insurance)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QSFR
 
 ## 2. Definition

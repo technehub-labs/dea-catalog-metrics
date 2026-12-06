@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Claims Frequency Rate** (CFR-C) in the
 - **Name:** Claims Frequency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFR-C
 
 ## 2. Definition

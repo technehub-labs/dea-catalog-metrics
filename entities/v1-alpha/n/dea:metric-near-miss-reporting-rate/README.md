@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Near Miss Reporting Rate** (NMRR) in t
 - **Name:** Near Miss Reporting Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NMRR
 
 ## 2. Definition

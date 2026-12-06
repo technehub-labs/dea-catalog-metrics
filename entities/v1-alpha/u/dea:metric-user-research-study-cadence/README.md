@@ -8,7 +8,7 @@ Candidate Performance Metric record for **User Research Study Cadence** (URSC) i
 - **Name:** User Research Study Cadence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** URSC
 
 ## 2. Definition

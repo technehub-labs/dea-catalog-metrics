@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Win Rate** (WR) in the OpenDEAM Metric
 - **Name:** Win Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WR
 
 ## 2. Definition

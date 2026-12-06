@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sustainable Growth Rate** (SGR-VCF) in
 - **Name:** Sustainable Growth Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGR-VCF
 
 ## 2. Definition

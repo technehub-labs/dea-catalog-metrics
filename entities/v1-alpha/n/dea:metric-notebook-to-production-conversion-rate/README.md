@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Notebook-to-Production Conversion Rate
 - **Name:** Notebook-to-Production Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NTPCR
 
 ## 2. Definition

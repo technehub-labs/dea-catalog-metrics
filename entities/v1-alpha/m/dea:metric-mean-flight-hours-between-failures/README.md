@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Flight Hours between Failures** (
 - **Name:** Mean Flight Hours between Failures
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MFHBF
 
 ## 2. Definition

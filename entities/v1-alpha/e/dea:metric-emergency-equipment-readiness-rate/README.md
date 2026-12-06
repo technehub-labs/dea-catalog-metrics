@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emergency Equipment Readiness Rate** (
 - **Name:** Emergency Equipment Readiness Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EERR
 
 ## 2. Definition

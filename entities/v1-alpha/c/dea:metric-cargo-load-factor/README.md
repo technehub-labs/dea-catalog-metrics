@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cargo Load Factor** (CLF-AT) in the Op
 - **Name:** Cargo Load Factor
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLF-AT
 
 ## 2. Definition

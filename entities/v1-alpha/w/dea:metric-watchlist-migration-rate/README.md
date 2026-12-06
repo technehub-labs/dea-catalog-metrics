@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Watchlist Migration Rate** (WMR-CC) in
 - **Name:** Watchlist Migration Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WMR-CC
 
 ## 2. Definition

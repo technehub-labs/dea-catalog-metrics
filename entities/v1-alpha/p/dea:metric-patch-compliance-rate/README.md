@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patch Compliance Rate** (PCR-VM) in th
 - **Name:** Patch Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCR-VM
 
 ## 2. Definition

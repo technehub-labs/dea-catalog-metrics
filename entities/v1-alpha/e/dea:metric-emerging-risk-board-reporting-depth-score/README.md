@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emerging Risk Board Reporting Depth Sc
 - **Name:** Emerging Risk Board Reporting Depth Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERBRD
 
 ## 2. Definition

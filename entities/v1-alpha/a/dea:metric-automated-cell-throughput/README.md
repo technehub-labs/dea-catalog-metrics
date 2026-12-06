@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Automated Cell Throughput** (ACT) in t
 - **Name:** Automated Cell Throughput
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACT
 
 ## 2. Definition

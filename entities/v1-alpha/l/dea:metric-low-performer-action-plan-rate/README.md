@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Low Performer Action Plan Rate** (LPAP
 - **Name:** Low Performer Action Plan Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LPAPR
 
 ## 2. Definition

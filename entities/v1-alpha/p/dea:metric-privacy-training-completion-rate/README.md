@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Privacy Training Completion Rate** (PT
 - **Name:** Privacy Training Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTCR
 
 ## 2. Definition

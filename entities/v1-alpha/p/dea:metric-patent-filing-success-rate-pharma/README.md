@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patent Filing Success Rate (Pharma)** 
 - **Name:** Patent Filing Success Rate (Pharma)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PFSR
 
 ## 2. Definition

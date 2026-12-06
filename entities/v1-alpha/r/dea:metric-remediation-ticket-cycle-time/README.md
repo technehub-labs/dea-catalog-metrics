@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Remediation Ticket Cycle Time** (RTCVM
 - **Name:** Remediation Ticket Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTCVM
 
 ## 2. Definition

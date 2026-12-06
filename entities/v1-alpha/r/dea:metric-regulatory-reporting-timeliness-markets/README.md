@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Reporting Timeliness (Marke
 - **Name:** Regulatory Reporting Timeliness (Markets)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRT-M
 
 ## 2. Definition

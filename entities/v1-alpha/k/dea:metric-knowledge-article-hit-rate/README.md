@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Knowledge Article Hit Rate** (KAHR-CC)
 - **Name:** Knowledge Article Hit Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KAHR-CC
 
 ## 2. Definition

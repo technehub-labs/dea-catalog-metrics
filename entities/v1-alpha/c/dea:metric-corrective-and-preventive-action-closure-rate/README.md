@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Corrective and Preventive Action Closu
 - **Name:** Corrective and Preventive Action Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAPA
 
 ## 2. Definition

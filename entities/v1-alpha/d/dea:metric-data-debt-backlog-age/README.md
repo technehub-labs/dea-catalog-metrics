@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Debt Backlog Age** (DDBA) in the 
 - **Name:** Data Debt Backlog Age
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDBA
 
 ## 2. Definition

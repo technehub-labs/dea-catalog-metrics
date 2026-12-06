@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patient Fall Risk Assessment Coverage*
 - **Name:** Patient Fall Risk Assessment Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PFRAC
 
 ## 2. Definition

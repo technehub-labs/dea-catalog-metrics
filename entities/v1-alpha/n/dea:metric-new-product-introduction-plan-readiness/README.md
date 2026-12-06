@@ -8,7 +8,7 @@ Candidate Performance Metric record for **New Product Introduction Plan Readines
 - **Name:** New Product Introduction Plan Readiness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NPIR
 
 ## 2. Definition

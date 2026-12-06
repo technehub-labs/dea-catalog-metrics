@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract Clause Compliance Rate** (CCC
 - **Name:** Contract Clause Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCCR
 
 ## 2. Definition

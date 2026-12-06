@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tax Collection Effectiveness** (TCE) i
 - **Name:** Tax Collection Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCE
 
 ## 2. Definition

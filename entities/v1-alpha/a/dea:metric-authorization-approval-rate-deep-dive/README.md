@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Authorization Approval Rate (Deep Dive
 - **Name:** Authorization Approval Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AAR-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scenario Stress Coverage (Emerging)** 
 - **Name:** Scenario Stress Coverage (Emerging)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSCE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capital Allocation Fulfilment Rate** (
 - **Name:** Capital Allocation Fulfilment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAFR-BSC
 
 ## 2. Definition

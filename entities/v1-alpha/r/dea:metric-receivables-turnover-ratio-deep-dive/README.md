@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Receivables Turnover Ratio (Deep Dive)
 - **Name:** Receivables Turnover Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTRDD
 
 ## 2. Definition

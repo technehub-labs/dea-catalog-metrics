@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bandwidth Cost per GB Delivered** (BCG
 - **Name:** Bandwidth Cost per GB Delivered
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCGB
 
 ## 2. Definition

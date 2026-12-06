@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Total Landed Cost** (TLC) in the OpenD
 - **Name:** Total Landed Cost
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TLC
 
 ## 2. Definition

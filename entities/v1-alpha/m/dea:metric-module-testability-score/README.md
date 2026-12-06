@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Module Testability Score** (MTS-CQ) in
 - **Name:** Module Testability Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTS-CQ
 
 ## 2. Definition

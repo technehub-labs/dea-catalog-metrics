@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Burn Multiple** (BM-S) in the OpenDEAM
 - **Name:** Burn Multiple
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BM-S
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Executive Compensation Pay-for-Perform
 - **Name:** Executive Compensation Pay-for-Performance Alignment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ECPA
 
 ## 2. Definition

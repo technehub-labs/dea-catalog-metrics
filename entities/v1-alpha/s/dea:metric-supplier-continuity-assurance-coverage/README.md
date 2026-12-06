@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Continuity Assurance Coverage
 - **Name:** Supplier Continuity Assurance Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCAC
 
 ## 2. Definition

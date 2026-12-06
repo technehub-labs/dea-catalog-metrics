@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Accuracy Rate (Deep Dive)** (DAR-
 - **Name:** Data Accuracy Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DAR-DQ
 
 ## 2. Definition

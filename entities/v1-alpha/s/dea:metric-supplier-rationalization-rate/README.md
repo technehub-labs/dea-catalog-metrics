@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Rationalization Rate** (SUPRR
 - **Name:** Supplier Rationalization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SUPRR
 
 ## 2. Definition

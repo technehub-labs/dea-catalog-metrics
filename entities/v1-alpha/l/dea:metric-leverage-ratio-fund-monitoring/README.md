@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Leverage Ratio (Fund) Monitoring** (LR
 - **Name:** Leverage Ratio (Fund) Monitoring
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LRFM
 
 ## 2. Definition

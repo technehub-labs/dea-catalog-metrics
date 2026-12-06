@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Billing Rate** (ABR-PS) in the
 - **Name:** Average Billing Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ABR-PS
 
 ## 2. Definition

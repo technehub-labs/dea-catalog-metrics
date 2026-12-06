@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Instant Payment Adoption Rate** (IPAR)
 - **Name:** Instant Payment Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IPAR
 
 ## 2. Definition

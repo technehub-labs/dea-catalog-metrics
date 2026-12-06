@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capacity Headroom Ratio** (CHR-NW) in 
 - **Name:** Capacity Headroom Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CHR-NW
 
 ## 2. Definition

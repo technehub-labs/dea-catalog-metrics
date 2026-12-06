@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Forecast Accuracy (MAPE)** (FA2) in th
 - **Name:** Forecast Accuracy (MAPE)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FA2
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Grid Balancing Cost** (GBC) in the Ope
 - **Name:** Grid Balancing Cost
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GBC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Certified Data Source Utilization** (C
 - **Name:** Certified Data Source Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDSU
 
 ## 2. Definition

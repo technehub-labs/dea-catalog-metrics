@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shadow AI Detection Ratio** (SAIDR) in
 - **Name:** Shadow AI Detection Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAIDR
 
 ## 2. Definition

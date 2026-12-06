@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sigma Level** (SIG) in the OpenDEAM Me
 - **Name:** Sigma Level
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIG
 
 ## 2. Definition

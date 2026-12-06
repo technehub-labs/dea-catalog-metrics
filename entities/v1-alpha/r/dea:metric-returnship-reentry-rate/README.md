@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Returnship Reentry Rate** (RRR-DEI) in
 - **Name:** Returnship Reentry Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRR-DEI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Incident Recurrence Rate** (S
 - **Name:** Security Incident Recurrence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIRR-SOC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Charge Capture Accuracy** (CCA-H) in t
 - **Name:** Charge Capture Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCA-H
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Log Source Coverage Rate** (LSCR-SOC) 
 - **Name:** Log Source Coverage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LSCR-SOC
 
 ## 2. Definition

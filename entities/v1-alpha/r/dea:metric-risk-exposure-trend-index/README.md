@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk Exposure Trend Index** (RETI-PM) 
 - **Name:** Risk Exposure Trend Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RETI-PM
 
 ## 2. Definition

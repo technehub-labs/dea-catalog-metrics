@@ -8,7 +8,7 @@ Candidate Performance Metric record for **High Performer Retention Rate (Deep Di
 - **Name:** High Performer Retention Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HPRR-D
 
 ## 2. Definition

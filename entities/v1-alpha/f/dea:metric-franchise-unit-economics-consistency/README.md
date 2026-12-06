@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Franchise Unit Economics Consistency**
 - **Name:** Franchise Unit Economics Consistency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FUEC
 
 ## 2. Definition

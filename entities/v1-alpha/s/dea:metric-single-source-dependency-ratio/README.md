@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Single-Source Dependency Ratio** (SSDR
 - **Name:** Single-Source Dependency Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSDR
 
 ## 2. Definition

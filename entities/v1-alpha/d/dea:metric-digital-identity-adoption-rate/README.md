@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Identity Adoption Rate** (DIA)
 - **Name:** Digital Identity Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DIA
 
 ## 2. Definition

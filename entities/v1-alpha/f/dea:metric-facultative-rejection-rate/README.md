@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Facultative Rejection Rate** (FRR) in 
 - **Name:** Facultative Rejection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRR
 
 ## 2. Definition

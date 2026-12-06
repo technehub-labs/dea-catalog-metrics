@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Build Warning Density** (BWD) in the O
 - **Name:** Build Warning Density
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BWD
 
 ## 2. Definition

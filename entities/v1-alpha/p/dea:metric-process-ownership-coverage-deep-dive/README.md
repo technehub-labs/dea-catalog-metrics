@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Ownership Coverage (Deep Dive)
 - **Name:** Process Ownership Coverage (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** POCD
 
 ## 2. Definition

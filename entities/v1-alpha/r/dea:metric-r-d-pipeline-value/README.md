@@ -8,7 +8,7 @@ Candidate Performance Metric record for **R&D Pipeline Value** (RDPV) in the Ope
 - **Name:** R&D Pipeline Value
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDPV
 
 ## 2. Definition

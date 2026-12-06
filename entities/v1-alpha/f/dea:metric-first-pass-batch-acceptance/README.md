@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Pass Batch Acceptance** (FPBA) i
 - **Name:** First Pass Batch Acceptance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPBA
 
 ## 2. Definition

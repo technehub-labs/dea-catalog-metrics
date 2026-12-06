@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attendee Lead-to-Sale Conversion (Exhi
 - **Name:** Attendee Lead-to-Sale Conversion (Exhibitors)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ALSC
 
 ## 2. Definition

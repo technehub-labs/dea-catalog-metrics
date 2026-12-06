@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Span of Control** (SOC) in the OpenDEA
 - **Name:** Span of Control
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOC
 
 ## 2. Definition

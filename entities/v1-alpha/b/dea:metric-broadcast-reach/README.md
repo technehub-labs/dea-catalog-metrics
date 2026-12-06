@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Broadcast Reach** (BCR) in the OpenDEA
 - **Name:** Broadcast Reach
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCR
 
 ## 2. Definition

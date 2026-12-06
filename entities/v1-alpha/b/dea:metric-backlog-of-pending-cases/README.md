@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Backlog of Pending Cases** (BPC) in th
 - **Name:** Backlog of Pending Cases
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BPC
 
 ## 2. Definition

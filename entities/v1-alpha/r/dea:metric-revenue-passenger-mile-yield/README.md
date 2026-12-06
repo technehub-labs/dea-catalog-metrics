@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue Passenger Mile Yield** (RPMY) 
 - **Name:** Revenue Passenger Mile Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPMY
 
 ## 2. Definition

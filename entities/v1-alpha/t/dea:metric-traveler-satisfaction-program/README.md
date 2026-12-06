@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Traveler Satisfaction (Program)** (TSP
 - **Name:** Traveler Satisfaction (Program)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSP
 
 ## 2. Definition

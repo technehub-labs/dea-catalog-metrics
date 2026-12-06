@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Web Performance Score** (WPS) in the O
 - **Name:** Web Performance Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WPS
 
 ## 2. Definition

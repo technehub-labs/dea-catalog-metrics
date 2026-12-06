@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Standards Compliance of Projects** (SC
 - **Name:** Standards Compliance of Projects
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCP
 
 ## 2. Definition

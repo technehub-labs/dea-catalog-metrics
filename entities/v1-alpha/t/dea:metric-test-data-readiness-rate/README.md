@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Test Data Readiness Rate** (TDRR-QA) i
 - **Name:** Test Data Readiness Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDRR-QA
 
 ## 2. Definition

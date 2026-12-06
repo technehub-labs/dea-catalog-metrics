@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Steward Coverage Ratio** (DSCR) i
 - **Name:** Data Steward Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSCR
 
 ## 2. Definition

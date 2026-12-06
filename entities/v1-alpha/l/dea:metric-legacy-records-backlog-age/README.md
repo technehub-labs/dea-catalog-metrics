@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legacy Records Backlog Age** (LRBA) in
 - **Name:** Legacy Records Backlog Age
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LRBA
 
 ## 2. Definition

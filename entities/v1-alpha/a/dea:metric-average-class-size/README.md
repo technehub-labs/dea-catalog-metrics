@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Class Size** (ACS) in the Open
 - **Name:** Average Class Size
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACS
 
 ## 2. Definition

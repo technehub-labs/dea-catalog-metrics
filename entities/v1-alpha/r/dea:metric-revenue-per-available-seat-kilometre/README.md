@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per Available Seat Kilometre**
 - **Name:** Revenue per Available Seat Kilometre
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RASK
 
 ## 2. Definition

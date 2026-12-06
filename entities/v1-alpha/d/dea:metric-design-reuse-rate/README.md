@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Design Reuse Rate** (DRR-E) in the Ope
 - **Name:** Design Reuse Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRR-E
 
 ## 2. Definition

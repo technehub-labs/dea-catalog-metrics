@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Knowledge Contribution Rate** (KCR-E) 
 - **Name:** Knowledge Contribution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KCR-E
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Early Alert Intervention Effectiveness
 - **Name:** Early Alert Intervention Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EAIE
 
 ## 2. Definition

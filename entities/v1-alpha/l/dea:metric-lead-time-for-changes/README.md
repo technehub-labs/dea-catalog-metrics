@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lead Time for Changes** (LTDC) in the 
 - **Name:** Lead Time for Changes
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LTDC
 
 ## 2. Definition

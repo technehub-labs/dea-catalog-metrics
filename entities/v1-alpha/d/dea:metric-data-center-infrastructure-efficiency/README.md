@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Center Infrastructure Efficiency*
 - **Name:** Data Center Infrastructure Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCIE
 
 ## 2. Definition

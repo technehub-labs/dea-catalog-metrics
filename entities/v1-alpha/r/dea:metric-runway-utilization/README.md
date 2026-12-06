@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Runway Utilization** (RWU) in the Open
 - **Name:** Runway Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RWU
 
 ## 2. Definition

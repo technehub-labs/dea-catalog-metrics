@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Manual Data Entry Error Rate (ERP)** (
 - **Name:** Manual Data Entry Error Rate (ERP)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDEE
 
 ## 2. Definition

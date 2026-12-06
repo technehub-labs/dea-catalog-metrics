@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Slot Utilization - Liner (Deep Dive)**
 - **Name:** Slot Utilization - Liner (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SUL-D
 
 ## 2. Definition

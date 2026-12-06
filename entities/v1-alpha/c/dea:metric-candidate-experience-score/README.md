@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Candidate Experience Score** (CXS-TA) 
 - **Name:** Candidate Experience Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CXS-TA
 
 ## 2. Definition

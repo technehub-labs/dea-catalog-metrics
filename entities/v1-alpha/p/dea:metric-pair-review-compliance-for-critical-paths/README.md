@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pair Review Compliance for Critical Pa
 - **Name:** Pair Review Compliance for Critical Paths
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRCC
 
 ## 2. Definition

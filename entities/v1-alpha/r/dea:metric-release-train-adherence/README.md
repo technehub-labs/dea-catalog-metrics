@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Release Train Adherence** (RTA-CD) in 
 - **Name:** Release Train Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTA-CD
 
 ## 2. Definition

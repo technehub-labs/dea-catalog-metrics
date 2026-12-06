@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Instructor Utilization Rate (Deep Dive
 - **Name:** Instructor Utilization Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IUR-D
 
 ## 2. Definition

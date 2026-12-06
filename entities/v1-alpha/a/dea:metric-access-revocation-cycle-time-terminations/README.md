@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Access Revocation Cycle Time - Termina
 - **Name:** Access Revocation Cycle Time - Terminations
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARCTT
 
 ## 2. Definition

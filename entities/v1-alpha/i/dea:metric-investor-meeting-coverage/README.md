@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Investor Meeting Coverage** (IMC) in t
 - **Name:** Investor Meeting Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IMC
 
 ## 2. Definition

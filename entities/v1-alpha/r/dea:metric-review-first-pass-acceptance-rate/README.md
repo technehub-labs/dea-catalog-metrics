@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Review First-Pass Acceptance Rate** (R
 - **Name:** Review First-Pass Acceptance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFPAR
 
 ## 2. Definition

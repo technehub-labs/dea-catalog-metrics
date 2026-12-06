@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Beneish M-Score** (BENM) in the OpenDE
 - **Name:** Beneish M-Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BENM
 
 ## 2. Definition

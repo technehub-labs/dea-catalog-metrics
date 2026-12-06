@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Rebalancing Frequency** (PRF
 - **Name:** Portfolio Rebalancing Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRF-PPM
 
 ## 2. Definition

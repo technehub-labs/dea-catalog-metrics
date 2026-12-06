@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Decision Cycle Time (Deep Dive)** (DCT
 - **Name:** Decision Cycle Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCTDD
 
 ## 2. Definition

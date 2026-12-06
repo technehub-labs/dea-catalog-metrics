@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fraud Loss Ratio** (FLR-EF) in the Ope
 - **Name:** Fraud Loss Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FLR-EF
 
 ## 2. Definition

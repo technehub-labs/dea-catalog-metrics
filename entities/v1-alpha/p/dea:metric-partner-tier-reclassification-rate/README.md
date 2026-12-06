@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partner Tier Reclassification Rate** (
 - **Name:** Partner Tier Reclassification Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTRR
 
 ## 2. Definition

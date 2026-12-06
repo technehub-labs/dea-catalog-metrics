@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Underwriting Leakage Rate** (UWLR2) in
 - **Name:** Underwriting Leakage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UWLR2
 
 ## 2. Definition

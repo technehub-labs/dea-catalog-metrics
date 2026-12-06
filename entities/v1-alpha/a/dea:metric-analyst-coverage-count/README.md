@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Analyst Coverage Count** (ANCC) in the
 - **Name:** Analyst Coverage Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ANCC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rebalancing Policy Adherence** (RPA-W)
 - **Name:** Rebalancing Policy Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPA-W
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Engineering Change Order Cycle Time** 
 - **Name:** Engineering Change Order Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ECOT
 
 ## 2. Definition

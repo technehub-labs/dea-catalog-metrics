@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tank Storage Turnover Rate** (TSTR) in
 - **Name:** Tank Storage Turnover Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSTR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Citizen Transaction** (CPCT) 
 - **Name:** Cost per Citizen Transaction
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPCT
 
 ## 2. Definition

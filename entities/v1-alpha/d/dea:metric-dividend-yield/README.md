@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dividend Yield** (DIVY) in the OpenDEA
 - **Name:** Dividend Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DIVY
 
 ## 2. Definition

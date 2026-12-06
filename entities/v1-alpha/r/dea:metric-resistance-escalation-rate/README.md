@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Resistance Escalation Rate** (RER) in 
 - **Name:** Resistance Escalation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RER
 
 ## 2. Definition

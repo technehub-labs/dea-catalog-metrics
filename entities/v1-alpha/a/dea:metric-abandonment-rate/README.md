@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Abandonment Rate** (ABR) in the OpenDE
 - **Name:** Abandonment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ABR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Continuity Attestation Coverage (Vendo
 - **Name:** Continuity Attestation Coverage (Vendors)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CACV
 
 ## 2. Definition

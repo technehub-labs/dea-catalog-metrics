@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Root Cause Analysis Completion Rate** 
 - **Name:** Root Cause Analysis Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCACR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Promise-to-Pay Kept Rate** (PPKR) in t
 - **Name:** Promise-to-Pay Kept Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPKR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trade Capture Timeliness** (TCT-TRD) i
 - **Name:** Trade Capture Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCT-TRD
 
 ## 2. Definition

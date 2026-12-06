@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crisis Communication Approval Cycle Ti
 - **Name:** Crisis Communication Approval Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCACT
 
 ## 2. Definition

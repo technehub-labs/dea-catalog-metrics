@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Knowledge Gap Rate** (KGR) in the Open
 - **Name:** Knowledge Gap Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KGR
 
 ## 2. Definition

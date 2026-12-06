@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Certification Attainment Rate** (CAR-L
 - **Name:** Certification Attainment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAR-L
 
 ## 2. Definition

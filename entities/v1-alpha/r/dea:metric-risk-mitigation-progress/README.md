@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk Mitigation Progress** (RMP) in th
 - **Name:** Risk Mitigation Progress
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RMP
 
 ## 2. Definition

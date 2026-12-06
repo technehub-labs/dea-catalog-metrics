@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Price Cost Margin Squeeze Ratio** (PCM
 - **Name:** Price Cost Margin Squeeze Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCMSR
 
 ## 2. Definition

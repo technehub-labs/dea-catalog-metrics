@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Days Sales Outstanding** (DSO) in the 
 - **Name:** Days Sales Outstanding
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSO
 
 ## 2. Definition

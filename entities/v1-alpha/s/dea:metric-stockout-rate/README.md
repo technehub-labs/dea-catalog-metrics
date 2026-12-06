@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stockout Rate** (SOR) in the OpenDEAM 
 - **Name:** Stockout Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOR
 
 ## 2. Definition

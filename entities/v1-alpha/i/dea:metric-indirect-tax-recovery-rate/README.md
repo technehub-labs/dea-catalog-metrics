@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Indirect Tax Recovery Rate** (ITRR) in
 - **Name:** Indirect Tax Recovery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITRR
 
 ## 2. Definition

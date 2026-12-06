@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Browser or Cross-Device Test Cov
 - **Name:** Cross-Browser or Cross-Device Test Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CBTC-QA
 
 ## 2. Definition

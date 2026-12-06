@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategic Competency Coverage** (SCC-B
 - **Name:** Strategic Competency Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCC-BSC
 
 ## 2. Definition

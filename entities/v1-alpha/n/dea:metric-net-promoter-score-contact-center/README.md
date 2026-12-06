@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Promoter Score (Contact Center)** 
 - **Name:** Net Promoter Score (Contact Center)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NPS-CC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stage Gate Approval Cycle Time** (SGAC
 - **Name:** Stage Gate Approval Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGACT
 
 ## 2. Definition

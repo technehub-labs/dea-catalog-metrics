@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Benefit Payment Accuracy (Government)*
 - **Name:** Benefit Payment Accuracy (Government)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BPA
 
 ## 2. Definition

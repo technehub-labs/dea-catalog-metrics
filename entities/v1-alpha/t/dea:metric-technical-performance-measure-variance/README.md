@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Technical Performance Measure Variance
 - **Name:** Technical Performance Measure Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPMV
 
 ## 2. Definition

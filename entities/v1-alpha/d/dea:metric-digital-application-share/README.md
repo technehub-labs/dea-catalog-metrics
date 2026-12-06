@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Application Share** (DAS) in t
 - **Name:** Digital Application Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DAS
 
 ## 2. Definition

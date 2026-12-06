@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Hire** (TTH) in the OpenDEAM M
 - **Name:** Time to Hire
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTH
 
 ## 2. Definition

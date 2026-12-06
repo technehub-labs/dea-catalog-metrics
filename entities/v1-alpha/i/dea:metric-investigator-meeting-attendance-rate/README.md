@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Investigator Meeting Attendance Rate**
 - **Name:** Investigator Meeting Attendance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IMAR
 
 ## 2. Definition

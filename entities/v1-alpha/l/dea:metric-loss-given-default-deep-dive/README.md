@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loss Given Default (Deep Dive)** (LGDD
 - **Name:** Loss Given Default (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LGDDD
 
 ## 2. Definition

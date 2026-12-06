@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Audit Findings Recurrence** (AFR) in t
 - **Name:** Audit Findings Recurrence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AFR
 
 ## 2. Definition

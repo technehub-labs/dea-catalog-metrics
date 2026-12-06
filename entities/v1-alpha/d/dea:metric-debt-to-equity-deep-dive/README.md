@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Debt to Equity (Deep Dive)** (DTE-D) i
 - **Name:** Debt to Equity (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DTE-D
 
 ## 2. Definition

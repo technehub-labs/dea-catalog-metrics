@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Peak Concurrent Streams Ratio** (PCSR)
 - **Name:** Peak Concurrent Streams Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCSR
 
 ## 2. Definition

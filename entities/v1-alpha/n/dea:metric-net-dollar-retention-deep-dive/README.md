@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Dollar Retention (Deep Dive)** (ND
 - **Name:** Net Dollar Retention (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NDRD
 
 ## 2. Definition

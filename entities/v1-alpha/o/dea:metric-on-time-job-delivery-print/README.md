@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Time Job Delivery (Print)** (OTJD) 
 - **Name:** On-Time Job Delivery (Print)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTJD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sales per Rep per Month** (SPM) in the
 - **Name:** Sales per Rep per Month
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPM
 
 ## 2. Definition

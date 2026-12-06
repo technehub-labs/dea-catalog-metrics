@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Document Collaboration Rate** (DCR-DW)
 - **Name:** Document Collaboration Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCR-DW
 
 ## 2. Definition

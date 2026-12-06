@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Environment Booking Utilization** (EBU
 - **Name:** Environment Booking Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EBU-RM
 
 ## 2. Definition

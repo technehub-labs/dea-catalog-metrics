@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Governance Cost per Decision** (GCPD) 
 - **Name:** Governance Cost per Decision
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GCPD
 
 ## 2. Definition

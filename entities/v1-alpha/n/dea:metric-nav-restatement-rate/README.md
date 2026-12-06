@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NAV Restatement Rate** (NAVRR) in the 
 - **Name:** NAV Restatement Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NAVRR
 
 ## 2. Definition

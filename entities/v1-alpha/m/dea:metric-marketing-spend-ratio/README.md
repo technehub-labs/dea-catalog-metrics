@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Marketing Spend Ratio** (MSR) in the O
 - **Name:** Marketing Spend Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSR
 
 ## 2. Definition

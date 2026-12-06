@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Repeat Contact Rate (Public Services)*
 - **Name:** Repeat Contact Rate (Public Services)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCRPS
 
 ## 2. Definition

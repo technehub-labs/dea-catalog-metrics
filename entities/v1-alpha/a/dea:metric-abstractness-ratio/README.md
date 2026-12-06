@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Abstractness Ratio** (ABSTR) in the Op
 - **Name:** Abstractness Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ABSTR
 
 ## 2. Definition

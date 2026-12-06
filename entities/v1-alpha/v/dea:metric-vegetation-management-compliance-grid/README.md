@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vegetation Management Compliance (Grid
 - **Name:** Vegetation Management Compliance (Grid)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VMC
 
 ## 2. Definition

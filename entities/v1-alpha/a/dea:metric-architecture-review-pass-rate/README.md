@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Architecture Review Pass Rate** (ARPR)
 - **Name:** Architecture Review Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARPR
 
 ## 2. Definition

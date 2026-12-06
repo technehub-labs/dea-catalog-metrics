@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Color Proofing First-Pass Rate** (CPF)
 - **Name:** Color Proofing First-Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPF
 
 ## 2. Definition

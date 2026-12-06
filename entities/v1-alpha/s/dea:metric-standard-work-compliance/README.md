@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Standard Work Compliance** (SWC) in th
 - **Name:** Standard Work Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SWC
 
 ## 2. Definition

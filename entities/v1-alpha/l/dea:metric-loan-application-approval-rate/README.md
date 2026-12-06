@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loan Application Approval Rate** (LAAR
 - **Name:** Loan Application Approval Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LAAR
 
 ## 2. Definition

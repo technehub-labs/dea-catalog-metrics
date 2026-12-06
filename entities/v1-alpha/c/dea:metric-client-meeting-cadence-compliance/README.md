@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Client Meeting Cadence Compliance** (C
 - **Name:** Client Meeting Cadence Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CMCC
 
 ## 2. Definition

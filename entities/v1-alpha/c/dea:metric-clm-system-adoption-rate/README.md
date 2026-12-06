@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CLM System Adoption Rate** (CLMSAR) in
 - **Name:** CLM System Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLMSAR
 
 ## 2. Definition

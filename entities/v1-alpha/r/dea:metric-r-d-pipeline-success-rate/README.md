@@ -8,7 +8,7 @@ Candidate Performance Metric record for **R&D Pipeline Success Rate** (RPSR) in 
 - **Name:** R&D Pipeline Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPSR
 
 ## 2. Definition

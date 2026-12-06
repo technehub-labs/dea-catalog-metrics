@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Detect** (MTTD) in the Op
 - **Name:** Mean Time to Detect
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTTD
 
 ## 2. Definition

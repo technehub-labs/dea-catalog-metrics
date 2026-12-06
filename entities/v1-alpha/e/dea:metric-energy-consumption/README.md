@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Energy Consumption** (EC) in the OpenD
 - **Name:** Energy Consumption
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EC
 
 ## 2. Definition

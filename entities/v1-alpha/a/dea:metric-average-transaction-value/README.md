@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Transaction Value** (ATV) in t
 - **Name:** Average Transaction Value
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATV
 
 ## 2. Definition

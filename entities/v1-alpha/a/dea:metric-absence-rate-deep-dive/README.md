@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Absence Rate (Deep Dive)** (ARDD) in t
 - **Name:** Absence Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARDD
 
 ## 2. Definition

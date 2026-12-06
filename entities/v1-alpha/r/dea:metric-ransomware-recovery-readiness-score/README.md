@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ransomware Recovery Readiness Score** 
 - **Name:** Ransomware Recovery Readiness Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRRS
 
 ## 2. Definition

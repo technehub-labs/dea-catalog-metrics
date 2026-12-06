@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Litigation Win Rate** (LWR) in the Ope
 - **Name:** Litigation Win Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LWR
 
 ## 2. Definition

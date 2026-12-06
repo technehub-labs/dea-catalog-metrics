@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defects per Million Opportunities** (D
 - **Name:** Defects per Million Opportunities
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPMO
 
 ## 2. Definition

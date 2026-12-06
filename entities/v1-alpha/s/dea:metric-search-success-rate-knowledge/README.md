@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Search Success Rate (Knowledge)** (SSR
 - **Name:** Search Success Rate (Knowledge)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSRK
 
 ## 2. Definition

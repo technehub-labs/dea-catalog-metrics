@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Failure Prediction Lead Time** (FPLT) 
 - **Name:** Failure Prediction Lead Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPLT
 
 ## 2. Definition

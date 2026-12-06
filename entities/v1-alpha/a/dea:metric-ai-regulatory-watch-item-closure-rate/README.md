@@ -8,7 +8,7 @@ Candidate Performance Metric record for **AI Regulatory Watch Item Closure Rate*
 - **Name:** AI Regulatory Watch Item Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AIRWIC
 
 ## 2. Definition

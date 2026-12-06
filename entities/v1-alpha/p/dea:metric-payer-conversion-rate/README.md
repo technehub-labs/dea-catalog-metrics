@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Payer Conversion Rate** (PCR-G) in the
 - **Name:** Payer Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCR-G
 
 ## 2. Definition

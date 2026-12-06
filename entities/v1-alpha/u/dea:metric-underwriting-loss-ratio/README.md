@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Underwriting Loss Ratio** (UWLR) in th
 - **Name:** Underwriting Loss Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UWLR
 
 ## 2. Definition

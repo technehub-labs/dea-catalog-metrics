@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Layup and Off-hire Days Ratio** (LODR)
 - **Name:** Layup and Off-hire Days Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LODR
 
 ## 2. Definition

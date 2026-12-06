@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dust Emissions Compliance Rate (Cement
 - **Name:** Dust Emissions Compliance Rate (Cement)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DECR
 
 ## 2. Definition

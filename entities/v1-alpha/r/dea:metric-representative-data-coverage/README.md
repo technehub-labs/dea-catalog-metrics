@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Representative Data Coverage** (RDC-AI
 - **Name:** Representative Data Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDC-AI
 
 ## 2. Definition

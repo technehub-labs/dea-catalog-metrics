@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Master Data Hierarchy Accuracy** (MDHA
 - **Name:** Master Data Hierarchy Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDHA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Test Coverage (Electronics)** (TCV) in
 - **Name:** Test Coverage (Electronics)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCV
 
 ## 2. Definition

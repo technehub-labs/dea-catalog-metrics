@@ -8,7 +8,7 @@ Candidate Performance Metric record for **E-Government Service Uptime** (EGSU) i
 - **Name:** E-Government Service Uptime
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EGSU
 
 ## 2. Definition

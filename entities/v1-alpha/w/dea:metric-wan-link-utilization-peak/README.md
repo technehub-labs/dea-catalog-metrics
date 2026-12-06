@@ -8,7 +8,7 @@ Candidate Performance Metric record for **WAN Link Utilization Peak** (WLUP) in 
 - **Name:** WAN Link Utilization Peak
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WLUP
 
 ## 2. Definition

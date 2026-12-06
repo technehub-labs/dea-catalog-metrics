@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Training Currency Rate (Security)** (T
 - **Name:** Training Currency Rate (Security)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCR-S
 
 ## 2. Definition

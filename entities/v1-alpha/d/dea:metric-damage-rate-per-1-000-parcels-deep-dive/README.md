@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Damage Rate per 1,000 Parcels (Deep Di
 - **Name:** Damage Rate per 1,000 Parcels (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DR1K-D
 
 ## 2. Definition

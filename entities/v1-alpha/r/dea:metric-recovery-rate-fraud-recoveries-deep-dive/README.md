@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recovery Rate - Fraud Recoveries (Deep
 - **Name:** Recovery Rate - Fraud Recoveries (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFR-D
 
 ## 2. Definition

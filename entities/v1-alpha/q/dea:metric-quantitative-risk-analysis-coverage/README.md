@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Quantitative Risk Analysis Coverage** 
 - **Name:** Quantitative Risk Analysis Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QRAC
 
 ## 2. Definition

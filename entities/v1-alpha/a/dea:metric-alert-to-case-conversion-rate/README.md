@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alert-to-Case Conversion Rate** (ACR-F
 - **Name:** Alert-to-Case Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACR-FC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Time Delivery (Semiconductor)** (OT
 - **Name:** On-Time Delivery (Semiconductor)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTD-S
 
 ## 2. Definition

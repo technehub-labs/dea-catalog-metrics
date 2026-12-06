@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gross Margin Stability Index** (GMSI) 
 - **Name:** Gross Margin Stability Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GMSI
 
 ## 2. Definition

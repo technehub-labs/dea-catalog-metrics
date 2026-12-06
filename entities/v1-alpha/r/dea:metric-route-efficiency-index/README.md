@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Route Efficiency Index** (REI-F) in th
 - **Name:** Route Efficiency Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** REI-F
 
 ## 2. Definition

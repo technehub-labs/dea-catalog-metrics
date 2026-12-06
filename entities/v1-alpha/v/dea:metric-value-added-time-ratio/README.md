@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Value-Added Time Ratio** (VATR) in the
 - **Name:** Value-Added Time Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VATR
 
 ## 2. Definition

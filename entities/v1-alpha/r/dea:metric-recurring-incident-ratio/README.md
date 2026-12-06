@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recurring Incident Ratio** (RIR-IT) in
 - **Name:** Recurring Incident Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RIR-IT
 
 ## 2. Definition

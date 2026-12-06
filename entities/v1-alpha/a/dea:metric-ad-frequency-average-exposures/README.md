@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ad Frequency (Average Exposures)** (AF
 - **Name:** Ad Frequency (Average Exposures)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AFREQ
 
 ## 2. Definition

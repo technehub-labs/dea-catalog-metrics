@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Physical Occupancy Rate (Portfolio)** 
 - **Name:** Physical Occupancy Rate (Portfolio)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** POR-P
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **TCA Coverage of Orders** (TCACO) in th
 - **Name:** TCA Coverage of Orders
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCACO
 
 ## 2. Definition

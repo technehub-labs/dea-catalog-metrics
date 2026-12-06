@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Excess Return over Benchmark (Deep Div
 - **Name:** Excess Return over Benchmark (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EROB-D
 
 ## 2. Definition

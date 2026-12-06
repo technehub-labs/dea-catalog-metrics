@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Program Manager Governance Load Index*
 - **Name:** Program Manager Governance Load Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMGLI
 
 ## 2. Definition

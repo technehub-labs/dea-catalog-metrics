@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Exemption and Waiver Register Currency
 - **Name:** Exemption and Waiver Register Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EWRC
 
 ## 2. Definition

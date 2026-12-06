@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capital Intensity Ratio** (CIR-VCF) in
 - **Name:** Capital Intensity Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIR-VCF
 
 ## 2. Definition

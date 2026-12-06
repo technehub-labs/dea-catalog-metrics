@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Benefits Tracking Coverage** (BTC-PPM)
 - **Name:** Benefits Tracking Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BTC-PPM
 
 ## 2. Definition

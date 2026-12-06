@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Rate (Environmental)** (IRE) 
 - **Name:** Incident Rate (Environmental)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRE
 
 ## 2. Definition

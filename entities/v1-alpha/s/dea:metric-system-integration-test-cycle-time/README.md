@@ -8,7 +8,7 @@ Candidate Performance Metric record for **System Integration Test Cycle Time** (
 - **Name:** System Integration Test Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SITC
 
 ## 2. Definition

@@ -6,6 +6,11 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### CR-MET-025: Canonical Admission Wave (4,402 metrics)
+
+The MECE-admissible corpus admitted to canonical (4,407 of 4,433 admitted; 26 contested non-representatives remain candidates per the axis model, representatives picked by the disclosed shortest-id rule). Admission-time fields closed per the documented CR-MET-025 rule tables with per-record `metadata.orientation_basis` provenance (amending the CR-MET-020 judgement stance for the bulk wave, as recorded in the CR). Seed workbook status column corrected at source; `ingest_seed.py` gains the CR-MET-025 admission merge (byte-stable, mirrors the CR-MET-024 enrichment contract). All eight gates, the seed check, regen drift and pytest green.
+
+
 ### Added
 - CR-MET-020: the axis extension, the seed as evidence, and the tranche plan
   (Q26, Q27, Q28). The MECE uniqueness key now carries `subject_concept`,

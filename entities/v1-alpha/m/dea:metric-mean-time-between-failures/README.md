@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time Between Failures** (MTBF) in
 - **Name:** Mean Time Between Failures
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTBF
 
 ## 2. Definition

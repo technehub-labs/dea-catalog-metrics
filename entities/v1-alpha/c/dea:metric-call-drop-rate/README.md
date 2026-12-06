@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Call Drop Rate** (CDR-T) in the OpenDE
 - **Name:** Call Drop Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDR-T
 
 ## 2. Definition

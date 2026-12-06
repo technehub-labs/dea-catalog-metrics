@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Gateway Availability** (APGA) in t
 - **Name:** API Gateway Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APGA
 
 ## 2. Definition

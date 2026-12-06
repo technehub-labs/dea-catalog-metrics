@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product Usage Frequency** (PUF) in the
 - **Name:** Product Usage Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PUF
 
 ## 2. Definition

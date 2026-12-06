@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lead to Appointment Rate** (L2A) in th
 - **Name:** Lead to Appointment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** L2A
 
 ## 2. Definition

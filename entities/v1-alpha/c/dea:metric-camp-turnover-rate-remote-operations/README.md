@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Camp Turnover Rate (Remote Operations)
 - **Name:** Camp Turnover Rate (Remote Operations)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTR-M
 
 ## 2. Definition

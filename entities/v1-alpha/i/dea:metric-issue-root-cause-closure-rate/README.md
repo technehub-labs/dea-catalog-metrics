@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Issue Root Cause Closure Rate** (IRCCR
 - **Name:** Issue Root Cause Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRCCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Configuration Backup Compliance** (CBC
 - **Name:** Configuration Backup Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CBC-NW
 
 ## 2. Definition

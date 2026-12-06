@@ -8,7 +8,7 @@ Candidate Performance Metric record for **ESG Integration Coverage in Portfolio 
 - **Name:** ESG Integration Coverage in Portfolio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESGIC-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Charge-Off Rate** (COR) in the OpenDEA
 - **Name:** Charge-Off Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COR
 
 ## 2. Definition

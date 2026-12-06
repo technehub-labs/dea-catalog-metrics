@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Irregular Operations Recovery Time (Av
 - **Name:** Irregular Operations Recovery Time (Aviation)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IROPSRT
 
 ## 2. Definition

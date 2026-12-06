@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Password Policy Compliance Rate** (PPC
 - **Name:** Password Policy Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPCR-IAM
 
 ## 2. Definition

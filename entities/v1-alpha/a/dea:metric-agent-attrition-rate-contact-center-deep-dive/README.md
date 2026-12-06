@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Agent Attrition Rate (Contact Center) 
 - **Name:** Agent Attrition Rate (Contact Center) (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AARDD
 
 ## 2. Definition

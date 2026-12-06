@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inclusion Index** (INCI) in the OpenDE
 - **Name:** Inclusion Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** INCI
 
 ## 2. Definition

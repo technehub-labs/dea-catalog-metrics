@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loan Portfolio Yield** (LPY) in the Op
 - **Name:** Loan Portfolio Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LPY
 
 ## 2. Definition

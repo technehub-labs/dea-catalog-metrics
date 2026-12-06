@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IP Value Realization Rate** (IPVRR) in
 - **Name:** IP Value Realization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IPVRR
 
 ## 2. Definition

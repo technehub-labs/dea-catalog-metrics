@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Network Availability** (NAV) in the Op
 - **Name:** Network Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NAV
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Case** (CPC2) in the OpenDEAM
 - **Name:** Cost per Case
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPC2
 
 ## 2. Definition

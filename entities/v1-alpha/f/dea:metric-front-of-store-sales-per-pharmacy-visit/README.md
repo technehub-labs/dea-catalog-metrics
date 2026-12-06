@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Front-of-Store Sales per Pharmacy Visi
 - **Name:** Front-of-Store Sales per Pharmacy Visit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSSPV
 
 ## 2. Definition

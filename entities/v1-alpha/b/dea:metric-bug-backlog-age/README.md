@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bug Backlog Age** (BBA) in the OpenDEA
 - **Name:** Bug Backlog Age
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BBA
 
 ## 2. Definition

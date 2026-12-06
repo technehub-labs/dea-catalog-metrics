@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance System Alert Triage Time** 
 - **Name:** Compliance System Alert Triage Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSAT
 
 ## 2. Definition

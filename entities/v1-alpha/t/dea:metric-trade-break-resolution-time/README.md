@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trade Break Resolution Time** (TBRT) i
 - **Name:** Trade Break Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TBRT
 
 ## 2. Definition

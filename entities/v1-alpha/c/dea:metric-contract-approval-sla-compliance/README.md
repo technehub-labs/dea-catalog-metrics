@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract Approval SLA Compliance** (CA
 - **Name:** Contract Approval SLA Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CASLAC
 
 ## 2. Definition

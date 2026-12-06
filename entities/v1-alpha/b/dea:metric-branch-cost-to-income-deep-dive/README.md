@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Branch Cost-to-Income (Deep Dive)** (B
 - **Name:** Branch Cost-to-Income (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCI-D
 
 ## 2. Definition

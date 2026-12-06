@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Target Costing Gap** (TCG) in the Open
 - **Name:** Target Costing Gap
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCG
 
 ## 2. Definition

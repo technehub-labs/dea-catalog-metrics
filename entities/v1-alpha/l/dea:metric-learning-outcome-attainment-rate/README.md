@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Learning Outcome Attainment Rate** (LO
 - **Name:** Learning Outcome Attainment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LOATR
 
 ## 2. Definition

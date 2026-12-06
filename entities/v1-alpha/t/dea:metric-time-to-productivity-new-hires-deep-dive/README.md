@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Productivity - New Hires (Deep
 - **Name:** Time to Productivity - New Hires (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTP-D2
 
 ## 2. Definition

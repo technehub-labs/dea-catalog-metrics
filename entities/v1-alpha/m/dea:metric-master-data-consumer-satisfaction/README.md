@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Master Data Consumer Satisfaction** (M
 - **Name:** Master Data Consumer Satisfaction
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDCS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue Growth Rate** (RGR) in the Ope
 - **Name:** Revenue Growth Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RGR
 
 ## 2. Definition

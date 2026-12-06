@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CI Queue Time - 90th Percentile** (CIQ
 - **Name:** CI Queue Time - 90th Percentile
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIQT90
 
 ## 2. Definition

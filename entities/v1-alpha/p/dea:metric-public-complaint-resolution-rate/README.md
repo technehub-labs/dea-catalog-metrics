@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Public Complaint Resolution Rate** (PC
 - **Name:** Public Complaint Resolution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCRR
 
 ## 2. Definition

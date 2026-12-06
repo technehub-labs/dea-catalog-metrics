@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Border Payment Cost Ratio** (CBP
 - **Name:** Cross-Border Payment Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CBPCR
 
 ## 2. Definition

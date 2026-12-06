@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Voluntary Turnover Rate** (VTR) in the
 - **Name:** Voluntary Turnover Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VTR
 
 ## 2. Definition

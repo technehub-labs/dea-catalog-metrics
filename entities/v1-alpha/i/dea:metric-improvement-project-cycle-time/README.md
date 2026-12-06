@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Improvement Project Cycle Time** (IPCT
 - **Name:** Improvement Project Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IPCT
 
 ## 2. Definition

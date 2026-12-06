@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Surgical Case Cancellation Rate (Deep 
 - **Name:** Surgical Case Cancellation Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCCR-D
 
 ## 2. Definition

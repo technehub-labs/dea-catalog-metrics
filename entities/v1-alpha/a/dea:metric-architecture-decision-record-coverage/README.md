@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Architecture Decision Record Coverage*
 - **Name:** Architecture Decision Record Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADRC
 
 ## 2. Definition

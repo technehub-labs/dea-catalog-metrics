@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-System Master Alignment Rate** (
 - **Name:** Cross-System Master Alignment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSMAR
 
 ## 2. Definition

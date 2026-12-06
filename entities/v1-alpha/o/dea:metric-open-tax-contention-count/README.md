@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Open Tax Contention Count** (OTCC) in 
 - **Name:** Open Tax Contention Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTCC
 
 ## 2. Definition

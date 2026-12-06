@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Die Yield (Deep Dive)** (DYL-D) in the
 - **Name:** Die Yield (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DYL-D
 
 ## 2. Definition

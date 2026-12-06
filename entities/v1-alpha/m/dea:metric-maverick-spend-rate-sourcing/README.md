@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maverick Spend Rate (Sourcing)** (MSR-
 - **Name:** Maverick Spend Rate (Sourcing)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSR-SS
 
 ## 2. Definition

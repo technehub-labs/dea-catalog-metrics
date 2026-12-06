@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Turnaround Day Performance** (TDP) in 
 - **Name:** Turnaround Day Performance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDP
 
 ## 2. Definition

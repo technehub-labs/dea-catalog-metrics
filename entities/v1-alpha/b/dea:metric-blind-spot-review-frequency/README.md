@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Blind Spot Review Frequency** (BSRF) i
 - **Name:** Blind Spot Review Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSRF
 
 ## 2. Definition

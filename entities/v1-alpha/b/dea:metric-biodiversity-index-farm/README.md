@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Biodiversity Index - Farm** (BIF) in t
 - **Name:** Biodiversity Index - Farm
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BIF
 
 ## 2. Definition

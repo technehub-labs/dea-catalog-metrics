@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deep Clean Cycle Completion** (DCCC) i
 - **Name:** Deep Clean Cycle Completion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCCC
 
 ## 2. Definition

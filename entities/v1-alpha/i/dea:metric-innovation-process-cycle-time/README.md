@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Innovation Process Cycle Time** (IPCT-
 - **Name:** Innovation Process Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IPCT-BSC
 
 ## 2. Definition

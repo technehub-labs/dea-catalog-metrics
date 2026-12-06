@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Promoter Score** (NPS) in the Open
 - **Name:** Net Promoter Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NPS
 
 ## 2. Definition

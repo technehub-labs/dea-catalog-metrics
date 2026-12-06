@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rework Rate** (RWR) in the OpenDEAM Me
 - **Name:** Rework Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RWR
 
 ## 2. Definition

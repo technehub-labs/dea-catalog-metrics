@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Operating Model Span and Layer Index**
 - **Name:** Operating Model Span and Layer Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OSLI
 
 ## 2. Definition

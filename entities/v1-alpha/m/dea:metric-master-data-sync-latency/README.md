@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Master Data Sync Latency** (MDSL) in t
 - **Name:** Master Data Sync Latency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDSL
 
 ## 2. Definition

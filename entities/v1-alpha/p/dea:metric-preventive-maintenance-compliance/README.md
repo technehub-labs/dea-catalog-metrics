@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Preventive Maintenance Compliance** (P
 - **Name:** Preventive Maintenance Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMC
 
 ## 2. Definition

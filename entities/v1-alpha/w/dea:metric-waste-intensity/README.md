@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Waste Intensity** (WI) in the OpenDEAM
 - **Name:** Waste Intensity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WI
 
 ## 2. Definition

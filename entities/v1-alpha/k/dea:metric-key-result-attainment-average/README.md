@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Key Result Attainment Average** (KRAA-
 - **Name:** Key Result Attainment Average
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KRAA-OKR
 
 ## 2. Definition

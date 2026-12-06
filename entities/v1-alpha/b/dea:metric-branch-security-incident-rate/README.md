@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Branch Security Incident Rate** (BSIR)
 - **Name:** Branch Security Incident Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSIR
 
 ## 2. Definition

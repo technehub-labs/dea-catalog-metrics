@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Check per Guest (Deep Dive)** 
 - **Name:** Average Check per Guest (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACPG-D
 
 ## 2. Definition

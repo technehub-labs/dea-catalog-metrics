@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Exception Approval Cycle Time** (EACT-
 - **Name:** Exception Approval Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EACT-IR
 
 ## 2. Definition

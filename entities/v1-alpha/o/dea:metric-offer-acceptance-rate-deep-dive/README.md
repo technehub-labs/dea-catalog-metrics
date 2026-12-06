@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Offer Acceptance Rate (Deep Dive)** (O
 - **Name:** Offer Acceptance Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OARDD
 
 ## 2. Definition

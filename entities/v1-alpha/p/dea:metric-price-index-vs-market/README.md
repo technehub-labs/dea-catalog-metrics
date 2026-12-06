@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Price Index vs Market** (PIM) in the O
 - **Name:** Price Index vs Market
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIM
 
 ## 2. Definition

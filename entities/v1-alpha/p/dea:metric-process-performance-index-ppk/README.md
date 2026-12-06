@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Performance Index (Ppk)** (PPK
 - **Name:** Process Performance Index (Ppk)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPKS
 
 ## 2. Definition

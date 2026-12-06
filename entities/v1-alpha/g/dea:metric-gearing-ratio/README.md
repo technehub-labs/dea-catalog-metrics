@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gearing Ratio** (GR) in the OpenDEAM M
 - **Name:** Gearing Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GR
 
 ## 2. Definition

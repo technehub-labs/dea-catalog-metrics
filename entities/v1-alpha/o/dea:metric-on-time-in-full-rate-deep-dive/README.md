@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Time In-Full Rate (Deep Dive)** (OT
 - **Name:** On-Time In-Full Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTIFDD
 
 ## 2. Definition

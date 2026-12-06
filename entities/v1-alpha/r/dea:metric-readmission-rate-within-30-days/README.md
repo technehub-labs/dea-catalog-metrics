@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Readmission Rate within 30 Days** (RR3
 - **Name:** Readmission Rate within 30 Days
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RR30
 
 ## 2. Definition

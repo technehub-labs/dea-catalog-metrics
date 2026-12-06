@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Payment Default Rate** (FPDR) in
 - **Name:** First Payment Default Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPDR
 
 ## 2. Definition

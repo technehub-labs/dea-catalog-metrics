@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Forecast Bias Ratio** (FBR-SC) in the 
 - **Name:** Forecast Bias Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FBR-SC
 
 ## 2. Definition

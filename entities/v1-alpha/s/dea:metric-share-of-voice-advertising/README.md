@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Share of Voice (Advertising)** (SOVDD)
 - **Name:** Share of Voice (Advertising)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOVDD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cargo Damage Claim Rate (Maritime)** (
 - **Name:** Cargo Damage Claim Rate (Maritime)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDRM
 
 ## 2. Definition

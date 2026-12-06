@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Load Test Baseline Adherence** (LTBA-Q
 - **Name:** Load Test Baseline Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LTBA-QA
 
 ## 2. Definition

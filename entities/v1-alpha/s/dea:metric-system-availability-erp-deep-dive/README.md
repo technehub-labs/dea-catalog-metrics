@@ -8,7 +8,7 @@ Candidate Performance Metric record for **System Availability - ERP (Deep Dive)*
 - **Name:** System Availability - ERP (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAE-D
 
 ## 2. Definition

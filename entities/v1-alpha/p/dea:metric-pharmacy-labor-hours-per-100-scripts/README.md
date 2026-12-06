@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pharmacy Labor Hours per 100 Scripts**
 - **Name:** Pharmacy Labor Hours per 100 Scripts
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLH100
 
 ## 2. Definition

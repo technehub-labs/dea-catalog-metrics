@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cure Rate (Delinquency)** (CRD-CC) in 
 - **Name:** Cure Rate (Delinquency)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRD-CC
 
 ## 2. Definition

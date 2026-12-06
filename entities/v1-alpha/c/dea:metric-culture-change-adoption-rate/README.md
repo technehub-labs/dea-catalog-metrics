@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Culture Change Adoption Rate** (CCAR) 
 - **Name:** Culture Change Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCAR
 
 ## 2. Definition

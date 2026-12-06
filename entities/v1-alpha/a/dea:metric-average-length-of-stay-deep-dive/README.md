@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Length of Stay (Deep Dive)** (
 - **Name:** Average Length of Stay (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ALOS-D
 
 ## 2. Definition

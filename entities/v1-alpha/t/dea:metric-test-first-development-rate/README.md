@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Test-First Development Rate** (TFDR) i
 - **Name:** Test-First Development Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TFDR
 
 ## 2. Definition

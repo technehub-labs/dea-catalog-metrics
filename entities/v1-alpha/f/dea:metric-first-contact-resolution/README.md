@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Contact Resolution** (FCR) in th
 - **Name:** First Contact Resolution
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCR
 
 ## 2. Definition

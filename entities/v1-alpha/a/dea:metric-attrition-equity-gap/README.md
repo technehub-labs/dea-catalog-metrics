@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attrition Equity Gap** (AEG-DEI) in th
 - **Name:** Attrition Equity Gap
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AEG-DEI
 
 ## 2. Definition

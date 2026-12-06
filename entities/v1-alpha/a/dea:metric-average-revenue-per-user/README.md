@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Revenue per User** (ARPU) in t
 - **Name:** Average Revenue per User
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARPU
 
 ## 2. Definition

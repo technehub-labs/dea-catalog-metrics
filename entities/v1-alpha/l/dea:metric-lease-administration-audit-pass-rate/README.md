@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lease Administration Audit Pass Rate**
 - **Name:** Lease Administration Audit Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LAAP
 
 ## 2. Definition

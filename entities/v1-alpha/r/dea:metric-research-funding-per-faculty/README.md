@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Research Funding per Faculty** (RFF) i
 - **Name:** Research Funding per Faculty
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFF
 
 ## 2. Definition

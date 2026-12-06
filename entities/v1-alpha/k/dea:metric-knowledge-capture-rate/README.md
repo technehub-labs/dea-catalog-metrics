@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Knowledge Capture Rate** (KCR-K) in th
 - **Name:** Knowledge Capture Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KCR-K
 
 ## 2. Definition

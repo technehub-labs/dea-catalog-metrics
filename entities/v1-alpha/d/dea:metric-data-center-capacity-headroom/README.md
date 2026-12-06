@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Center Capacity Headroom** (DCCH)
 - **Name:** Data Center Capacity Headroom
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCCH
 
 ## 2. Definition

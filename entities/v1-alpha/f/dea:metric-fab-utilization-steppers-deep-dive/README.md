@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fab Utilization - Steppers (Deep Dive)
 - **Name:** Fab Utilization - Steppers (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FUS-D
 
 ## 2. Definition

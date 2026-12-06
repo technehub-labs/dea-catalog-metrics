@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shrinkage of Dye Batch** (SDB) in the 
 - **Name:** Shrinkage of Dye Batch
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDB
 
 ## 2. Definition

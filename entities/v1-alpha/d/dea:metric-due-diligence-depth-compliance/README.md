@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Due Diligence Depth Compliance** (DDDC
 - **Name:** Due Diligence Depth Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDDC
 
 ## 2. Definition

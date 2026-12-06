@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Personal Data Inventory Coverage** (PD
 - **Name:** Personal Data Inventory Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDIC
 
 ## 2. Definition

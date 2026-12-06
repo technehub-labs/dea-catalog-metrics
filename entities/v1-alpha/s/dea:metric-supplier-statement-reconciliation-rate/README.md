@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Statement Reconciliation Rate
 - **Name:** Supplier Statement Reconciliation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSRR
 
 ## 2. Definition

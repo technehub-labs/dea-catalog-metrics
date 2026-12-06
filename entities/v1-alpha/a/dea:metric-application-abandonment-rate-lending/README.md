@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Application Abandonment Rate (Lending)
 - **Name:** Application Abandonment Rate (Lending)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AAR-L
 
 ## 2. Definition

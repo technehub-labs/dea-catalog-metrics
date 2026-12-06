@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Training Utilization Rate** (TUR) in t
 - **Name:** Training Utilization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TUR
 
 ## 2. Definition

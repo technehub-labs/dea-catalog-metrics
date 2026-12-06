@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Threat Intel Analyst Utilization** (TI
 - **Name:** Threat Intel Analyst Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TIAU
 
 ## 2. Definition

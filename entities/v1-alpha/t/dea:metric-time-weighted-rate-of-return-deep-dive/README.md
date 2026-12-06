@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time-Weighted Rate of Return (Deep Div
 - **Name:** Time-Weighted Rate of Return (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TWRR-D
 
 ## 2. Definition

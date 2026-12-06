@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance Dashboard Currency** (CDC) 
 - **Name:** Compliance Dashboard Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDC
 
 ## 2. Definition

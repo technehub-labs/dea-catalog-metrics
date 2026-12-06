@@ -8,7 +8,7 @@ Candidate Performance Metric record for **All-In Sustaining Cost** (AISC) in the
 - **Name:** All-In Sustaining Cost
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AISC
 
 ## 2. Definition

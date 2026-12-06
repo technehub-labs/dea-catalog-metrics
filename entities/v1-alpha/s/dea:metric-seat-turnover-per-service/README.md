@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Seat Turnover per Service** (STPS) in 
 - **Name:** Seat Turnover per Service
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STPS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Direct Material Usage Variance** (DMUV
 - **Name:** Direct Material Usage Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DMUV
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Accounts Payable Turnover** (APT) in t
 - **Name:** Accounts Payable Turnover
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Key Control Design Adequacy Rate** (KC
 - **Name:** Key Control Design Adequacy Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KCDAR
 
 ## 2. Definition

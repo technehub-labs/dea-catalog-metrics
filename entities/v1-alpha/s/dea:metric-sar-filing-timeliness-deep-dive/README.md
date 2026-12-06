@@ -8,7 +8,7 @@ Candidate Performance Metric record for **SAR Filing Timeliness (Deep Dive)** (S
 - **Name:** SAR Filing Timeliness (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SFT-D
 
 ## 2. Definition

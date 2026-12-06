@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Audience Share** (ASH) in the OpenDEAM
 - **Name:** Audience Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASH
 
 ## 2. Definition

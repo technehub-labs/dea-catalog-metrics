@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Post-Campaign Report Turnaround** (PCR
 - **Name:** Post-Campaign Report Turnaround
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCRT
 
 ## 2. Definition

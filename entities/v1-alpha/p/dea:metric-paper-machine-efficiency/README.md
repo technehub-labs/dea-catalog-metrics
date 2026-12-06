@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Paper Machine Efficiency** (PME) in th
 - **Name:** Paper Machine Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PME
 
 ## 2. Definition

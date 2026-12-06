@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Inspection Completion Rate*
 - **Name:** Regulatory Inspection Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RICR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Response Time to Online Reviews** (RTO
 - **Name:** Response Time to Online Reviews
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTOR
 
 ## 2. Definition

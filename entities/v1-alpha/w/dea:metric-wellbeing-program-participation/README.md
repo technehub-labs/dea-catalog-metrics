@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Wellbeing Program Participation** (WPP
 - **Name:** Wellbeing Program Participation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WPP
 
 ## 2. Definition

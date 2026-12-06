@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per 1,000 Inference Tokens** (CP1
 - **Name:** Cost per 1,000 Inference Tokens
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CP1KT
 
 ## 2. Definition

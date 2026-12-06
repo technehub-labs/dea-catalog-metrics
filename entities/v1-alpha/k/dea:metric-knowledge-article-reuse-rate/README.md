@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Knowledge Article Reuse Rate** (KARR) 
 - **Name:** Knowledge Article Reuse Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KARR
 
 ## 2. Definition

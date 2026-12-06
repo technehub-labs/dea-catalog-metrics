@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Journey Handoff Failure Rate** (
 - **Name:** Cross-Journey Handoff Failure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** JHFR
 
 ## 2. Definition

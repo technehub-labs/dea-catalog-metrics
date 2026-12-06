@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Commission and Spread Cost Ratio** (CS
 - **Name:** Commission and Spread Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSCR-IM
 
 ## 2. Definition

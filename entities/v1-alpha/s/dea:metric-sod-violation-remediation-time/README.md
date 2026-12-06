@@ -8,7 +8,7 @@ Candidate Performance Metric record for **SoD Violation Remediation Time** (SODV
 - **Name:** SoD Violation Remediation Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SODVRT
 
 ## 2. Definition

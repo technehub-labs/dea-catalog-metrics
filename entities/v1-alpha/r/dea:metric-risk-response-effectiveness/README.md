@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk Response Effectiveness** (RRE) in
 - **Name:** Risk Response Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRE
 
 ## 2. Definition

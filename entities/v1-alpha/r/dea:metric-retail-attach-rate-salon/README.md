@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Retail Attach Rate (Salon)** (RAR-S) i
 - **Name:** Retail Attach Rate (Salon)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RAR-S
 
 ## 2. Definition

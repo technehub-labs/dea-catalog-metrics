@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Underwriting Discount Depth** 
 - **Name:** Average Underwriting Discount Depth
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AUDD
 
 ## 2. Definition

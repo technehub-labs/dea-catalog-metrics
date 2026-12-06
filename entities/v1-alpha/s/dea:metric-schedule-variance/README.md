@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Schedule Variance** (SV) in the OpenDE
 - **Name:** Schedule Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SV
 
 ## 2. Definition

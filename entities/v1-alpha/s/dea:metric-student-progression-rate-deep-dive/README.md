@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Student Progression Rate (Deep Dive)**
 - **Name:** Student Progression Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPR-D
 
 ## 2. Definition

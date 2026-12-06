@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Software License True-up Variance** (S
 - **Name:** Software License True-up Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLTV-ITFM
 
 ## 2. Definition

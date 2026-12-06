@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Retention Parity Ratio** (RTP) in the 
 - **Name:** Retention Parity Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTP
 
 ## 2. Definition

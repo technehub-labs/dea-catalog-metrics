@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Weibull Shape Parameter Confidence** (
 - **Name:** Weibull Shape Parameter Confidence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WSPC
 
 ## 2. Definition

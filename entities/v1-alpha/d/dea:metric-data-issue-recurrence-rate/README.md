@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Issue Recurrence Rate** (DIRR) in
 - **Name:** Data Issue Recurrence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DIRR
 
 ## 2. Definition

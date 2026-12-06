@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contribution Margin per Unit (Deep Div
 - **Name:** Contribution Margin per Unit (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CMPUD
 
 ## 2. Definition

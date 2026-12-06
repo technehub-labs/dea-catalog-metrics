@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Backup Restore Test Pass Rate** (BRT-P
 - **Name:** Backup Restore Test Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRT-PR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Load Forecast Accuracy (Grid)** (LFA) 
 - **Name:** Load Forecast Accuracy (Grid)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LFA
 
 ## 2. Definition

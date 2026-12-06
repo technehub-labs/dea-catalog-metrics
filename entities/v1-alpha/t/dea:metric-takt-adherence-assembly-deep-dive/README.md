@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Takt Adherence (Assembly Deep Dive)** 
 - **Name:** Takt Adherence (Assembly Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TA-D
 
 ## 2. Definition

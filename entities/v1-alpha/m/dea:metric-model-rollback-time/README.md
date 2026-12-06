@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Rollback Time** (MRBT) in the Op
 - **Name:** Model Rollback Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRBT
 
 ## 2. Definition

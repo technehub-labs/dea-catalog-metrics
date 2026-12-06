@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Automated Control Coverage** (ACC-IC) 
 - **Name:** Automated Control Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACC-IC
 
 ## 2. Definition

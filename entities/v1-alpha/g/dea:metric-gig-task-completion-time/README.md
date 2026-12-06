@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gig Task Completion Time** (GTCT) in t
 - **Name:** Gig Task Completion Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GTCT
 
 ## 2. Definition

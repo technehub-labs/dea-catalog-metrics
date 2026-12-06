@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fraud Rate (Transaction Value)** (FRTV
 - **Name:** Fraud Rate (Transaction Value)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRTV
 
 ## 2. Definition

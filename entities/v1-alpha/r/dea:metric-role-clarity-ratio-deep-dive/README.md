@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Role Clarity Ratio (Deep Dive)** (RCRD
 - **Name:** Role Clarity Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCRD
 
 ## 2. Definition

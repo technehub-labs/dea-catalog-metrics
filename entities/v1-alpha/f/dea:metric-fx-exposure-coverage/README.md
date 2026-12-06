@@ -8,7 +8,7 @@ Candidate Performance Metric record for **FX Exposure Coverage** (FXC) in the Op
 - **Name:** FX Exposure Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FXC
 
 ## 2. Definition

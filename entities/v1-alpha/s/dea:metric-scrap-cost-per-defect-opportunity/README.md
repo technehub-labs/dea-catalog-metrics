@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scrap Cost per Defect Opportunity** (S
 - **Name:** Scrap Cost per Defect Opportunity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCPDO
 
 ## 2. Definition

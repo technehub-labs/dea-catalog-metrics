@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Load Factor (Energy)** (LFE) in the Op
 - **Name:** Load Factor (Energy)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LFE
 
 ## 2. Definition

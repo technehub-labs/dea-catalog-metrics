@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Disparate Impact Ratio** (DIR-AI) in t
 - **Name:** Disparate Impact Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DIR-AI
 
 ## 2. Definition

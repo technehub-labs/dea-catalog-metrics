@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Investment Mix Balance** (PI
 - **Name:** Portfolio Investment Mix Balance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIMB
 
 ## 2. Definition

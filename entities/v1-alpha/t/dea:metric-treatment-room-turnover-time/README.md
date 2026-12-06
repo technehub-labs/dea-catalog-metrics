@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Treatment Room Turnover Time** (TRTT) 
 - **Name:** Treatment Room Turnover Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TRTT
 
 ## 2. Definition

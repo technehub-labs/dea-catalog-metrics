@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Safety Incident Rate (Field)** (SIR-F)
 - **Name:** Safety Incident Rate (Field)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIR-F
 
 ## 2. Definition

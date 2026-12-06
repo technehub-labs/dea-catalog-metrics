@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Safety Event Rate (Deep Dive)*
 - **Name:** Process Safety Event Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSER-D
 
 ## 2. Definition

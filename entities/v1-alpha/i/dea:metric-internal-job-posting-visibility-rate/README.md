@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Internal Job Posting Visibility Rate**
 - **Name:** Internal Job Posting Visibility Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IJPVR
 
 ## 2. Definition

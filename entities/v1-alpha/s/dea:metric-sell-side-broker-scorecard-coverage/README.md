@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sell-Side Broker Scorecard Coverage** 
 - **Name:** Sell-Side Broker Scorecard Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SBSC
 
 ## 2. Definition

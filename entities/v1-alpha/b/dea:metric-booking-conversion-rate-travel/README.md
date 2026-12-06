@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Booking Conversion Rate (Travel)** (BC
 - **Name:** Booking Conversion Rate (Travel)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCR-T
 
 ## 2. Definition

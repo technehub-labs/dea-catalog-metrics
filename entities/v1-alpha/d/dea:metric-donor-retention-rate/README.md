@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Donor Retention Rate** (DRR-N) in the 
 - **Name:** Donor Retention Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRR-N
 
 ## 2. Definition

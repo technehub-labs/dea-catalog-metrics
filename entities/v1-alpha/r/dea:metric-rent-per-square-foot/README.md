@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rent per Square Foot** (RPSF) in the O
 - **Name:** Rent per Square Foot
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPSF
 
 ## 2. Definition

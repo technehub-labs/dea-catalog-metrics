@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trial-to-Paid Conversion (Deep Dive)**
 - **Name:** Trial-to-Paid Conversion (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTPC-D
 
 ## 2. Definition

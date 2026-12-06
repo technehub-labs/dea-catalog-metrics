@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Merit Budget Utilization** (MBU-PAY) i
 - **Name:** Merit Budget Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MBU-PAY
 
 ## 2. Definition

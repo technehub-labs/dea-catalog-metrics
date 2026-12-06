@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sanctions Screening Coverage** (SSC-FC
 - **Name:** Sanctions Screening Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSC-FC
 
 ## 2. Definition

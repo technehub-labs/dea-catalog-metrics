@@ -8,7 +8,7 @@ Candidate Performance Metric record for **App Release Cadence** (ARC-MOB) in the
 - **Name:** App Release Cadence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARC-MOB
 
 ## 2. Definition

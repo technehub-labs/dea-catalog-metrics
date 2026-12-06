@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inventory Plan Accuracy** (IPA-S) in t
 - **Name:** Inventory Plan Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IPA-S
 
 ## 2. Definition

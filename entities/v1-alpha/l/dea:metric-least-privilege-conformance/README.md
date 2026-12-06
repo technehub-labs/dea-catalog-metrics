@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Least Privilege Conformance** (LPC-CS)
 - **Name:** Least Privilege Conformance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LPC-CS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Chemical Spill Containment Rate** (CSC
 - **Name:** Chemical Spill Containment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSCR2
 
 ## 2. Definition

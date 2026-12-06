@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Batch Schedule Adherence (Chemicals)**
 - **Name:** Batch Schedule Adherence (Chemicals)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSA-C
 
 ## 2. Definition

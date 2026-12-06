@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Needle Detection Pass Rate** (NDPR) in
 - **Name:** Needle Detection Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NDPR
 
 ## 2. Definition

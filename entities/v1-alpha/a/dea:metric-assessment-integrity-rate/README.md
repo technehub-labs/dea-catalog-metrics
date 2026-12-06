@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Assessment Integrity Rate** (ASIR) in 
 - **Name:** Assessment Integrity Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASIR
 
 ## 2. Definition

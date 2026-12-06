@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Energy Intensity** (EI) in the OpenDEA
 - **Name:** Energy Intensity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EI
 
 ## 2. Definition

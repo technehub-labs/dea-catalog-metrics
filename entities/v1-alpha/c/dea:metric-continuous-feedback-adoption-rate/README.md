@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Continuous Feedback Adoption Rate** (C
 - **Name:** Continuous Feedback Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFAR-OKR
 
 ## 2. Definition

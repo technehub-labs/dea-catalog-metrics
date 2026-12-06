@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Off-Topic Records Ratio** (OTRR) in th
 - **Name:** Off-Topic Records Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTRR
 
 ## 2. Definition

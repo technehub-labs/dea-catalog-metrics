@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Network Device CPU Saturation Rate** (
 - **Name:** Network Device CPU Saturation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NDCPU
 
 ## 2. Definition

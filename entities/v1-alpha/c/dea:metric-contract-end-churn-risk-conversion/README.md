@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract End Churn Risk Conversion** (
 - **Name:** Contract End Churn Risk Conversion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CERC
 
 ## 2. Definition

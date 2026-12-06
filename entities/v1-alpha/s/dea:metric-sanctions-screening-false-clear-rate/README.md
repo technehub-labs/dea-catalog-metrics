@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sanctions Screening False Clear Rate**
 - **Name:** Sanctions Screening False Clear Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSFCR
 
 ## 2. Definition

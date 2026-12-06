@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per FTE (Deep Dive)** (RPFTE) 
 - **Name:** Revenue per FTE (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPFTE
 
 ## 2. Definition

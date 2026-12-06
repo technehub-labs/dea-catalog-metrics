@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategy Communication Reach** (SCHR) 
 - **Name:** Strategy Communication Reach
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCHR
 
 ## 2. Definition

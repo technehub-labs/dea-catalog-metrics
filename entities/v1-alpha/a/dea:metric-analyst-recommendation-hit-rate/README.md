@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Analyst Recommendation Hit Rate** (ARH
 - **Name:** Analyst Recommendation Hit Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARHR
 
 ## 2. Definition

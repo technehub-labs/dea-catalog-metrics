@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Equipment Availability (Cleaning Fleet
 - **Name:** Equipment Availability (Cleaning Fleet)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EAF-C
 
 ## 2. Definition

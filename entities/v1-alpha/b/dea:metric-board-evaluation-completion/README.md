@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Board Evaluation Completion** (BEC) in
 - **Name:** Board Evaluation Completion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BEC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **No-Show Rate (Salon)** (NSR-S) in the 
 - **Name:** No-Show Rate (Salon)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NSR-S
 
 ## 2. Definition

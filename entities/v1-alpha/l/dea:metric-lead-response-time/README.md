@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lead Response Time** (LRT) in the Open
 - **Name:** Lead Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LRT
 
 ## 2. Definition

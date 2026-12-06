@@ -8,7 +8,7 @@ Candidate Performance Metric record for **System Average Interruption Frequency 
 - **Name:** System Average Interruption Frequency Index (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAIFI-D
 
 ## 2. Definition

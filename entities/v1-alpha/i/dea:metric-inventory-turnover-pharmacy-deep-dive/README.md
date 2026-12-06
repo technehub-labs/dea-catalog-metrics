@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inventory Turnover - Pharmacy (Deep Di
 - **Name:** Inventory Turnover - Pharmacy (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITP-D
 
 ## 2. Definition

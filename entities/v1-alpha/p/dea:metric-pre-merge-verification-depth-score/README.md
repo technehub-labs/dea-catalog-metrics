@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pre-Merge Verification Depth Score** (
 - **Name:** Pre-Merge Verification Depth Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMVDS
 
 ## 2. Definition

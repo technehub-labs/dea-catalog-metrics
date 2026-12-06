@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Control Test Sampling Sufficiency Rate
 - **Name:** Control Test Sampling Sufficiency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTSSR
 
 ## 2. Definition

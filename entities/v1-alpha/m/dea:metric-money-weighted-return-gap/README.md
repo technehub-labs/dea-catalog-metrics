@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Money-Weighted Return Gap** (MWRG) in 
 - **Name:** Money-Weighted Return Gap
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MWRG
 
 ## 2. Definition

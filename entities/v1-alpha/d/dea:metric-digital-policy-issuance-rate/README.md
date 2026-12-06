@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Policy Issuance Rate** (DPIR) 
 - **Name:** Digital Policy Issuance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPIR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Analytics Request Cycle Time** (ARCT-D
 - **Name:** Analytics Request Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARCT-D
 
 ## 2. Definition

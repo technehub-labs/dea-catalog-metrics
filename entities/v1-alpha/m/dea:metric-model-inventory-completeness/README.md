@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Inventory Completeness** (MIC-AI
 - **Name:** Model Inventory Completeness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MIC-AI
 
 ## 2. Definition

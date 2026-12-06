@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Pass Yield** (FPY) in the OpenDE
 - **Name:** First Pass Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPY
 
 ## 2. Definition

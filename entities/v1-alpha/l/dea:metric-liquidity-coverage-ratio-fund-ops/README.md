@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Liquidity Coverage Ratio (Fund Ops)** 
 - **Name:** Liquidity Coverage Ratio (Fund Ops)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCRFO
 
 ## 2. Definition

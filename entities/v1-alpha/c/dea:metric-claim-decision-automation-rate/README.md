@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Claim Decision Automation Rate** (CDAR
 - **Name:** Claim Decision Automation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDAR
 
 ## 2. Definition

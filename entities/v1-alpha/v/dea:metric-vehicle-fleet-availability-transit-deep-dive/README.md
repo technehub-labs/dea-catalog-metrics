@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vehicle Fleet Availability (Transit De
 - **Name:** Vehicle Fleet Availability (Transit Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VFA-D
 
 ## 2. Definition

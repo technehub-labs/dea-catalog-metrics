@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Key Control Operating Effectiveness Ra
 - **Name:** Key Control Operating Effectiveness Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KCOER
 
 ## 2. Definition

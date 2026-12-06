@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Technology Unit Cost per User (Deep Di
 - **Name:** Technology Unit Cost per User (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TUCU-D
 
 ## 2. Definition

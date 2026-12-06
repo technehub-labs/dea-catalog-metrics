@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gig Worker Retention (Repeat Providers
 - **Name:** Gig Worker Retention (Repeat Providers)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GWR
 
 ## 2. Definition

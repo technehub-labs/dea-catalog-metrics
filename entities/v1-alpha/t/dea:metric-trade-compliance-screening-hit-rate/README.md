@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trade Compliance Screening Hit Rate** 
 - **Name:** Trade Compliance Screening Hit Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCSH
 
 ## 2. Definition

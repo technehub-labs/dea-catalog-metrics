@@ -8,7 +8,7 @@ Candidate Performance Metric record for **F1 Score** (F1SC) in the OpenDEAM Metr
 - **Name:** F1 Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** F1SC
 
 ## 2. Definition

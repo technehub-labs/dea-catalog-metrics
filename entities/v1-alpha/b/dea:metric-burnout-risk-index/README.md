@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Burnout Risk Index** (BRI-EE) in the O
 - **Name:** Burnout Risk Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRI-EE
 
 ## 2. Definition

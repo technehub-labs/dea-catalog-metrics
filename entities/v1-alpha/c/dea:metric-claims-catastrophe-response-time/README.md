@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Claims Catastrophe Response Time** (CC
 - **Name:** Claims Catastrophe Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCRT
 
 ## 2. Definition

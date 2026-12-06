@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Contact Resolution (Utilities)**
 - **Name:** First Contact Resolution (Utilities)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCR-U
 
 ## 2. Definition

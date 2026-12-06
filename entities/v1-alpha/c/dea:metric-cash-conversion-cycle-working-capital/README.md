@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cash Conversion Cycle (Working Capital
 - **Name:** Cash Conversion Cycle (Working Capital)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCC
 
 ## 2. Definition

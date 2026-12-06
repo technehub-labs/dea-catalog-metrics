@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Takt Time Adherence** (TTA) in the Ope
 - **Name:** Takt Time Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTA
 
 ## 2. Definition

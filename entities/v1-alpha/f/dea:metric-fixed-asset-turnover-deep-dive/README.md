@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fixed Asset Turnover (Deep Dive)** (FA
 - **Name:** Fixed Asset Turnover (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FAT-D
 
 ## 2. Definition

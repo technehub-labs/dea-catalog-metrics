@@ -8,7 +8,7 @@ Candidate Performance Metric record for **RevPAR Index to Competitive Set** (RPI
 - **Name:** RevPAR Index to Competitive Set
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPI
 
 ## 2. Definition

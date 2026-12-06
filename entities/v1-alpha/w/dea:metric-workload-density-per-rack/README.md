@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Workload Density per Rack** (WDR) in t
 - **Name:** Workload Density per Rack
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WDR
 
 ## 2. Definition

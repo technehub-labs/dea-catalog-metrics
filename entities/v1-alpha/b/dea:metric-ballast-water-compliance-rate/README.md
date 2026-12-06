@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ballast Water Compliance Rate** (BWCR)
 - **Name:** Ballast Water Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BWCR
 
 ## 2. Definition

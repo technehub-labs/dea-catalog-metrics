@@ -1,17 +1,17 @@
 id: dea:metric-automation-oversight-burden
 name: Automation Oversight Burden
 type: Metric
-description: Automation Oversight Burden (AOB) counts the human oversight events attributable to an
-  automated path - escalations, scheduled reviews, and interventions - normalized per worker-day of
-  the roles operating it, expressed as events per worker-day (ratio). It reads the staffing cost of
-  supervision - where burden concentrates and whether the operating design keeps it sustainable. The
-  record counts events; it does not judge the people handling them. Lower values are better; gains
-  are read as improvement and losses as deterioration. Its use is not sector-specific; it supports
-  operating-design, staffing, and workforce-impact decisions.
+description: Automation Oversight Burden (AOB) counts the human oversight events attributable to an automated
+  path - escalations, scheduled reviews, and interventions - normalized per worker-day of the roles operating
+  it, expressed as events per worker-day (ratio). It reads the staffing cost of supervision - where burden
+  concentrates and whether the operating design keeps it sustainable. The record counts events; it does
+  not judge the people handling them. Lower values are better; gains are read as improvement and losses
+  as deterioration. Its use is not sector-specific; it supports operating-design, staffing, and workforce-impact
+  decisions.
 abbreviation: AOB
 unit: ratio
 version: 1.0.0
-lifecycle_status: candidate
+lifecycle_status: admitted
 subject_classification:
 - operations
 purpose_classification:
@@ -55,25 +55,35 @@ external_references:
   source_id: mama-metrics:card/worker-experience-impact
   url: https://github.com/Measuring-Automation-Managing-Autonomy/mama-metrics/blob/main/cards/worker-experience-impact.yaml
   relationship: broadens
-  note: The MAMA card is a three-component construct (workload profile, oversight burden, validated
-    survey); this record is the oversight-burden component stated as a standalone single-construct
-    metric. The card's baseline-before-change and no-sum rules govern the card; meaning boundaries
-    are managed in mama-metrics external/dea-mapping.yaml (version-pinned).
+  note: The MAMA card is a three-component construct (workload profile, oversight burden, validated survey);
+    this record is the oversight-burden component stated as a standalone single-construct metric. The
+    card's baseline-before-change and no-sum rules govern the card; meaning boundaries are managed in
+    mama-metrics external/dea-mapping.yaml (version-pinned).
   recorded_by: CR-MET-022
 metadata:
-  established_by: CR-MET-022
+  established_by: CR-MET-025
   established_at: '2026-11-04'
   change_history:
   - cr: CR-MET-022
     date: '2026-11-04'
-    change: Initial record, contributed from the oversight-burden component of the MAMA
-      worker-experience-impact card (proposed in CR-MET-021)
+    change: Initial record, contributed from the oversight-burden component of the MAMA worker-experience-impact
+      card (proposed in CR-MET-021)
+  - cr: CR-MET-025
+    date: '2026-12-06'
+    change: Admitted to canonical (orientation + measurement-nature detail per the CR-MET-025 rule tables)
+  orientation_basis: fallback/realized-conditions
 subject_concept: dea:subject-automation_oversight_burden
 measurement_nature: numeric
 quality:
   validation_rules:
-  - Events counted MUST be attributable to the automated path (its exceptions, reviews, and interventions); events of the manual path are out of scope.
+  - Events counted MUST be attributable to the automated path (its exceptions, reviews, and interventions);
+    events of the manual path are out of scope.
   - The operating roles in scope (the denominator population) MUST be stated with the value.
   known_limitations:
-  - Event counts do not weigh effort; a two-minute review and a two-hour rebuild count equally (pair with effort or cost measures when material).
+  - Event counts do not weigh effort; a two-minute review and a two-hour rebuild count equally (pair with
+    effort or cost measures when material).
   - Suppressed or off-system handling (shadow tooling) undercounts the burden.
+  measurement_evidence:
+  - MAMA (Measuring Automation & Measuring Autonomy) mama-metrics metric library v0.1.1 (CC-BY-4.0)
+orientation_classification: lagging
+measurement_nature_detail: Numeric measurement expressed in ratio.

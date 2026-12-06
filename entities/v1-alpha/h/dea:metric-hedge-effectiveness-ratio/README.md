@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hedge Effectiveness Ratio** (HER) in t
 - **Name:** Hedge Effectiveness Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HER
 
 ## 2. Definition

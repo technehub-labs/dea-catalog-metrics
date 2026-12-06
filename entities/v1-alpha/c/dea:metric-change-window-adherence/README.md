@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Change Window Adherence** (CWA-NW) in 
 - **Name:** Change Window Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CWA-NW
 
 ## 2. Definition

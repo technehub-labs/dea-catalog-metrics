@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Archival Compliance** (DAC-E) in 
 - **Name:** Data Archival Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DAC-E
 
 ## 2. Definition

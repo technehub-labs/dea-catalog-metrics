@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Aircraft Turnaround Time (Deep Dive)**
 - **Name:** Aircraft Turnaround Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TATDD
 
 ## 2. Definition

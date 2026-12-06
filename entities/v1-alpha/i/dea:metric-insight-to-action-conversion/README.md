@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Insight-to-Action Conversion** (I2AC) 
 - **Name:** Insight-to-Action Conversion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** I2AC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Touchless Processing Rate** (TPR-G) in
 - **Name:** Touchless Processing Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPR-G
 
 ## 2. Definition

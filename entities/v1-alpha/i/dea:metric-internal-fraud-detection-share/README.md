@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Internal Fraud Detection Share** (IFDS
 - **Name:** Internal Fraud Detection Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IFDS
 
 ## 2. Definition

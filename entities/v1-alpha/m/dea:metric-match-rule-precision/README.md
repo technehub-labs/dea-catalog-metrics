@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Match Rule Precision** (MRP-MD) in the
 - **Name:** Match Rule Precision
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRP-MD
 
 ## 2. Definition

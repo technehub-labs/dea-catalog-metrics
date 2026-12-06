@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Specificity** (MSPEC) in the Ope
 - **Name:** Model Specificity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSPEC
 
 ## 2. Definition

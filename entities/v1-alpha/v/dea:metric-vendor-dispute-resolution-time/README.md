@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Dispute Resolution Time** (VDRT
 - **Name:** Vendor Dispute Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VDRT
 
 ## 2. Definition

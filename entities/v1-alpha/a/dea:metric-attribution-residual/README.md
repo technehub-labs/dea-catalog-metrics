@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attribution Residual** (ATTR) in the O
 - **Name:** Attribution Residual
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATTR
 
 ## 2. Definition

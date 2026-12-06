@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First-Time Fix Rate (Field)** (FTFR-F)
 - **Name:** First-Time Fix Rate (Field)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTFR-F
 
 ## 2. Definition

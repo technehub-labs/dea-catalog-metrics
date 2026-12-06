@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Onboarding Completion Rate (Fitness)**
 - **Name:** Onboarding Completion Rate (Fitness)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCR-F
 
 ## 2. Definition

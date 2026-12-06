@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Benefits Tracking Coverage (PMO)** (BT
 - **Name:** Benefits Tracking Coverage (PMO)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BTC-P
 
 ## 2. Definition

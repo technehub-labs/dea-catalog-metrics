@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Score Distribution Drift** (SDDM) in t
 - **Name:** Score Distribution Drift
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDDM
 
 ## 2. Definition

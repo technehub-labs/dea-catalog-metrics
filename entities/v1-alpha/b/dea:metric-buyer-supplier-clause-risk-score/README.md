@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Buyer-Supplier Clause Risk Score** (BS
 - **Name:** Buyer-Supplier Clause Risk Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSCRS
 
 ## 2. Definition

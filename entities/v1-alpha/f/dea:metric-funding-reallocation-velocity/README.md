@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Funding Reallocation Velocity** (FRV) 
 - **Name:** Funding Reallocation Velocity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRV
 
 ## 2. Definition

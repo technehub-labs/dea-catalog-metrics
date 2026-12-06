@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Grid Losses Ratio (Technical plus Non-
 - **Name:** Grid Losses Ratio (Technical plus Non-Technical)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GLR
 
 ## 2. Definition

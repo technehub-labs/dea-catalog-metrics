@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Integration Cost Overrun Rate** (ICOR)
 - **Name:** Integration Cost Overrun Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICOR
 
 ## 2. Definition

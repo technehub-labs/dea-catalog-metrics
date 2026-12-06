@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ceremony Attendance Rate** (CAR-AG) in
 - **Name:** Ceremony Attendance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAR-AG
 
 ## 2. Definition

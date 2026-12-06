@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Saturation Headroom - 95th Percentile*
 - **Name:** Saturation Headroom - 95th Percentile
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SH95
 
 ## 2. Definition

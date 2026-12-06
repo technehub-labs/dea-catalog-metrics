@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Standing Privilege Reduction Rate** (S
 - **Name:** Standing Privilege Reduction Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPRR
 
 ## 2. Definition

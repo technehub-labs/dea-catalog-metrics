@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inclusive Design Review Coverage** (ID
 - **Name:** Inclusive Design Review Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IDRC
 
 ## 2. Definition

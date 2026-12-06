@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Governance Policy Adoption Rate**
 - **Name:** Data Governance Policy Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DGPRA
 
 ## 2. Definition

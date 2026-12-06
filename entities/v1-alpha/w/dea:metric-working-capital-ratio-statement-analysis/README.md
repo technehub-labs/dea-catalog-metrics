@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Working Capital Ratio (Statement Analy
 - **Name:** Working Capital Ratio (Statement Analysis)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WCRDD
 
 ## 2. Definition

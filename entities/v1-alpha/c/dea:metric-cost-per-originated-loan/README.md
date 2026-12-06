@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Originated Loan** (CPOL) in t
 - **Name:** Cost per Originated Loan
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPOL
 
 ## 2. Definition

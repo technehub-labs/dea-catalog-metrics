@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Carbon Intensity per Revenue** (CIR-S)
 - **Name:** Carbon Intensity per Revenue
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIR-S
 
 ## 2. Definition

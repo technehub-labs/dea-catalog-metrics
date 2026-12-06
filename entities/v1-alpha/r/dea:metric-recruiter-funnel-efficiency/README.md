@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recruiter Funnel Efficiency** (RFE-TA)
 - **Name:** Recruiter Funnel Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFE-TA
 
 ## 2. Definition

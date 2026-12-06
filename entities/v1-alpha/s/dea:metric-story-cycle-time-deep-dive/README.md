@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Story Cycle Time (Deep Dive)** (SCT-AG
 - **Name:** Story Cycle Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCT-AG
 
 ## 2. Definition

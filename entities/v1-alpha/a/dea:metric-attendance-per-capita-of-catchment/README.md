@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attendance per Capita of Catchment** (
 - **Name:** Attendance per Capita of Catchment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APCC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emergency Communication Reach Rate** (
 - **Name:** Emergency Communication Reach Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ECRR
 
 ## 2. Definition

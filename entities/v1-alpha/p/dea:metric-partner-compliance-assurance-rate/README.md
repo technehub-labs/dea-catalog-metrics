@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partner Compliance Assurance Rate** (P
 - **Name:** Partner Compliance Assurance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCAR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Youth Academy Progression Rate** (YAPR
 - **Name:** Youth Academy Progression Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** YAPR
 
 ## 2. Definition

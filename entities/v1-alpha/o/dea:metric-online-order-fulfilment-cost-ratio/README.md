@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Online Order Fulfilment Cost Ratio** (
 - **Name:** Online Order Fulfilment Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OOFCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Catalyst Lifetime Efficiency** (CLE) i
 - **Name:** Catalyst Lifetime Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLE
 
 ## 2. Definition

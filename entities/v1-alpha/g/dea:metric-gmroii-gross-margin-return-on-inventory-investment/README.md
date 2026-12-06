@@ -8,7 +8,7 @@ Candidate Performance Metric record for **GMROII (Gross Margin Return on Invento
 - **Name:** GMROII (Gross Margin Return on Inventory Investment)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GMROII
 
 ## 2. Definition

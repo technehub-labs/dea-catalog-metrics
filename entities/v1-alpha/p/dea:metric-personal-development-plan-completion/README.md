@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Personal Development Plan Completion**
 - **Name:** Personal Development Plan Completion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDPC
 
 ## 2. Definition

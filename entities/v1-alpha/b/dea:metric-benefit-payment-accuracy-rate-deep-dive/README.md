@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Benefit Payment Accuracy Rate (Deep Di
 - **Name:** Benefit Payment Accuracy Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BPADD
 
 ## 2. Definition

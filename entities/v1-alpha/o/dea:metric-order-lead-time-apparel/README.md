@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Lead Time (Apparel)** (OLT-A) in
 - **Name:** Order Lead Time (Apparel)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OLT-A
 
 ## 2. Definition

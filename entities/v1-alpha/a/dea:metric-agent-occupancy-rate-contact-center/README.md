@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Agent Occupancy Rate (Contact Center)*
 - **Name:** Agent Occupancy Rate (Contact Center)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AOR-CC
 
 ## 2. Definition

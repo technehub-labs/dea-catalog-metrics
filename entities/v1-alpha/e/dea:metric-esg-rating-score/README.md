@@ -8,7 +8,7 @@ Candidate Performance Metric record for **ESG Rating Score** (ESGR) in the OpenD
 - **Name:** ESG Rating Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESGR
 
 ## 2. Definition

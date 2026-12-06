@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Data Capture Compliance - Field*
 - **Name:** Asset Data Capture Compliance - Field
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADCC-F
 
 ## 2. Definition

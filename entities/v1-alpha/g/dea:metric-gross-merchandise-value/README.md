@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gross Merchandise Value** (GMV) in the
 - **Name:** Gross Merchandise Value
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GMV
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Toil Ratio** (TOILR) in the OpenDEAM M
 - **Name:** Toil Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TOILR
 
 ## 2. Definition

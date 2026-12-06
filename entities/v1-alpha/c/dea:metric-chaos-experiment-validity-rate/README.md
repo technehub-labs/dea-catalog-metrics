@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Chaos Experiment Validity Rate** (CEVR
 - **Name:** Chaos Experiment Validity Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CEVR
 
 ## 2. Definition

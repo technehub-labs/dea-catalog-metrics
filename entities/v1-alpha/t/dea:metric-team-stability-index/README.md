@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Team Stability Index** (TSI-AG) in the
 - **Name:** Team Stability Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSI-AG
 
 ## 2. Definition

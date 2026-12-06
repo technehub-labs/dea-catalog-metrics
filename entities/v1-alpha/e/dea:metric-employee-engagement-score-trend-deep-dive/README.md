@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Employee Engagement Score Trend (Deep 
 - **Name:** Employee Engagement Score Trend (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EEST-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Debt-to-Assets Ratio** (D/A) in the Op
 - **Name:** Debt-to-Assets Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** D/A
 
 ## 2. Definition

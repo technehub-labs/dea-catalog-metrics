@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Batch Yield** (BAY) in the OpenDEAM Me
 - **Name:** Batch Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BAY
 
 ## 2. Definition

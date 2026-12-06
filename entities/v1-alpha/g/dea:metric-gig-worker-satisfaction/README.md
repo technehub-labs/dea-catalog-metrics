@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gig Worker Satisfaction** (GWS) in the
 - **Name:** Gig Worker Satisfaction
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GWS
 
 ## 2. Definition

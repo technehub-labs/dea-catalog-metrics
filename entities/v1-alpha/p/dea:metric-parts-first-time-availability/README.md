@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Parts First-Time Availability** (PFTA)
 - **Name:** Parts First-Time Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PFTA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Energy Metering Coverage** (EMC-E) in 
 - **Name:** Energy Metering Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EMC-E
 
 ## 2. Definition

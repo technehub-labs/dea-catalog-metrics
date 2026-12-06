@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Human-in-the-Loop Coverage for High-Ri
 - **Name:** Human-in-the-Loop Coverage for High-Risk Decisions
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HITC
 
 ## 2. Definition

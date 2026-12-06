@@ -8,7 +8,7 @@ Candidate Performance Metric record for **New Agency Recruitment Ramp Time** (NA
 - **Name:** New Agency Recruitment Ramp Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NARR
 
 ## 2. Definition

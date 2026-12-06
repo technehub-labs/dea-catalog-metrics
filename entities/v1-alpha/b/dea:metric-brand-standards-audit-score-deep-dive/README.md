@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Brand Standards Audit Score (Deep Dive
 - **Name:** Brand Standards Audit Score (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSAS-D
 
 ## 2. Definition

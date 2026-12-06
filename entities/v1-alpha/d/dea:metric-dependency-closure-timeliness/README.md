@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dependency Closure Timeliness** (DCT-P
 - **Name:** Dependency Closure Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCT-PM
 
 ## 2. Definition

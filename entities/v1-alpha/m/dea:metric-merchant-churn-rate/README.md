@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Merchant Churn Rate** (MCR) in the Ope
 - **Name:** Merchant Churn Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCR
 
 ## 2. Definition

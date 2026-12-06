@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Purple Team Exercise Improvement Rate*
 - **Name:** Purple Team Exercise Improvement Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTEIR
 
 ## 2. Definition

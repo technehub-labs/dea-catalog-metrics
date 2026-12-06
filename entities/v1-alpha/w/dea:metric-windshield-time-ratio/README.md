@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Windshield Time Ratio** (WSTR-F) in th
 - **Name:** Windshield Time Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WSTR-F
 
 ## 2. Definition

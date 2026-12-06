@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Underwriting Decision Consistency** (U
 - **Name:** Underwriting Decision Consistency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UDC
 
 ## 2. Definition

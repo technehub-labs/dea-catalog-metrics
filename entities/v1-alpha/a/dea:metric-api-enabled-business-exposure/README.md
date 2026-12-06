@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API-Enabled Business Exposure** (AEBE)
 - **Name:** API-Enabled Business Exposure
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AEBE
 
 ## 2. Definition

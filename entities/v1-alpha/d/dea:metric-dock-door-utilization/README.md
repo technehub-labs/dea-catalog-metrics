@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dock Door Utilization** (DDU) in the O
 - **Name:** Dock Door Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDU
 
 ## 2. Definition

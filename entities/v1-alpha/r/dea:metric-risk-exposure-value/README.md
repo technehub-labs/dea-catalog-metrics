@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk Exposure Value** (REV) in the Ope
 - **Name:** Risk Exposure Value
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** REV
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capacity Forecast Accuracy (Data Cente
 - **Name:** Capacity Forecast Accuracy (Data Center)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFA-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Backlog Maintenance Hours** (BMH) in t
 - **Name:** Backlog Maintenance Hours
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BMH
 
 ## 2. Definition

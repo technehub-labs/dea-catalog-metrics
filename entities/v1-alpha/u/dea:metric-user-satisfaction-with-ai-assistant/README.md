@@ -8,7 +8,7 @@ Candidate Performance Metric record for **User Satisfaction with AI Assistant** 
 - **Name:** User Satisfaction with AI Assistant
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** USA-AI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Absence Rate** (AR) in the OpenDEAM Me
 - **Name:** Absence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AR
 
 ## 2. Definition

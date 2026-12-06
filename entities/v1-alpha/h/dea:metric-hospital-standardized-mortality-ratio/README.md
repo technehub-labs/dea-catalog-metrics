@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hospital Standardized Mortality Ratio*
 - **Name:** Hospital Standardized Mortality Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HSMR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Return Logistics Cycle Time** (RLCT) i
 - **Name:** Return Logistics Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RLCT
 
 ## 2. Definition

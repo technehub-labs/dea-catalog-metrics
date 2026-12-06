@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Attrition Post-Merger** (CAPM
 - **Name:** Customer Attrition Post-Merger
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAPM
 
 ## 2. Definition

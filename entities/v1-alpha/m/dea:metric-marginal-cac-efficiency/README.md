@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Marginal CAC Efficiency** (MCAE) in th
 - **Name:** Marginal CAC Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCAE
 
 ## 2. Definition

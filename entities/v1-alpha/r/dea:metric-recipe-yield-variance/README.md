@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recipe Yield Variance** (RYV) in the O
 - **Name:** Recipe Yield Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RYV
 
 ## 2. Definition

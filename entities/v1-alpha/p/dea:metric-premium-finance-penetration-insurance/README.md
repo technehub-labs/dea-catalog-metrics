@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Premium Finance Penetration (Insurance
 - **Name:** Premium Finance Penetration (Insurance)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PFPI
 
 ## 2. Definition

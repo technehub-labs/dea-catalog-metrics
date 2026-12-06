@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Meeting Load per Role** (MLPR) in the 
 - **Name:** Meeting Load per Role
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MLPR
 
 ## 2. Definition

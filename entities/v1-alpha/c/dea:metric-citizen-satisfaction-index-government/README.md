@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Citizen Satisfaction Index (Government
 - **Name:** Citizen Satisfaction Index (Government)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSI-G
 
 ## 2. Definition

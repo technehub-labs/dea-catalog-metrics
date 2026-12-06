@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Market Share (Deep Dive)** (MSDD) in t
 - **Name:** Market Share (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSDD
 
 ## 2. Definition

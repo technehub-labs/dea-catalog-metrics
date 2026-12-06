@@ -8,7 +8,7 @@ Candidate Performance Metric record for **User Journey Drop-off Rate** (UJDR) in
 - **Name:** User Journey Drop-off Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UJDR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost Center Allocation Accuracy** (CCA
 - **Name:** Cost Center Allocation Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCAA
 
 ## 2. Definition

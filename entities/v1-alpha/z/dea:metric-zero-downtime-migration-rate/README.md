@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Zero-Downtime Migration Rate** (ZDTM) 
 - **Name:** Zero-Downtime Migration Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ZDTM
 
 ## 2. Definition

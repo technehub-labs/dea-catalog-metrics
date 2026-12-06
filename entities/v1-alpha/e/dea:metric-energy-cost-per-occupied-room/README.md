@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Energy Cost per Occupied Room** (ECOR)
 - **Name:** Energy Cost per Occupied Room
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ECOR
 
 ## 2. Definition

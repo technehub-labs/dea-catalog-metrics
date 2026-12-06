@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Delinquency Rate (30+ Days)** (DEL30) 
 - **Name:** Delinquency Rate (30+ Days)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DEL30
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passenger Misconnection Rate** (PMR-AT
 - **Name:** Passenger Misconnection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMR-AT
 
 ## 2. Definition

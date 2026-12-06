@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Panel Size per Provider** (PSP) in the
 - **Name:** Panel Size per Provider
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSP
 
 ## 2. Definition

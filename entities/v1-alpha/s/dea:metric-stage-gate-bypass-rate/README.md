@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stage Gate Bypass Rate** (SGBR-PPM) in
 - **Name:** Stage Gate Bypass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGBR-PPM
 
 ## 2. Definition

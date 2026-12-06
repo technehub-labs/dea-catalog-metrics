@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Transparency Reporting Compliance** (T
 - **Name:** Transparency Reporting Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TRC
 
 ## 2. Definition

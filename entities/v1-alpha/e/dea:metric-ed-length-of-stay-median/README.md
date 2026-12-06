@@ -8,7 +8,7 @@ Candidate Performance Metric record for **ED Length of Stay (Median)** (EDLOS) i
 - **Name:** ED Length of Stay (Median)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EDLOS
 
 ## 2. Definition

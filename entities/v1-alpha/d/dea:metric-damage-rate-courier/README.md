@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Damage Rate (Courier)** (DMG) in the O
 - **Name:** Damage Rate (Courier)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DMG
 
 ## 2. Definition

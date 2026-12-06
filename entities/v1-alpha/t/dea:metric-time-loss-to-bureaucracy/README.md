@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time Loss to Bureaucracy** (TLB) in th
 - **Name:** Time Loss to Bureaucracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TLB
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fraud Detection Rate (Enterprise)** (F
 - **Name:** Fraud Detection Rate (Enterprise)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FDER
 
 ## 2. Definition

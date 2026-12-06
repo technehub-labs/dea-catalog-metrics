@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inventory Record Accuracy (Deep Dive)*
 - **Name:** Inventory Record Accuracy (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRA-DD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Safety Instrumented System Test Compli
 - **Name:** Safety Instrumented System Test Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SISTC
 
 ## 2. Definition

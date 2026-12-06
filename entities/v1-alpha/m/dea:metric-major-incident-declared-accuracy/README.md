@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Major Incident Declared Accuracy** (MI
 - **Name:** Major Incident Declared Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MIDA
 
 ## 2. Definition

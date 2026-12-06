@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Landfill Gas Capture Rate** (LGCR) in 
 - **Name:** Landfill Gas Capture Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LGCR
 
 ## 2. Definition

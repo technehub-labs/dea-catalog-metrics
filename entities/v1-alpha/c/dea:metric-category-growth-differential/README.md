@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Category Growth Differential** (CGD) i
 - **Name:** Category Growth Differential
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CGD
 
 ## 2. Definition

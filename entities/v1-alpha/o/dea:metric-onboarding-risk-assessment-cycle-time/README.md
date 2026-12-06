@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Onboarding Risk Assessment Cycle Time*
 - **Name:** Onboarding Risk Assessment Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ORACT
 
 ## 2. Definition

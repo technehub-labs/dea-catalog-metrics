@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pay-How-You-Drive Telematics Uptake** 
 - **Name:** Pay-How-You-Drive Telematics Uptake
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PHYD
 
 ## 2. Definition

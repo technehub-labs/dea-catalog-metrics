@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sell-Through Rate (Books)** (STRB) in 
 - **Name:** Sell-Through Rate (Books)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STRB
 
 ## 2. Definition

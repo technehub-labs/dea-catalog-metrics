@@ -8,7 +8,7 @@ Candidate Performance Metric record for **RAG Index Freshness Lag** (RAGIFL) in 
 - **Name:** RAG Index Freshness Lag
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RAGIFL
 
 ## 2. Definition

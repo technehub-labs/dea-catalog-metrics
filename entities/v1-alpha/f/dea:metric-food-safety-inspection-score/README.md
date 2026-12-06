@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Food Safety Inspection Score** (FSIS) 
 - **Name:** Food Safety Inspection Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSIS
 
 ## 2. Definition

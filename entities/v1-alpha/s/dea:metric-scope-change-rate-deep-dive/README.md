@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scope Change Rate (Deep Dive)** (SCR-D
 - **Name:** Scope Change Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCR-D
 
 ## 2. Definition

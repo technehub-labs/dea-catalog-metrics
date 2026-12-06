@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Subsidy per Passenger Trip** (SPT) in 
 - **Name:** Subsidy per Passenger Trip
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPT
 
 ## 2. Definition

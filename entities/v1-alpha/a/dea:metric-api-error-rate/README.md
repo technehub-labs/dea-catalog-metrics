@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Error Rate** (APIER) in the OpenDE
 - **Name:** API Error Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APIER
 
 ## 2. Definition

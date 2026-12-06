@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Assumption Validation Rate (Projects)*
 - **Name:** Assumption Validation Rate (Projects)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AVR-P
 
 ## 2. Definition

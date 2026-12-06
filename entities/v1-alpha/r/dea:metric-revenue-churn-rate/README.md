@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue Churn Rate** (RevChurn) in the
 - **Name:** Revenue Churn Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RevChurn
 
 ## 2. Definition

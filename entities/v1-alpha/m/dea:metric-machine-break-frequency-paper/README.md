@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Machine Break Frequency (Paper)** (MBF
 - **Name:** Machine Break Frequency (Paper)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MBF-P
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dark Web Exposure Reduction Rate** (DW
 - **Name:** Dark Web Exposure Reduction Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DWERR
 
 ## 2. Definition

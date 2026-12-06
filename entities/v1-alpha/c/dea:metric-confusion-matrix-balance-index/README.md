@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Confusion Matrix Balance Index** (CMBI
 - **Name:** Confusion Matrix Balance Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CMBI
 
 ## 2. Definition

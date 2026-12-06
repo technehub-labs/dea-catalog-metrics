@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Turnover Cost per Unit** (TCPU) in the
 - **Name:** Turnover Cost per Unit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCPU
 
 ## 2. Definition

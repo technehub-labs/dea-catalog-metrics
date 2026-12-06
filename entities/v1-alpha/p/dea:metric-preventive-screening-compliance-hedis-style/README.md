@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Preventive Screening Compliance (HEDIS
 - **Name:** Preventive Screening Compliance (HEDIS-Style)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSCH
 
 ## 2. Definition

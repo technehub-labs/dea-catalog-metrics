@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Wafer Fab Cycle Time** (WFCT) in the O
 - **Name:** Wafer Fab Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WFCT
 
 ## 2. Definition

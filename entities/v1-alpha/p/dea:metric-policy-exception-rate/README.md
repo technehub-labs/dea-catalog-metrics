@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Policy Exception Rate** (PER-O) in the
 - **Name:** Policy Exception Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PER-O
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Evacuation Time vs Target** (ETVT) in 
 - **Name:** Evacuation Time vs Target
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ETVT
 
 ## 2. Definition

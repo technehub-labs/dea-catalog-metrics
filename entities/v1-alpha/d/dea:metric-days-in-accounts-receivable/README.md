@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Days in Accounts Receivable** (DAR) in
 - **Name:** Days in Accounts Receivable
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DAR
 
 ## 2. Definition

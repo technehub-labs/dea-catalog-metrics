@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Agent Churn Rate (Insurance)** (ACR-I)
 - **Name:** Agent Churn Rate (Insurance)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACR-I
 
 ## 2. Definition

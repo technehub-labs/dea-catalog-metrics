@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Project Manager Span of Control** (PMS
 - **Name:** Project Manager Span of Control
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMSOC
 
 ## 2. Definition

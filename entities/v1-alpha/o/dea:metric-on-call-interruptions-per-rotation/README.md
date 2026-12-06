@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Call Interruptions per Rotation** (
 - **Name:** On-Call Interruptions per Rotation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCIPR
 
 ## 2. Definition

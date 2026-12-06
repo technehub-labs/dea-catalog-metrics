@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Advance Booking Days** (AABD) 
 - **Name:** Average Advance Booking Days
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AABD
 
 ## 2. Definition

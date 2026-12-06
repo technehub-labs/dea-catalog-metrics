@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Search Zero-Result Rate (On-Site)** (S
 - **Name:** Search Zero-Result Rate (On-Site)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SZRR
 
 ## 2. Definition

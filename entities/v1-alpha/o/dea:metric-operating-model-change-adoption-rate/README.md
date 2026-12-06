@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Operating Model Change Adoption Rate**
 - **Name:** Operating Model Change Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OMCAR
 
 ## 2. Definition

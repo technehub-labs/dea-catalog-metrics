@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Sell Ratio (Products per Custome
 - **Name:** Cross-Sell Ratio (Products per Customer)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** XSR-B
 
 ## 2. Definition

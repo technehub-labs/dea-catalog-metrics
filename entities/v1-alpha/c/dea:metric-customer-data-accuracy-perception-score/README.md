@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Data Accuracy Perception Scor
 - **Name:** Customer Data Accuracy Perception Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDAP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Human-Robot Collaboration Task Share**
 - **Name:** Human-Robot Collaboration Task Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HRTS
 
 ## 2. Definition

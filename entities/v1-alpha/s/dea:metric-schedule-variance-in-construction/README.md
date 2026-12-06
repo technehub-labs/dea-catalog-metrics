@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Schedule Variance in Construction** (S
 - **Name:** Schedule Variance in Construction
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SV-C
 
 ## 2. Definition

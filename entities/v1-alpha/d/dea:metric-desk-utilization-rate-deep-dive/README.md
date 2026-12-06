@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Desk Utilization Rate (Deep Dive)** (D
 - **Name:** Desk Utilization Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DUR-D
 
 ## 2. Definition

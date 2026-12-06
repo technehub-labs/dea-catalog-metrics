@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Single Sign-On Coverage** (SSOC) in th
 - **Name:** Single Sign-On Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSOC
 
 ## 2. Definition

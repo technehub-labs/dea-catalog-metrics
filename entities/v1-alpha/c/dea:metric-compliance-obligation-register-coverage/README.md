@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance Obligation Register Coverag
 - **Name:** Compliance Obligation Register Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CORC
 
 ## 2. Definition

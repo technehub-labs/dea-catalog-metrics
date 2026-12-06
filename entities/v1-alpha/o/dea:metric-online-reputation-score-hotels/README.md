@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Online Reputation Score (Hotels)** (OR
 - **Name:** Online Reputation Score (Hotels)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ORS-H
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Protocol Deviation Rate** (PDR-P) in t
 - **Name:** Protocol Deviation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDR-P
 
 ## 2. Definition

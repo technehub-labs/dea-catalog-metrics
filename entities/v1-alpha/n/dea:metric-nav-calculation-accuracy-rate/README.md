@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NAV Calculation Accuracy Rate** (NAVCA
 - **Name:** NAV Calculation Accuracy Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NAVCAR
 
 ## 2. Definition

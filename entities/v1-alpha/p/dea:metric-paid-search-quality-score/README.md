@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Paid Search Quality Score** (QS) in th
 - **Name:** Paid Search Quality Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QS
 
 ## 2. Definition

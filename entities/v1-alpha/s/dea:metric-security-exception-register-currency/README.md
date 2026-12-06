@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Exception Register Currency**
 - **Name:** Security Exception Register Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SEIRC
 
 ## 2. Definition

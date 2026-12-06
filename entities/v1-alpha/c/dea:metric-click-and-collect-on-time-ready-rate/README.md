@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Click-and-Collect On-Time Ready Rate**
 - **Name:** Click-and-Collect On-Time Ready Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCTR
 
 ## 2. Definition

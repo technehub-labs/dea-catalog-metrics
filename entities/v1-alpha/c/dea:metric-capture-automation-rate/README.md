@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capture Automation Rate** (CAR-RM) in 
 - **Name:** Capture Automation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAR-RM
 
 ## 2. Definition

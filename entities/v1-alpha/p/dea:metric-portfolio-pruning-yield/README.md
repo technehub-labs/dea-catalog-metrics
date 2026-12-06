@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Pruning Yield** (PPY) in the
 - **Name:** Portfolio Pruning Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPY
 
 ## 2. Definition

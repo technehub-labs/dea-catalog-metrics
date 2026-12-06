@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Price Adjustment Cycle Time** (PACT) i
 - **Name:** Price Adjustment Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PACT
 
 ## 2. Definition

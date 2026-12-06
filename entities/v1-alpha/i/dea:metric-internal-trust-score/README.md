@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Internal Trust Score** (ITS) in the Op
 - **Name:** Internal Trust Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Value Stream Cost-to-Serve** (VSCTS) i
 - **Name:** Value Stream Cost-to-Serve
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VSCTS
 
 ## 2. Definition

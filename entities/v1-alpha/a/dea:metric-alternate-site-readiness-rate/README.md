@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alternate Site Readiness Rate** (ASRR)
 - **Name:** Alternate Site Readiness Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASRR
 
 ## 2. Definition

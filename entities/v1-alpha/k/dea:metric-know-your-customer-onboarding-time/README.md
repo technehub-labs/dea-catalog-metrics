@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Know-Your-Customer Onboarding Time** (
 - **Name:** Know-Your-Customer Onboarding Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KYCT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Technology Asset Disposal Compliance**
 - **Name:** Technology Asset Disposal Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TADC-ITFM
 
 ## 2. Definition

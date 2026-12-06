@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Component Repair Turnaround Time** (CR
 - **Name:** Component Repair Turnaround Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRTAT
 
 ## 2. Definition

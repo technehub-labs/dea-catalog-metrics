@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Client Site Audit Score (Security)** (
 - **Name:** Client Site Audit Score (Security)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSAS-S
 
 ## 2. Definition

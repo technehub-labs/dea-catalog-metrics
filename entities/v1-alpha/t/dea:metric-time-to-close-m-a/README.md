@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Close (M&A)** (TTC-M) in the O
 - **Name:** Time to Close (M&A)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTC-M
 
 ## 2. Definition

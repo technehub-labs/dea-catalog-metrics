@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Yield Gap Ratio (Deep Dive)** (YGR-D) 
 - **Name:** Yield Gap Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** YGR-D
 
 ## 2. Definition

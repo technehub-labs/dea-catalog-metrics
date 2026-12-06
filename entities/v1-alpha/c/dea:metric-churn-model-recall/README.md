@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Churn Model Recall** (CMR-A) in the Op
 - **Name:** Churn Model Recall
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CMR-A
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Market Impact Cost Ratio** (MICR-T) in
 - **Name:** Market Impact Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MICR-T
 
 ## 2. Definition

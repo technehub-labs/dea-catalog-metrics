@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Intensity** (WI2) in the OpenDEA
 - **Name:** Water Intensity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WI2
 
 ## 2. Definition

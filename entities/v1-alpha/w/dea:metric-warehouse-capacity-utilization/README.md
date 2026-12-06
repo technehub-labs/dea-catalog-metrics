@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Warehouse Capacity Utilization** (WCU)
 - **Name:** Warehouse Capacity Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WCU
 
 ## 2. Definition

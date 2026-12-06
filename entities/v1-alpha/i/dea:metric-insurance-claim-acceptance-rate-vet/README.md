@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Insurance Claim Acceptance Rate (Vet)*
 - **Name:** Insurance Claim Acceptance Rate (Vet)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICAR
 
 ## 2. Definition

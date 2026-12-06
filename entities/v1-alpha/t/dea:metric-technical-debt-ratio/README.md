@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Technical Debt Ratio** (TDR) in the Op
 - **Name:** Technical Debt Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDR
 
 ## 2. Definition

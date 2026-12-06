@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor SLA Compliance Rate** (VSCR) in
 - **Name:** Vendor SLA Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VSCR
 
 ## 2. Definition

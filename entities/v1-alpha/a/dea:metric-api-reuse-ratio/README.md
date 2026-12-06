@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Reuse Ratio** (APIRU) in the OpenD
 - **Name:** API Reuse Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APIRU
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Activation Rate** (ACT) in the OpenDEA
 - **Name:** Activation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACT
 
 ## 2. Definition

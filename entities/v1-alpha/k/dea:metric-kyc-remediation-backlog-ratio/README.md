@@ -8,7 +8,7 @@ Candidate Performance Metric record for **KYC Remediation Backlog Ratio** (KRB) 
 - **Name:** KYC Remediation Backlog Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KRB
 
 ## 2. Definition

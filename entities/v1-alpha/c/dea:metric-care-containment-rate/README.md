@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Care Containment Rate** (CCR-T2) in th
 - **Name:** Care Containment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCR-T2
 
 ## 2. Definition

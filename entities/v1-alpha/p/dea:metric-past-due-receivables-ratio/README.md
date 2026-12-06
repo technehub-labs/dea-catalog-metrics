@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Past Due Receivables Ratio** (PDRR) in
 - **Name:** Past Due Receivables Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDRR
 
 ## 2. Definition

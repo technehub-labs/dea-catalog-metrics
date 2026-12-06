@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Direct Channel Loss Ratio** (DCLR) in 
 - **Name:** Direct Channel Loss Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCLR
 
 ## 2. Definition

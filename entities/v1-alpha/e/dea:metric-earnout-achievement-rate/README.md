@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Earnout Achievement Rate** (EAR-M) in 
 - **Name:** Earnout Achievement Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EAR-M
 
 ## 2. Definition

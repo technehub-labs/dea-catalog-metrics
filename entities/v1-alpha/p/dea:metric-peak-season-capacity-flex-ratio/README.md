@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Peak Season Capacity Flex Ratio** (PSC
 - **Name:** Peak Season Capacity Flex Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSCF
 
 ## 2. Definition

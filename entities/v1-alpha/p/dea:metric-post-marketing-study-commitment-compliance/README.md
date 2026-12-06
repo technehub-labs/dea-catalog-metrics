@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Post-Marketing Study Commitment Compli
 - **Name:** Post-Marketing Study Commitment Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMSC
 
 ## 2. Definition

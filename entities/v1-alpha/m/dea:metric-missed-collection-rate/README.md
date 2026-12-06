@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Missed Collection Rate** (MCR) in the 
 - **Name:** Missed Collection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCR
 
 ## 2. Definition

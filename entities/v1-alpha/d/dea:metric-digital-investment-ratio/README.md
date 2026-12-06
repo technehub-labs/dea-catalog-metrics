@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Investment Ratio** (DIR) in th
 - **Name:** Digital Investment Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DIR
 
 ## 2. Definition

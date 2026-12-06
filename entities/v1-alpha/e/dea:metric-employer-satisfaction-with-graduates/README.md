@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Employer Satisfaction with Graduates**
 - **Name:** Employer Satisfaction with Graduates
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESG-ED
 
 ## 2. Definition

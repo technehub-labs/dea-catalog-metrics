@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dark versus Lit Execution Mix** (DVLEM
 - **Name:** Dark versus Lit Execution Mix
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DVLEM
 
 ## 2. Definition

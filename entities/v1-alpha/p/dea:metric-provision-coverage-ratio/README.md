@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Provision Coverage Ratio** (PCR-CC) in
 - **Name:** Provision Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCR-CC
 
 ## 2. Definition

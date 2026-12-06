@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Account Governance Compliance*
 - **Name:** Service Account Governance Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAGC-IAM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bradford Factor** (BRADF) in the OpenD
 - **Name:** Bradford Factor
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRADF
 
 ## 2. Definition

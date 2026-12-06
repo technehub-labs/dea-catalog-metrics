@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Related-Party Transaction Approval Rat
 - **Name:** Related-Party Transaction Approval Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPTA
 
 ## 2. Definition

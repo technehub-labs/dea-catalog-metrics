@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance Audit Score - Vendor (Deep 
 - **Name:** Compliance Audit Score - Vendor (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CASV-D
 
 ## 2. Definition

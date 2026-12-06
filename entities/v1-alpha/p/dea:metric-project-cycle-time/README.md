@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Project Cycle Time** (PCyT) in the Ope
 - **Name:** Project Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCyT
 
 ## 2. Definition

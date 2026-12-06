@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rolled Throughput Yield** (RTYS) in th
 - **Name:** Rolled Throughput Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTYS
 
 ## 2. Definition

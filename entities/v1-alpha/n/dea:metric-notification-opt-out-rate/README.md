@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Notification Opt-Out Rate** (NOOR) in 
 - **Name:** Notification Opt-Out Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NOOR
 
 ## 2. Definition

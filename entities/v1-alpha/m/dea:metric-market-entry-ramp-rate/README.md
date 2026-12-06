@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Market Entry Ramp Rate** (MERR) in the
 - **Name:** Market Entry Ramp Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MERR
 
 ## 2. Definition

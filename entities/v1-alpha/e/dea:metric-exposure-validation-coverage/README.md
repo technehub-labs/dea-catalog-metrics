@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Exposure Validation Coverage** (EVC) i
 - **Name:** Exposure Validation Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EVC
 
 ## 2. Definition

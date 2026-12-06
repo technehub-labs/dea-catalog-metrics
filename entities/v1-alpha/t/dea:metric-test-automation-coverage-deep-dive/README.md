@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Test Automation Coverage (Deep Dive)**
 - **Name:** Test Automation Coverage (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TAC-QA
 
 ## 2. Definition

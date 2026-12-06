@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Meeting Room Utilization (Deep Dive)**
 - **Name:** Meeting Room Utilization (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRU-D
 
 ## 2. Definition

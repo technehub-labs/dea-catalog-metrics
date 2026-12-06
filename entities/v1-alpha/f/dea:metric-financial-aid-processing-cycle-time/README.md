@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Financial Aid Processing Cycle Time** 
 - **Name:** Financial Aid Processing Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FAPCT
 
 ## 2. Definition

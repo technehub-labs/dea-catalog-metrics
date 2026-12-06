@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Underwriting Exception Rate (Mortgage)
 - **Name:** Underwriting Exception Rate (Mortgage)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UERM
 
 ## 2. Definition

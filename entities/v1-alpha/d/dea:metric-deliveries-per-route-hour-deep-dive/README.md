@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deliveries per Route Hour (Deep Dive)*
 - **Name:** Deliveries per Route Hour (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPH-D
 
 ## 2. Definition

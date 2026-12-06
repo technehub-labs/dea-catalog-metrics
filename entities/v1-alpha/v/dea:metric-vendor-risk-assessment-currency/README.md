@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Risk Assessment Currency** (VRA
 - **Name:** Vendor Risk Assessment Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VRAC
 
 ## 2. Definition

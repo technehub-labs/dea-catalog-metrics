@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract Test Coverage for Integration
 - **Name:** Contract Test Coverage for Integrations
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTCI-QA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Connection Pool Saturation Rate** (CPS
 - **Name:** Connection Pool Saturation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPSR
 
 ## 2. Definition

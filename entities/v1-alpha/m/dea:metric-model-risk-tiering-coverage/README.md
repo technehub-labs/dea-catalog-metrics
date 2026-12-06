@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Risk Tiering Coverage** (MRTC) i
 - **Name:** Model Risk Tiering Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRTC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contractor Incident Rate** (CIR) in th
 - **Name:** Contractor Incident Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIR
 
 ## 2. Definition

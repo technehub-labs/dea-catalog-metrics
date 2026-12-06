@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Carve-Out Standalone Cost Readiness** 
 - **Name:** Carve-Out Standalone Cost Readiness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSCR
 
 ## 2. Definition

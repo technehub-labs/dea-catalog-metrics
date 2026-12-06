@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ship Hotel Maintenance Score** (SHMS) 
 - **Name:** Ship Hotel Maintenance Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SHMS
 
 ## 2. Definition

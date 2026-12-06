@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Feature Flag Release Success** (FFRS) 
 - **Name:** Feature Flag Release Success
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FFRS
 
 ## 2. Definition

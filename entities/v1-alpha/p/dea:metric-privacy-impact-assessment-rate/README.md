@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Privacy Impact Assessment Rate** (PIAR
 - **Name:** Privacy Impact Assessment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIAR
 
 ## 2. Definition

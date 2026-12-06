@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Warranty Cost per Vehicle** (WCPV) in 
 - **Name:** Warranty Cost per Vehicle
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WCPV
 
 ## 2. Definition

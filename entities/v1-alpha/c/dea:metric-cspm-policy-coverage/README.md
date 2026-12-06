@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CSPM Policy Coverage** (CSPMC) in the 
 - **Name:** CSPM Policy Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSPMC
 
 ## 2. Definition

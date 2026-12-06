@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mitigation Optionality Score** (MOS-ER
 - **Name:** Mitigation Optionality Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MOS-ER
 
 ## 2. Definition

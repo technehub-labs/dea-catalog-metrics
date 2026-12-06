@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Flaring Intensity (Deep Dive)** (FI-OG
 - **Name:** Flaring Intensity (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FI-OG
 
 ## 2. Definition

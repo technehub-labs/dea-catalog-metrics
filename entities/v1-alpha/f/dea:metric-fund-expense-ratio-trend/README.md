@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fund Expense Ratio Trend** (FERT-IM) i
 - **Name:** Fund Expense Ratio Trend
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FERT-IM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Corrective-to-Preventive Work Ratio (D
 - **Name:** Corrective-to-Preventive Work Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPPW-D
 
 ## 2. Definition

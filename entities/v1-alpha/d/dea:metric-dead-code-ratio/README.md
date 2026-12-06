@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dead Code Ratio** (DCR-CQ) in the Open
 - **Name:** Dead Code Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCR-CQ
 
 ## 2. Definition

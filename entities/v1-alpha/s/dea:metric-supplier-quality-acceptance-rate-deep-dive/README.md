@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Quality Acceptance Rate (Deep
 - **Name:** Supplier Quality Acceptance Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SQAR
 
 ## 2. Definition

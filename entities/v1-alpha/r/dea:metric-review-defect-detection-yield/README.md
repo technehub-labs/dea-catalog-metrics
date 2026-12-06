@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Review Defect Detection Yield** (RDDY)
 - **Name:** Review Defect Detection Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDDY
 
 ## 2. Definition

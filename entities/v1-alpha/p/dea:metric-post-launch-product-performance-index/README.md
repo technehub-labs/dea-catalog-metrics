@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Post-Launch Product Performance Index*
 - **Name:** Post-Launch Product Performance Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPPI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **AUC-ROC** (AUCROC) in the OpenDEAM Met
 - **Name:** AUC-ROC
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AUCROC
 
 ## 2. Definition

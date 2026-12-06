@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Interagency Case Referral Cycle Time**
 - **Name:** Interagency Case Referral Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICRC
 
 ## 2. Definition

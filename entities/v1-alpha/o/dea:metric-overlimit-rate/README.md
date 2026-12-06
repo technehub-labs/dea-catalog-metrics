@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Overlimit Rate** (OLR-CC) in the OpenD
 - **Name:** Overlimit Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OLR-CC
 
 ## 2. Definition

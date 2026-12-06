@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cumulative Layout Shift** (CLS) in the
 - **Name:** Cumulative Layout Shift
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLS
 
 ## 2. Definition

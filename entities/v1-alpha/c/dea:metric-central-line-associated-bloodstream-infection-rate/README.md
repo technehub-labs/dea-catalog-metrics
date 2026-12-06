@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Central Line-Associated Bloodstream In
 - **Name:** Central Line-Associated Bloodstream Infection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLABSI
 
 ## 2. Definition

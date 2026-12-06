@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Time Through - Assembly (Deep Di
 - **Name:** First Time Through - Assembly (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTA-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compensation Equity Ratio** (CER-PAY) 
 - **Name:** Compensation Equity Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CER-PAY
 
 ## 2. Definition

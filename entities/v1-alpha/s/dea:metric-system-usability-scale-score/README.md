@@ -8,7 +8,7 @@ Candidate Performance Metric record for **System Usability Scale Score** (SUS-UX
 - **Name:** System Usability Scale Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SUS-UX
 
 ## 2. Definition

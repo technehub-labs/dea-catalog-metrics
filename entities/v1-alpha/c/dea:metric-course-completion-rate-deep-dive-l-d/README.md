@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Course Completion Rate (Deep Dive - L&
 - **Name:** Course Completion Rate (Deep Dive - L&D)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCRDD
 
 ## 2. Definition

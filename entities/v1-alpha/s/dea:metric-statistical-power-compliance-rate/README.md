@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Statistical Power Compliance Rate** (S
 - **Name:** Statistical Power Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPCR
 
 ## 2. Definition

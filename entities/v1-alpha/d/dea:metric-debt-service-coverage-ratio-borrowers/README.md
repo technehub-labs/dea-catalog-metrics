@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Debt Service Coverage Ratio (Borrowers
 - **Name:** Debt Service Coverage Ratio (Borrowers)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSCR
 
 ## 2. Definition

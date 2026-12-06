@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Channel Adoption (Government) 
 - **Name:** Digital Channel Adoption (Government) (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCADD
 
 ## 2. Definition

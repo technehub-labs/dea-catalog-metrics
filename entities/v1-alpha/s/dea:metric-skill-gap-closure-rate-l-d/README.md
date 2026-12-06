@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Skill Gap Closure Rate (L&D)** (SGCR-L
 - **Name:** Skill Gap Closure Rate (L&D)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGCR-LD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Uninvested Commitment Ratio** (UCR-IM2
 - **Name:** Uninvested Commitment Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UCR-IM2
 
 ## 2. Definition

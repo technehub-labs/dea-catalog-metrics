@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partner Onboarding Self-Service Rate**
 - **Name:** Partner Onboarding Self-Service Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** POSSR
 
 ## 2. Definition

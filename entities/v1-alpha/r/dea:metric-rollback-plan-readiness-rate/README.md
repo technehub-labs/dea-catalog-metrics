@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rollback Plan Readiness Rate** (RPRR) 
 - **Name:** Rollback Plan Readiness Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPRR
 
 ## 2. Definition

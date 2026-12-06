@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Email Deliverability Rate** (EDR) in t
 - **Name:** Email Deliverability Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EDR
 
 ## 2. Definition

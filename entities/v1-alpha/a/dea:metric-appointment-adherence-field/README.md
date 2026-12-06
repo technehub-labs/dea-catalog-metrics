@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Appointment Adherence (Field)** (AAFT)
 - **Name:** Appointment Adherence (Field)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AAFT
 
 ## 2. Definition

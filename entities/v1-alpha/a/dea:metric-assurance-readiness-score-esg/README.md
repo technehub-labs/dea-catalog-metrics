@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Assurance Readiness Score (ESG)** (ARS
 - **Name:** Assurance Readiness Score (ESG)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARSS
 
 ## 2. Definition

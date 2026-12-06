@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Contact per Claim** (CPCl) in
 - **Name:** Customer Contact per Claim
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPCl
 
 ## 2. Definition

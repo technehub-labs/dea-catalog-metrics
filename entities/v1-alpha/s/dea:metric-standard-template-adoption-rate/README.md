@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Standard Template Adoption Rate** (STA
 - **Name:** Standard Template Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STAR-CL
 
 ## 2. Definition

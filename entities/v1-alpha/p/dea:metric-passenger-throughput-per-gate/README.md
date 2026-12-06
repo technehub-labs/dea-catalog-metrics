@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passenger Throughput per Gate** (PTPG)
 - **Name:** Passenger Throughput per Gate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTPG
 
 ## 2. Definition

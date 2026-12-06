@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Material Weakness Count** (MWC) in the
 - **Name:** Material Weakness Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MWC
 
 ## 2. Definition

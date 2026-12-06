@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cycle Time Line Yield** (CTLY) in the 
 - **Name:** Cycle Time Line Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTLY
 
 ## 2. Definition

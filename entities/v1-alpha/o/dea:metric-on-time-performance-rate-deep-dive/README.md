@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Time Performance Rate (Deep Dive)**
 - **Name:** On-Time Performance Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTPDD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tax Transparency Disclosure Rate** (TT
 - **Name:** Tax Transparency Disclosure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTDR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Licensing Revenue Ratio** (LRR-CV) in 
 - **Name:** Licensing Revenue Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LRR-CV
 
 ## 2. Definition

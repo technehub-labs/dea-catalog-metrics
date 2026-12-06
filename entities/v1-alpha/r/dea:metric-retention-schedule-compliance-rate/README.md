@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Retention Schedule Compliance Rate** (
 - **Name:** Retention Schedule Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RSCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Commit Size Distribution - Small Commi
 - **Name:** Commit Size Distribution - Small Commit Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSD-SD
 
 ## 2. Definition

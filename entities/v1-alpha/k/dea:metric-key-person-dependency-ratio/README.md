@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Key-Person Dependency Ratio** (KPDR) i
 - **Name:** Key-Person Dependency Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KPDR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance Adherence for Broadcast Con
 - **Name:** Compliance Adherence for Broadcast Content
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CABC
 
 ## 2. Definition

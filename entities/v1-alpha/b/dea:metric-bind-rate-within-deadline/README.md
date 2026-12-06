@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bind Rate within Deadline** (BRD) in t
 - **Name:** Bind Rate within Deadline
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRD
 
 ## 2. Definition

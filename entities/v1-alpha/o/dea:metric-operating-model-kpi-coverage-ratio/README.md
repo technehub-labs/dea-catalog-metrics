@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Operating Model KPI Coverage Ratio** (
 - **Name:** Operating Model KPI Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OMKPCR
 
 ## 2. Definition

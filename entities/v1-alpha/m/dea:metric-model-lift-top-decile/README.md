@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Lift (Top Decile)** (LIFTD) in t
 - **Name:** Model Lift (Top Decile)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LIFTD
 
 ## 2. Definition

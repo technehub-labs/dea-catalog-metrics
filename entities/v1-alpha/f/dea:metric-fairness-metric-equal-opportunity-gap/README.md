@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fairness Metric - Equal Opportunity Ga
 - **Name:** Fairness Metric - Equal Opportunity Gap
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FMEOG
 
 ## 2. Definition

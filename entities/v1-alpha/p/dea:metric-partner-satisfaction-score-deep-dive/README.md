@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partner Satisfaction Score (Deep Dive)
 - **Name:** Partner Satisfaction Score (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSSDD
 
 ## 2. Definition

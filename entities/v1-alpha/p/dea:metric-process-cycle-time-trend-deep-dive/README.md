@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Cycle Time Trend (Deep Dive)**
 - **Name:** Process Cycle Time Trend (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCTT-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Spares Provisioning Adequacy** (SPA-RM
 - **Name:** Spares Provisioning Adequacy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPA-RM
 
 ## 2. Definition

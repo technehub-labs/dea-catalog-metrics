@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Criticality Assignment Coverage*
 - **Name:** Asset Criticality Assignment Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACAC-VM
 
 ## 2. Definition

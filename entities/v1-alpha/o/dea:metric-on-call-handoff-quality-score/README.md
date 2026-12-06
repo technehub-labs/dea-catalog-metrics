@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Call Handoff Quality Score** (OCHQS
 - **Name:** On-Call Handoff Quality Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCHQS
 
 ## 2. Definition

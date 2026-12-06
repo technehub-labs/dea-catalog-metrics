@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Static Analysis Defect Density** (SADD
 - **Name:** Static Analysis Defect Density
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SADD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Purchase Order Accuracy** (POA) in the
 - **Name:** Purchase Order Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** POA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Requirement Ambiguity Review Pass Rate
 - **Name:** Requirement Ambiguity Review Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RARPR
 
 ## 2. Definition

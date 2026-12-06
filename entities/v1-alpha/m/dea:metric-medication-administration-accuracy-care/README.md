@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Medication Administration Accuracy (Ca
 - **Name:** Medication Administration Accuracy (Care)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MAAC
 
 ## 2. Definition

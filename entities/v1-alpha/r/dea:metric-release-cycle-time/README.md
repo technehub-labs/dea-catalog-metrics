@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Release Cycle Time** (RCLT-RM) in the 
 - **Name:** Release Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCLT-RM
 
 ## 2. Definition

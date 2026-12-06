@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Claim Reserve Accuracy (Initial)** (CR
 - **Name:** Claim Reserve Accuracy (Initial)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRAI
 
 ## 2. Definition

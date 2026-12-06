@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stage-Gate Pass Rate** (SGPR) in the O
 - **Name:** Stage-Gate Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGPR
 
 ## 2. Definition

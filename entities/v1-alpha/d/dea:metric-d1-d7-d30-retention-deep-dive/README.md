@@ -8,7 +8,7 @@ Candidate Performance Metric record for **D1 / D7 / D30 Retention (Deep Dive)** 
 - **Name:** D1 / D7 / D30 Retention (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RET-D
 
 ## 2. Definition

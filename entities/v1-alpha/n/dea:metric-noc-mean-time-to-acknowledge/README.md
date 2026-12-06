@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NOC Mean Time to Acknowledge** (NOMTA)
 - **Name:** NOC Mean Time to Acknowledge
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NOMTA
 
 ## 2. Definition

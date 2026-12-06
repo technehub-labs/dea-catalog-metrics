@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Share of Wallet** (SOW) in the OpenDEA
 - **Name:** Share of Wallet
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOW
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Restore Model Service** (
 - **Name:** Mean Time to Restore Model Service
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTRS-M
 
 ## 2. Definition

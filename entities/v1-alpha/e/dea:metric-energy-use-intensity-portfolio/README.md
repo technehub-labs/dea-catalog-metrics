@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Energy Use Intensity (Portfolio)** (EU
 - **Name:** Energy Use Intensity (Portfolio)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EUI-P
 
 ## 2. Definition

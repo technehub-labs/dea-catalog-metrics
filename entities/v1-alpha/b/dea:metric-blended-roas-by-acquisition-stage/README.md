@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Blended ROAS by Acquisition Stage** (B
 - **Name:** Blended ROAS by Acquisition Stage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRAS
 
 ## 2. Definition

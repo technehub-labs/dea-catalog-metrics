@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legal Matter Cost Variance** (LMCV) in
 - **Name:** Legal Matter Cost Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LMCV
 
 ## 2. Definition

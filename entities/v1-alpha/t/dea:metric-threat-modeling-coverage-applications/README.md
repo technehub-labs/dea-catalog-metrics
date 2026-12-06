@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Threat Modeling Coverage (Applications
 - **Name:** Threat Modeling Coverage (Applications)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TMCA
 
 ## 2. Definition

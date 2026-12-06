@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Counterfeit Intel Rejection Rate** (CI
 - **Name:** Counterfeit Intel Rejection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIRR
 
 ## 2. Definition

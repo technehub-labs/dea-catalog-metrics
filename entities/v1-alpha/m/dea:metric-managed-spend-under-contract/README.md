@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Managed Spend under Contract** (MSUC) 
 - **Name:** Managed Spend under Contract
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSUC
 
 ## 2. Definition

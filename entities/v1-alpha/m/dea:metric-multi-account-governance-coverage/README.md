@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Multi-Account Governance Coverage** (M
 - **Name:** Multi-Account Governance Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MAGC-CS
 
 ## 2. Definition

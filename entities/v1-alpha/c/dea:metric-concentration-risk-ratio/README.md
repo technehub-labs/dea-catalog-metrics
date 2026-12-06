@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Concentration Risk Ratio** (CRR-TP) in
 - **Name:** Concentration Risk Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRR-TP
 
 ## 2. Definition

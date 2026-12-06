@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Share of Search (Deep Dive)** (SOSDD) 
 - **Name:** Share of Search (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOSDD
 
 ## 2. Definition

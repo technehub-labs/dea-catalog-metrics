@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Medication Reconciliation Completion R
 - **Name:** Medication Reconciliation Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRCHR
 
 ## 2. Definition

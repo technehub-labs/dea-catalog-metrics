@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Logo Churn Rate (Unit Economics)** (LC
 - **Name:** Logo Churn Rate (Unit Economics)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCRDD
 
 ## 2. Definition

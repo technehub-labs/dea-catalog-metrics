@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bed Occupancy Rate** (BOR2) in the Ope
 - **Name:** Bed Occupancy Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BOR2
 
 ## 2. Definition

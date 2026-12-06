@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Planned Maintenance Percentage** (PMP)
 - **Name:** Planned Maintenance Percentage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMP
 
 ## 2. Definition

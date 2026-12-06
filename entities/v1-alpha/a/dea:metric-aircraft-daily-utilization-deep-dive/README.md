@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Aircraft Daily Utilization (Deep Dive)
 - **Name:** Aircraft Daily Utilization (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADUDD
 
 ## 2. Definition

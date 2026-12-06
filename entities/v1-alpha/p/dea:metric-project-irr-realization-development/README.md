@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Project IRR Realization (Development)*
 - **Name:** Project IRR Realization (Development)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIRR
 
 ## 2. Definition

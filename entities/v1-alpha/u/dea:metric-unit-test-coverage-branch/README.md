@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Unit Test Coverage - Branch** (UTCB-QA
 - **Name:** Unit Test Coverage - Branch
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UTCB-QA
 
 ## 2. Definition

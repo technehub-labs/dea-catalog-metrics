@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Design Cycle Time (Engineering)** (DCT
 - **Name:** Design Cycle Time (Engineering)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCT-E
 
 ## 2. Definition

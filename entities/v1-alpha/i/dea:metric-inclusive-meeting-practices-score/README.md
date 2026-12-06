@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inclusive Meeting Practices Score** (I
 - **Name:** Inclusive Meeting Practices Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IMPS
 
 ## 2. Definition

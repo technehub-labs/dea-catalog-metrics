@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Build Cache Hit Rate** (BCHR) in the O
 - **Name:** Build Cache Hit Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCHR
 
 ## 2. Definition

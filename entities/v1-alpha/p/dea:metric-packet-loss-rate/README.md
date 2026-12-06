@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Packet Loss Rate** (PLR) in the OpenDE
 - **Name:** Packet Loss Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLR
 
 ## 2. Definition

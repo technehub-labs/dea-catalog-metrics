@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Ownership Coverage** (POC-OM) 
 - **Name:** Process Ownership Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** POC-OM
 
 ## 2. Definition

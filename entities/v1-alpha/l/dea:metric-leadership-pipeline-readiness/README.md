@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Leadership Pipeline Readiness** (LPR) 
 - **Name:** Leadership Pipeline Readiness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LPR
 
 ## 2. Definition

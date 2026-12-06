@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident-Free Maintenance Rate (DC)** 
 - **Name:** Incident-Free Maintenance Rate (DC)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IFMR
 
 ## 2. Definition

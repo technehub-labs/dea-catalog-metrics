@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lifetime Value per Player** (LTV-G) in
 - **Name:** Lifetime Value per Player
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LTV-G
 
 ## 2. Definition

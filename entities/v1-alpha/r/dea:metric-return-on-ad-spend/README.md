@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Return on Ad Spend** (ROAS) in the Ope
 - **Name:** Return on Ad Spend
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ROAS
 
 ## 2. Definition

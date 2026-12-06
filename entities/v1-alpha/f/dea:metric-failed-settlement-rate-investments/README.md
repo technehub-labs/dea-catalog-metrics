@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Failed Settlement Rate (Investments)**
 - **Name:** Failed Settlement Rate (Investments)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSRI
 
 ## 2. Definition

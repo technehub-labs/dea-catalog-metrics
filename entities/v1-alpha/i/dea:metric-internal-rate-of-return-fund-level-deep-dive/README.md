@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Internal Rate of Return - Fund Level (
 - **Name:** Internal Rate of Return - Fund Level (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FIRR-D
 
 ## 2. Definition

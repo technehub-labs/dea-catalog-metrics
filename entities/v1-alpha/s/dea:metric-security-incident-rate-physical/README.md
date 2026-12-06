@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Incident Rate (Physical)** (S
 - **Name:** Security Incident Rate (Physical)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIRP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Decision-Grade Data Readiness Rate** (
 - **Name:** Decision-Grade Data Readiness Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DGDRA
 
 ## 2. Definition

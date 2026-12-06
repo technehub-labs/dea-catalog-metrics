@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First-in-Human Success Rate** (FIHS) i
 - **Name:** First-in-Human Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FIHS
 
 ## 2. Definition

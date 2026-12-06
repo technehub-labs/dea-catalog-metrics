@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Staffing Level Compliance (Care)** (SL
 - **Name:** Staffing Level Compliance (Care)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLCC
 
 ## 2. Definition

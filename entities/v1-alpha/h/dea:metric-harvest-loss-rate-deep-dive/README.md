@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Harvest Loss Rate (Deep Dive)** (HLR-D
 - **Name:** Harvest Loss Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HLR-D
 
 ## 2. Definition

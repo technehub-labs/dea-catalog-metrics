@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Code Duplication Rate** (CDR-SA) in th
 - **Name:** Code Duplication Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDR-SA
 
 ## 2. Definition

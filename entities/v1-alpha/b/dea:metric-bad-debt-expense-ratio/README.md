@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bad Debt Expense Ratio** (BDER) in the
 - **Name:** Bad Debt Expense Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BDER
 
 ## 2. Definition

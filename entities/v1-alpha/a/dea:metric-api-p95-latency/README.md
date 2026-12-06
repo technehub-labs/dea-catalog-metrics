@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API P95 Latency** (APIP95) in the Open
 - **Name:** API P95 Latency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APIP95
 
 ## 2. Definition

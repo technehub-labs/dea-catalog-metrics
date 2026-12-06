@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shrink Rate (Retail)** (ShR-R) in the 
 - **Name:** Shrink Rate (Retail)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ShR-R
 
 ## 2. Definition

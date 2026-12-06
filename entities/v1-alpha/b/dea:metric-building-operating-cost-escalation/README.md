@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Building Operating Cost Escalation** (
 - **Name:** Building Operating Cost Escalation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BOCE
 
 ## 2. Definition

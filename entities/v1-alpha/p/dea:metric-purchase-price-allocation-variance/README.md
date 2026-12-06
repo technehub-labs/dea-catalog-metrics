@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Purchase Price Allocation Variance** (
 - **Name:** Purchase Price Allocation Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPAV
 
 ## 2. Definition

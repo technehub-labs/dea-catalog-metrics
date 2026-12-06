@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Flat-Pack Assembly Time (Standard)** (
 - **Name:** Flat-Pack Assembly Time (Standard)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPAT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Respond to Alerts** (MTTR
 - **Name:** Mean Time to Respond to Alerts
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTTRA
 
 ## 2. Definition

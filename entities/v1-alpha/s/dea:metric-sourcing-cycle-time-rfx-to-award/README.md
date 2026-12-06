@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sourcing Cycle Time (RFx to Award)** (
 - **Name:** Sourcing Cycle Time (RFx to Award)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCTRF
 
 ## 2. Definition

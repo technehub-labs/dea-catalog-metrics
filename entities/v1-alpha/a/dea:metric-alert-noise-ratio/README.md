@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alert Noise Ratio** (ALNR) in the Open
 - **Name:** Alert Noise Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ALNR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Working Capital Efficiency** (WCE) in 
 - **Name:** Working Capital Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WCE
 
 ## 2. Definition

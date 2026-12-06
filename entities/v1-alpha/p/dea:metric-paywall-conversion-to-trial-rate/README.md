@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Paywall Conversion-to-Trial Rate** (PC
 - **Name:** Paywall Conversion-to-Trial Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCTR
 
 ## 2. Definition

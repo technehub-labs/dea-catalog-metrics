@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Satisfaction (Field Visit)** 
 - **Name:** Customer Satisfaction (Field Visit)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSATFV
 
 ## 2. Definition

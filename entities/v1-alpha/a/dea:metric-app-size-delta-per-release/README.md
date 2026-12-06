@@ -8,7 +8,7 @@ Candidate Performance Metric record for **App Size Delta per Release** (ASDR) in
 - **Name:** App Size Delta per Release
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASDR
 
 ## 2. Definition

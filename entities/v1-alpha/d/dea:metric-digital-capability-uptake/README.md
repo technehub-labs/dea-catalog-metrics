@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Capability Uptake** (DCU) in t
 - **Name:** Digital Capability Uptake
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCU
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Financial Plan Delivery Time** (FPDT) 
 - **Name:** Financial Plan Delivery Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPDT
 
 ## 2. Definition

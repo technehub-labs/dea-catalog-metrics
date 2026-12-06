@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Driver Retention Rate (Deep Dive)** (D
 - **Name:** Driver Retention Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRR-D
 
 ## 2. Definition

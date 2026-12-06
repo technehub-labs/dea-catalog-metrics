@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Escalation Rate - LLM to Human** (ERLH
 - **Name:** Escalation Rate - LLM to Human
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERLH
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Energy per Train Kilometre** (EPKM) in
 - **Name:** Energy per Train Kilometre
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EPKM
 
 ## 2. Definition

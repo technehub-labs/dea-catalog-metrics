@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Delegated Decision Utilization** (DDU)
 - **Name:** Delegated Decision Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDU
 
 ## 2. Definition

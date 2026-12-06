@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Badge Audit Completion Rate** (BACR) i
 - **Name:** Badge Audit Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BACR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Employee Resource Group Participation*
 - **Name:** Employee Resource Group Participation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERGP
 
 ## 2. Definition

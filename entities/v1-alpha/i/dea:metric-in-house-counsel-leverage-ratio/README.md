@@ -8,7 +8,7 @@ Candidate Performance Metric record for **In-House Counsel Leverage Ratio** (IHC
 - **Name:** In-House Counsel Leverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IHCL
 
 ## 2. Definition

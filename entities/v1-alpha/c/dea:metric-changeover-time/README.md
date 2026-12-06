@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Changeover Time** (COT) in the OpenDEA
 - **Name:** Changeover Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COT
 
 ## 2. Definition

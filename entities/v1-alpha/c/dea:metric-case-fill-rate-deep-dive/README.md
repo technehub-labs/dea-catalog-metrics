@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Case Fill Rate (Deep Dive)** (CFRDD) i
 - **Name:** Case Fill Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFRDD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Fill** (TTF) in the OpenDEAM M
 - **Name:** Time to Fill
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTF
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Underwriting Referral Accuracy** (UWRA
 - **Name:** Underwriting Referral Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UWRA
 
 ## 2. Definition

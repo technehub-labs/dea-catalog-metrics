@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Quality Batch Investigation Cycle Time
 - **Name:** Quality Batch Investigation Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QBICT
 
 ## 2. Definition

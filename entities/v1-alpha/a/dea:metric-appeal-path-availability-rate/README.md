@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Appeal Path Availability Rate** (APAR-
 - **Name:** Appeal Path Availability Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APAR-AI
 
 ## 2. Definition

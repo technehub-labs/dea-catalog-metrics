@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Branch Transaction Digital Migration**
 - **Name:** Branch Transaction Digital Migration
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BTDM
 
 ## 2. Definition

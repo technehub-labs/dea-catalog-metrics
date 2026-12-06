@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Guest Incident Rate (Venues)** (GIR-V)
 - **Name:** Guest Incident Rate (Venues)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GIR-V
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Fines and Penalties Ratio**
 - **Name:** Regulatory Fines and Penalties Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFPR
 
 ## 2. Definition

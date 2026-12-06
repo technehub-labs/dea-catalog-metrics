@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Passenger Wait Time** (APWT) i
 - **Name:** Average Passenger Wait Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APWT
 
 ## 2. Definition

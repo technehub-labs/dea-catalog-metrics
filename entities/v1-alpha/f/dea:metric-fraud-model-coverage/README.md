@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fraud Model Coverage** (FMC-EF) in the
 - **Name:** Fraud Model Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FMC-EF
 
 ## 2. Definition

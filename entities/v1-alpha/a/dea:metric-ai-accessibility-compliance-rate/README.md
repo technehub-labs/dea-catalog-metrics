@@ -8,7 +8,7 @@ Candidate Performance Metric record for **AI Accessibility Compliance Rate** (AA
 - **Name:** AI Accessibility Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AAICR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Operational Disruption Loss Value** (O
 - **Name:** Operational Disruption Loss Value
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ODLV
 
 ## 2. Definition

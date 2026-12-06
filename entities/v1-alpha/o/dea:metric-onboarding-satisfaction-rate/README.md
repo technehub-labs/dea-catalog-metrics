@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Onboarding Satisfaction Rate** (OSR-E)
 - **Name:** Onboarding Satisfaction Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OSR-E
 
 ## 2. Definition

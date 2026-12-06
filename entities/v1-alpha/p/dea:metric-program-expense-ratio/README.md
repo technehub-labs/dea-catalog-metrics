@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Program Expense Ratio** (PER-N) in the
 - **Name:** Program Expense Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PER-N
 
 ## 2. Definition

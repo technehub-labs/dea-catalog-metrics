@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Duplicate Payment Rate** (DUPR) in the
 - **Name:** Duplicate Payment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DUPR
 
 ## 2. Definition

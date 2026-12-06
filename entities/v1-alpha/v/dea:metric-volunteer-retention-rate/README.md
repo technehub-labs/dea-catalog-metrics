@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Volunteer Retention Rate** (VRR-N) in 
 - **Name:** Volunteer Retention Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VRR-N
 
 ## 2. Definition

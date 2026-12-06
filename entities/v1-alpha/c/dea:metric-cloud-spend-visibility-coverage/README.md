@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cloud Spend Visibility Coverage** (CSV
 - **Name:** Cloud Spend Visibility Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSVC-ITFM
 
 ## 2. Definition

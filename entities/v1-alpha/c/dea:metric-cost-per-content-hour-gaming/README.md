@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Content Hour (Gaming)** (CPCH
 - **Name:** Cost per Content Hour (Gaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPCH
 
 ## 2. Definition

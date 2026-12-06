@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Labeling Accuracy Rate (Food)** (LAR-F
 - **Name:** Labeling Accuracy Rate (Food)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LAR-F
 
 ## 2. Definition

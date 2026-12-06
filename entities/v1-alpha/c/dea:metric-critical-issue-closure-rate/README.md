@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Issue Closure Rate** (CICR) i
 - **Name:** Critical Issue Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CICR
 
 ## 2. Definition

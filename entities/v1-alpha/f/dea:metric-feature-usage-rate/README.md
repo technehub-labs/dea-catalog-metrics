@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Feature Usage Rate** (FUR) in the Open
 - **Name:** Feature Usage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FUR
 
 ## 2. Definition

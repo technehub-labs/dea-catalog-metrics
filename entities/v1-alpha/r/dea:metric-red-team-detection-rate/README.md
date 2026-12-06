@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Red Team Detection Rate** (RTDR) in th
 - **Name:** Red Team Detection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTDR
 
 ## 2. Definition

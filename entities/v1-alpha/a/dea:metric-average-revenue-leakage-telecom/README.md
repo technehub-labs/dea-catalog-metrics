@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Revenue Leakage (Telecom)** (A
 - **Name:** Average Revenue Leakage (Telecom)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARLT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Proactive Fault Detection Ratio** (PFD
 - **Name:** Proactive Fault Detection Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PFDR-N
 
 ## 2. Definition

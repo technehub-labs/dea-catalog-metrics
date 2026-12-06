@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Quality Cost of Poor Quality** (D
 - **Name:** Data Quality Cost of Poor Quality
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DQPQ
 
 ## 2. Definition

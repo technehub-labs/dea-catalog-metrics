@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Experiment Win Rate** (EXPWR) in the O
 - **Name:** Experiment Win Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EXPWR
 
 ## 2. Definition

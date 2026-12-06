@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Transparency Disclosure Compliance** (
 - **Name:** Transparency Disclosure Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDC-AI
 
 ## 2. Definition

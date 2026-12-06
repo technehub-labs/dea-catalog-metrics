@@ -8,7 +8,7 @@ Candidate Performance Metric record for **False Positive Intel Ratio** (FPIR) in
 - **Name:** False Positive Intel Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPIR
 
 ## 2. Definition

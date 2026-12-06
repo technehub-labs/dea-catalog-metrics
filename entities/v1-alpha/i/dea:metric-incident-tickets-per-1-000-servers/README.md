@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Tickets per 1,000 Servers** (
 - **Name:** Incident Tickets per 1,000 Servers
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITPS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Client Concentration Risk** (CCR-PS) i
 - **Name:** Client Concentration Risk
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCR-PS
 
 ## 2. Definition

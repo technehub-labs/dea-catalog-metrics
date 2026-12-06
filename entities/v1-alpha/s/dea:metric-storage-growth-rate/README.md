@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Storage Growth Rate** (SGR-DB) in the 
 - **Name:** Storage Growth Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGR-DB
 
 ## 2. Definition

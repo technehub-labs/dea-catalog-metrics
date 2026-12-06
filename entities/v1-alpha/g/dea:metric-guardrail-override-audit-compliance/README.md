@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Guardrail Override Audit Compliance** 
 - **Name:** Guardrail Override Audit Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GOAC
 
 ## 2. Definition

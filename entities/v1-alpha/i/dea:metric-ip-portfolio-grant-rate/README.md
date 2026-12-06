@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IP Portfolio Grant Rate** (IPGR) in th
 - **Name:** IP Portfolio Grant Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IPGR
 
 ## 2. Definition

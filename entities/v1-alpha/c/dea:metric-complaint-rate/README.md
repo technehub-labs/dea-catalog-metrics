@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Complaint Rate** (CoR) in the OpenDEAM
 - **Name:** Complaint Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CoR
 
 ## 2. Definition

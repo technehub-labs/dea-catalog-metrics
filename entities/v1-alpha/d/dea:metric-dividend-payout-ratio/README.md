@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dividend Payout Ratio** (DPR) in the O
 - **Name:** Dividend Payout Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPR
 
 ## 2. Definition

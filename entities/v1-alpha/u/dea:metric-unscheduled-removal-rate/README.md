@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Unscheduled Removal Rate** (URR) in th
 - **Name:** Unscheduled Removal Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** URR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Labor Cost Productivity Ratio** (LCPR)
 - **Name:** Labor Cost Productivity Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCPR
 
 ## 2. Definition

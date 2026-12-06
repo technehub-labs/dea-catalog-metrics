@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Batch Right-First-Time Rate (Chemicals
 - **Name:** Batch Right-First-Time Rate (Chemicals)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRFT-C
 
 ## 2. Definition

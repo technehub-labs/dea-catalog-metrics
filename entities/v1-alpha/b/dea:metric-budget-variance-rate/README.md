@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Budget Variance Rate** (BVR-FP) in the
 - **Name:** Budget Variance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BVR-FP
 
 ## 2. Definition

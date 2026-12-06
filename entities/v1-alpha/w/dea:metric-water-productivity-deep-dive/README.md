@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Productivity (Deep Dive)** (WP-D
 - **Name:** Water Productivity (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WP-D
 
 ## 2. Definition

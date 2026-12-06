@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Client Reporting Accuracy Rate** (CRAR
 - **Name:** Client Reporting Accuracy Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRAR-IM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mobile UI Test Pass Rate** (MUITP) in 
 - **Name:** Mobile UI Test Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MUITP
 
 ## 2. Definition

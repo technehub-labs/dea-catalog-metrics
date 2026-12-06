@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Query P95 Latency** (QPS95) in the Ope
 - **Name:** Query P95 Latency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QPS95
 
 ## 2. Definition

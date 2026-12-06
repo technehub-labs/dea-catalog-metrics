@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Die Yield** (DIEY) in the OpenDEAM Met
 - **Name:** Die Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DIEY
 
 ## 2. Definition

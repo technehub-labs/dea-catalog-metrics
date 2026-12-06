@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Technician Training Currency** (TTC-F)
 - **Name:** Technician Training Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTC-F
 
 ## 2. Definition

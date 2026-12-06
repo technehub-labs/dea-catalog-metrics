@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Idle Equipment Energy Draw** (IED) in 
 - **Name:** Idle Equipment Energy Draw
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IED
 
 ## 2. Definition

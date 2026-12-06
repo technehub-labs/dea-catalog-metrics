@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Workplace Fatality Count** (WFC) in th
 - **Name:** Workplace Fatality Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WFC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Curriculum Review Currency (Deep Dive)
 - **Name:** Curriculum Review Currency (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRC-D
 
 ## 2. Definition

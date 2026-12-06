@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ramp Rate of New Teams** (RRNT) in the
 - **Name:** Ramp Rate of New Teams
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRNT
 
 ## 2. Definition

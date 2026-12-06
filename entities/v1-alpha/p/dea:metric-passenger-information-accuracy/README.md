@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passenger Information Accuracy** (PIA-
 - **Name:** Passenger Information Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIA-T
 
 ## 2. Definition

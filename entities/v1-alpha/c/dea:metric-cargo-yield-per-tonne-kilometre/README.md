@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cargo Yield per Tonne-Kilometre** (CYT
 - **Name:** Cargo Yield per Tonne-Kilometre
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CYTK
 
 ## 2. Definition

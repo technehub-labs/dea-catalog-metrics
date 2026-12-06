@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crisis Simulation Realism Score** (CSR
 - **Name:** Crisis Simulation Realism Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSRS
 
 ## 2. Definition

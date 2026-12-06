@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reel Defect Rate** (RDR-P) in the Open
 - **Name:** Reel Defect Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDR-P
 
 ## 2. Definition

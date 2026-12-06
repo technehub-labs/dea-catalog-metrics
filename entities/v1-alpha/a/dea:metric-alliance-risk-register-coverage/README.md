@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alliance Risk Register Coverage** (ARR
 - **Name:** Alliance Risk Register Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARRC
 
 ## 2. Definition

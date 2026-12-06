@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Punch List Closure Time** (PLCT) in th
 - **Name:** Punch List Closure Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLCT
 
 ## 2. Definition

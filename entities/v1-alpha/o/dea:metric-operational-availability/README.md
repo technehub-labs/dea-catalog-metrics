@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Operational Availability** (OPAVL) in 
 - **Name:** Operational Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OPAVL
 
 ## 2. Definition

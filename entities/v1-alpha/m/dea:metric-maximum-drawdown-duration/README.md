@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maximum Drawdown Duration** (MDDD) in 
 - **Name:** Maximum Drawdown Duration
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDDD
 
 ## 2. Definition

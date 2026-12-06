@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Progress Billing Dispute Ratio** (PBDR
 - **Name:** Progress Billing Dispute Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PBDR
 
 ## 2. Definition

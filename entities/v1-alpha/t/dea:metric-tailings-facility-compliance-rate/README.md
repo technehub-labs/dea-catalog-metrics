@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tailings Facility Compliance Rate** (T
 - **Name:** Tailings Facility Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TFC
 
 ## 2. Definition

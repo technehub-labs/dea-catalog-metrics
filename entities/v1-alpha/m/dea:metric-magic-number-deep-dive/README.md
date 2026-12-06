@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Magic Number (Deep Dive)** (MN-D) in t
 - **Name:** Magic Number (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MN-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Significant Deficiency Closure Rate** 
 - **Name:** Significant Deficiency Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDCR
 
 ## 2. Definition

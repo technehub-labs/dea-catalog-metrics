@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Operating Room Utilization (Deep Dive)
 - **Name:** Operating Room Utilization (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ORU-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trademark Clearance Success Rate** (TC
 - **Name:** Trademark Clearance Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCSR
 
 ## 2. Definition

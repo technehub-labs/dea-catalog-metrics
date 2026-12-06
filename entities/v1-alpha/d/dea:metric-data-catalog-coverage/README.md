@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Catalog Coverage** (DCC) in the O
 - **Name:** Data Catalog Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCC
 
 ## 2. Definition

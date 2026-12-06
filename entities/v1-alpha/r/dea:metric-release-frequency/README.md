@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Release Frequency** (RLF) in the OpenD
 - **Name:** Release Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RLF
 
 ## 2. Definition

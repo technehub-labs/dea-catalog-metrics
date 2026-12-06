@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Journey Drop-off Rate by Stage** (JDR)
 - **Name:** Journey Drop-off Rate by Stage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** JDR
 
 ## 2. Definition

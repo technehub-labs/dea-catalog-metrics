@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Requirements Stability Index** (RSI-RE
 - **Name:** Requirements Stability Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RSI-RE
 
 ## 2. Definition

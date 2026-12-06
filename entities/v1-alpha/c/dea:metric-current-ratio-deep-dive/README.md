@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Current Ratio (Deep Dive)** (CRDD) in 
 - **Name:** Current Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRDD
 
 ## 2. Definition

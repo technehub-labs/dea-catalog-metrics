@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Network Capacity Forecast Accuracy** (
 - **Name:** Network Capacity Forecast Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NCFA
 
 ## 2. Definition

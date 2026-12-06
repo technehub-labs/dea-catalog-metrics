@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Energy Cost Ratio to Output** (ECRO) i
 - **Name:** Energy Cost Ratio to Output
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ECRO
 
 ## 2. Definition

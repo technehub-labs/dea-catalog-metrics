@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Localization and Internationalization 
 - **Name:** Localization and Internationalization Test Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LITC-QA
 
 ## 2. Definition

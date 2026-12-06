@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Commission-to-Premium Ratio** (CPR-I) 
 - **Name:** Commission-to-Premium Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPR-I
 
 ## 2. Definition

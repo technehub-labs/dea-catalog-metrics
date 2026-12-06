@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cancellation Rate (Travel)** (CNL) in 
 - **Name:** Cancellation Rate (Travel)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CNL
 
 ## 2. Definition

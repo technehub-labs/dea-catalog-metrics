@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Skills Matrix Coverage** (SMC-WF) in t
 - **Name:** Skills Matrix Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SMC-WF
 
 ## 2. Definition

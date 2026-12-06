@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Payment Reconciliation Break Rate** (P
 - **Name:** Payment Reconciliation Break Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRBR
 
 ## 2. Definition

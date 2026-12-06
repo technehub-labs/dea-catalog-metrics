@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alert-to-Dashboard Link Compliance** (
 - **Name:** Alert-to-Dashboard Link Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADLC
 
 ## 2. Definition

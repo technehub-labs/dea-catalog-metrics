@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ad Fraud Detection Rate** (AFDR) in th
 - **Name:** Ad Fraud Detection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AFDR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reserve Development Ratio** (RDR) in t
 - **Name:** Reserve Development Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDR
 
 ## 2. Definition

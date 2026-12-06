@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Screening Throughput Rate** (
 - **Name:** Security Screening Throughput Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSTR
 
 ## 2. Definition

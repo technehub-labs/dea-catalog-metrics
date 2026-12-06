@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Acceptance Criteria Verification Cover
 - **Name:** Acceptance Criteria Verification Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACVC-QA
 
 ## 2. Definition

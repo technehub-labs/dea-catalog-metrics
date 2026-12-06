@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crew Duty Time Compliance** (CDTC) in 
 - **Name:** Crew Duty Time Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDTC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contracted Sell-Through Attainment** (
 - **Name:** Contracted Sell-Through Attainment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSTA
 
 ## 2. Definition

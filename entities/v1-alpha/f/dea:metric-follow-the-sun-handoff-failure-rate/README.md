@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Follow-the-Sun Handoff Failure Rate** 
 - **Name:** Follow-the-Sun Handoff Failure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTSHFR
 
 ## 2. Definition

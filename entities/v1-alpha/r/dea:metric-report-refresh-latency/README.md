@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Report Refresh Latency** (RRL) in the 
 - **Name:** Report Refresh Latency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRL
 
 ## 2. Definition

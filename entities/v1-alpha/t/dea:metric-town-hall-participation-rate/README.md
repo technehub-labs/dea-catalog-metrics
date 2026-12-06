@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Town Hall Participation Rate** (THPR) 
 - **Name:** Town Hall Participation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** THPR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **False Positive Rate (Model)** (FPRM) i
 - **Name:** False Positive Rate (Model)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPRM
 
 ## 2. Definition

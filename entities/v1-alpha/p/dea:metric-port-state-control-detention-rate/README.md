@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Port State Control Detention Rate** (P
 - **Name:** Port State Control Detention Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSCD
 
 ## 2. Definition

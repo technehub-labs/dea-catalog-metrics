@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Analyst Utilization Rate** (AUR-DS) in
 - **Name:** Analyst Utilization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AUR-DS
 
 ## 2. Definition

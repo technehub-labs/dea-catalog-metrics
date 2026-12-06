@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract Compliance to Negotiated Term
 - **Name:** Contract Compliance to Negotiated Terms
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCNT
 
 ## 2. Definition

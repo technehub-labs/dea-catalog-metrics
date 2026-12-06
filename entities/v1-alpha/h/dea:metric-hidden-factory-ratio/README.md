@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hidden Factory Ratio** (HFR-SS) in the
 - **Name:** Hidden Factory Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HFR-SS
 
 ## 2. Definition

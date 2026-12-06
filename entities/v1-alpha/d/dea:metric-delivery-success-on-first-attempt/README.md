@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Delivery Success on First Attempt** (D
 - **Name:** Delivery Success on First Attempt
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSFA
 
 ## 2. Definition

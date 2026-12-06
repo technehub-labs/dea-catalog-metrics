@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Probability of Default (Deep Dive)** (
 - **Name:** Probability of Default (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDDD
 
 ## 2. Definition

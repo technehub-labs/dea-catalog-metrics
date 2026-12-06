@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Market Capture Ratio (Refining)** (MCR
 - **Name:** Market Capture Ratio (Refining)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCR-R
 
 ## 2. Definition

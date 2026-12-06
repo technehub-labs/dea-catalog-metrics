@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vehicles per Hour** (VPH) in the OpenD
 - **Name:** Vehicles per Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VPH
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance Risk Assessment Coverage** 
 - **Name:** Compliance Risk Assessment Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRAC
 
 ## 2. Definition

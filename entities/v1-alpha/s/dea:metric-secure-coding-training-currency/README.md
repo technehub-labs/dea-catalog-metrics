@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Secure Coding Training Currency** (SCT
 - **Name:** Secure Coding Training Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCTC-DSO
 
 ## 2. Definition

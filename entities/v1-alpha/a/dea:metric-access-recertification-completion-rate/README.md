@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Access Recertification Completion Rate
 - **Name:** Access Recertification Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARCR-IAM
 
 ## 2. Definition

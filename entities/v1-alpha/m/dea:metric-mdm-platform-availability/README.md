@@ -8,7 +8,7 @@ Candidate Performance Metric record for **MDM Platform Availability** (MDMPA) in
 - **Name:** MDM Platform Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDMPA
 
 ## 2. Definition

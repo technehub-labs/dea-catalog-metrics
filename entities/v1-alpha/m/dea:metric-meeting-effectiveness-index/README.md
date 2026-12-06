@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Meeting Effectiveness Index** (MEI-GOV
 - **Name:** Meeting Effectiveness Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MEI-GOV
 
 ## 2. Definition

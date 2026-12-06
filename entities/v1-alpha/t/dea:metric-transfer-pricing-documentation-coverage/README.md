@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Transfer Pricing Documentation Coverag
 - **Name:** Transfer Pricing Documentation Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPDC
 
 ## 2. Definition

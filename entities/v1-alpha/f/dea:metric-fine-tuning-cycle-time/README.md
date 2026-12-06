@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fine-Tuning Cycle Time** (FTCT-LLM) in
 - **Name:** Fine-Tuning Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTCT-LLM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Center Cooling Efficiency** (DCCE
 - **Name:** Data Center Cooling Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCCE
 
 ## 2. Definition

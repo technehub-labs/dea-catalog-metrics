@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Returns Rate (Deep Dive)** (RETDD) in 
 - **Name:** Returns Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RETDD
 
 ## 2. Definition

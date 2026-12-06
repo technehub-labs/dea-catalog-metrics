@@ -8,7 +8,7 @@ Candidate Performance Metric record for **False Alarm Rate** (FAR-S) in the Open
 - **Name:** False Alarm Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FAR-S
 
 ## 2. Definition

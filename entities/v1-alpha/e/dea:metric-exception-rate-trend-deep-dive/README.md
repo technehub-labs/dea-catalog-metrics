@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Exception Rate Trend (Deep Dive)** (ER
 - **Name:** Exception Rate Trend (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERT-D
 
 ## 2. Definition

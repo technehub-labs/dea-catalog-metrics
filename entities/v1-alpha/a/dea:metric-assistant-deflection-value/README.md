@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Assistant Deflection Value** (ADV-LLM)
 - **Name:** Assistant Deflection Value
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADV-LLM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bitrate Efficiency Score** (BES) in th
 - **Name:** Bitrate Efficiency Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BES
 
 ## 2. Definition

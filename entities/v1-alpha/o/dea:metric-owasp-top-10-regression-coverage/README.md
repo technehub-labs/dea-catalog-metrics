@@ -8,7 +8,7 @@ Candidate Performance Metric record for **OWASP Top 10 Regression Coverage** (OT
 - **Name:** OWASP Top 10 Regression Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OT10RC
 
 ## 2. Definition

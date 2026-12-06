@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inventory Days of Supply** (IDS) in th
 - **Name:** Inventory Days of Supply
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IDS
 
 ## 2. Definition

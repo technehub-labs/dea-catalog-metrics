@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maintenance-Induced Failure Ratio** (M
 - **Name:** Maintenance-Induced Failure Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MIFR
 
 ## 2. Definition

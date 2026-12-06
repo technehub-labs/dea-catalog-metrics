@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Change Advisory Board Cycle Time** (CA
 - **Name:** Change Advisory Board Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CABCT
 
 ## 2. Definition

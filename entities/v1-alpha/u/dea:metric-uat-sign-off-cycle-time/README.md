@@ -8,7 +8,7 @@ Candidate Performance Metric record for **UAT Sign-off Cycle Time** (UATSCT) in 
 - **Name:** UAT Sign-off Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UATSCT
 
 ## 2. Definition

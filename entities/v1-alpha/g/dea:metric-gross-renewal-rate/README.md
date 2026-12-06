@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gross Renewal Rate** (GRR-S) in the Op
 - **Name:** Gross Renewal Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GRR-S
 
 ## 2. Definition

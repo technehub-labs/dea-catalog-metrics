@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bill Shock Complaint Rate** (BSCR) in 
 - **Name:** Bill Shock Complaint Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSCR
 
 ## 2. Definition

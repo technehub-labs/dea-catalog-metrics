@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reliability Growth Curve Adherence** (
 - **Name:** Reliability Growth Curve Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RGCA
 
 ## 2. Definition

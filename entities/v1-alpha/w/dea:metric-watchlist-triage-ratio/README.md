@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Watchlist Triage Ratio** (WTR) in the 
 - **Name:** Watchlist Triage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WTR
 
 ## 2. Definition

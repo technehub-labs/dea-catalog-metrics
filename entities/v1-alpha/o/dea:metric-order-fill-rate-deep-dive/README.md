@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Fill Rate (Deep Dive)** (OFR-T) 
 - **Name:** Order Fill Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OFR-T
 
 ## 2. Definition

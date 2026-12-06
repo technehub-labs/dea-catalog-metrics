@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Availability** (AVL) in the OpenDEAM M
 - **Name:** Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AVL
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Program Outcome Measurement Coverage**
 - **Name:** Program Outcome Measurement Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** POMC
 
 ## 2. Definition

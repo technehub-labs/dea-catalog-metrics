@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partner Dispute Rate** (PDR-AP) in the
 - **Name:** Partner Dispute Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDR-AP
 
 ## 2. Definition

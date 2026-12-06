@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Speed to First Repeat Purchase** (SFRP
 - **Name:** Speed to First Repeat Purchase
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SFRP-S
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cell Outage Rate** (COR-N) in the Open
 - **Name:** Cell Outage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COR-N
 
 ## 2. Definition

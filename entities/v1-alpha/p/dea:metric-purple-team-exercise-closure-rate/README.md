@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Purple Team Exercise Closure Rate** (P
 - **Name:** Purple Team Exercise Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTECR
 
 ## 2. Definition

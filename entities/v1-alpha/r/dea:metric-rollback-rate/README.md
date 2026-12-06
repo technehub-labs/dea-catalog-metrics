@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rollback Rate** (RBR-CD) in the OpenDE
 - **Name:** Rollback Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RBR-CD
 
 ## 2. Definition

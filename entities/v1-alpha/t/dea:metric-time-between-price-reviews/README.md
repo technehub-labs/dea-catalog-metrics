@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time between Price Reviews** (TBPR) in
 - **Name:** Time between Price Reviews
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TBPR
 
 ## 2. Definition

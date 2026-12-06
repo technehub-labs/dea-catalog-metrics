@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bounce Rate (Deep Dive)** (BRDD) in th
 - **Name:** Bounce Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRDD
 
 ## 2. Definition

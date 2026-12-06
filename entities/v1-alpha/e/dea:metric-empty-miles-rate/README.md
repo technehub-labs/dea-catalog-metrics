@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Empty Miles Rate** (EMR) in the OpenDE
 - **Name:** Empty Miles Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EMR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inclusion Survey Participation** (ISP)
 - **Name:** Inclusion Survey Participation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ISP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Repair** (MTTR-M) in the 
 - **Name:** Mean Time to Repair
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTTR-M
 
 ## 2. Definition

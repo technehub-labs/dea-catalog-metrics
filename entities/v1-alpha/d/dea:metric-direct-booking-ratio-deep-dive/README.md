@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Direct Booking Ratio (Deep Dive)** (DB
 - **Name:** Direct Booking Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DBR-D
 
 ## 2. Definition

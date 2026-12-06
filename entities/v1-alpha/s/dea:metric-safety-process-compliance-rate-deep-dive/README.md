@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Safety Process Compliance Rate (Deep D
 - **Name:** Safety Process Compliance Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPCR-D
 
 ## 2. Definition

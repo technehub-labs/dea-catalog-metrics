@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NAV Error Rate** (NAVER) in the OpenDE
 - **Name:** NAV Error Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NAVER
 
 ## 2. Definition

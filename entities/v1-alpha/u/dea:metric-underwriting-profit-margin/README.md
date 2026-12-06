@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Underwriting Profit Margin** (UPM) in 
 - **Name:** Underwriting Profit Margin
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UPM
 
 ## 2. Definition

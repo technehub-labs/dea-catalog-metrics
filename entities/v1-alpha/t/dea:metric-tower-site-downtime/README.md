@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tower Site Downtime** (TSD) in the Ope
 - **Name:** Tower Site Downtime
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSD
 
 ## 2. Definition

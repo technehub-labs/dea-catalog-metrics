@@ -8,7 +8,7 @@ Candidate Performance Metric record for **De-Icing Operation Cycle Time** (DIO) 
 - **Name:** De-Icing Operation Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DIO
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Saturation Alert Lead Time** (SALT) in
 - **Name:** Saturation Alert Lead Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SALT
 
 ## 2. Definition

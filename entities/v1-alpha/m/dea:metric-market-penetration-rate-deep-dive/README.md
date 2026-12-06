@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Market Penetration Rate (Deep Dive)** 
 - **Name:** Market Penetration Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MPRDD
 
 ## 2. Definition

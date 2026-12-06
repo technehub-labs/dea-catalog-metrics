@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Secure SDLC Stage Gate Compliance** (S
 - **Name:** Secure SDLC Stage Gate Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSDLC
 
 ## 2. Definition

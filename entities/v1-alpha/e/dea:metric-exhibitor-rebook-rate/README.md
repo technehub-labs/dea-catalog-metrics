@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Exhibitor Rebook Rate** (ERR-E) in the
 - **Name:** Exhibitor Rebook Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERR-E
 
 ## 2. Definition

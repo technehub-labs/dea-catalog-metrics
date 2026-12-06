@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Treatment for Stroke** (TTTS) 
 - **Name:** Time to Treatment for Stroke
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTTS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Energy Savings Project Realization** (
 - **Name:** Energy Savings Project Realization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESPR
 
 ## 2. Definition

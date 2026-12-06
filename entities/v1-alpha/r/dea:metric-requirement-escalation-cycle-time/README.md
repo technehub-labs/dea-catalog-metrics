@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Requirement Escalation Cycle Time** (R
 - **Name:** Requirement Escalation Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RECT
 
 ## 2. Definition

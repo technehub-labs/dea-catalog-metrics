@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partnership Revenue Share** (PRS) in t
 - **Name:** Partnership Revenue Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRS
 
 ## 2. Definition

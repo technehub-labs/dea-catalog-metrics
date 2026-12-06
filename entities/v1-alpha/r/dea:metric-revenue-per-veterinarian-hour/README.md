@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per Veterinarian Hour** (RPVH)
 - **Name:** Revenue per Veterinarian Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPVH
 
 ## 2. Definition

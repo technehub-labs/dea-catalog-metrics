@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sustainment Rate of Improvements** (SR
 - **Name:** Sustainment Rate of Improvements
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRI
 
 ## 2. Definition

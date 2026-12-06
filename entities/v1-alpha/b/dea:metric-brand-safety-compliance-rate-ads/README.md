@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Brand Safety Compliance Rate (Ads)** (
 - **Name:** Brand Safety Compliance Rate (Ads)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSCR-A
 
 ## 2. Definition

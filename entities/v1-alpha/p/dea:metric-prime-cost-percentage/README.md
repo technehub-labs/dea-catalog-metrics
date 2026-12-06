@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Prime Cost Percentage** (PCP-R) in the
 - **Name:** Prime Cost Percentage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCP-R
 
 ## 2. Definition

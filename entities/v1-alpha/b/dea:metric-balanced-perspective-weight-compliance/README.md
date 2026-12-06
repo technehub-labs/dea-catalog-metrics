@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Balanced Perspective Weight Compliance
 - **Name:** Balanced Perspective Weight Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BPWC
 
 ## 2. Definition

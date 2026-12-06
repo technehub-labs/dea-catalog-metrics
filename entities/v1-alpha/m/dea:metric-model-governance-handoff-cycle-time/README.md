@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Governance Handoff Cycle Time** 
 - **Name:** Model Governance Handoff Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MGHCT
 
 ## 2. Definition

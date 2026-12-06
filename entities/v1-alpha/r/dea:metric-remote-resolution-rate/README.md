@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Remote Resolution Rate** (RRR-F) in th
 - **Name:** Remote Resolution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRR-F
 
 ## 2. Definition

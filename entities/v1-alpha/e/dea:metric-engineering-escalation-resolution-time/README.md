@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Engineering Escalation Resolution Time
 - **Name:** Engineering Escalation Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EERT
 
 ## 2. Definition

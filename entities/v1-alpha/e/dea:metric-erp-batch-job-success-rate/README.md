@@ -8,7 +8,7 @@ Candidate Performance Metric record for **ERP Batch Job Success Rate** (EBJS) in
 - **Name:** ERP Batch Job Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EBJS
 
 ## 2. Definition

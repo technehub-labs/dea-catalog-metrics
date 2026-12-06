@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Lifecycle Cost Variance** (ALCV)
 - **Name:** Asset Lifecycle Cost Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ALCV
 
 ## 2. Definition

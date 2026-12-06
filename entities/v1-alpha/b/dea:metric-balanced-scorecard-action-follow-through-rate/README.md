@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Balanced Scorecard Action Follow-Throu
 - **Name:** Balanced Scorecard Action Follow-Through Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSAFT
 
 ## 2. Definition

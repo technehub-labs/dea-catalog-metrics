@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deployment Automation Rate** (DAR-CD) 
 - **Name:** Deployment Automation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DAR-CD
 
 ## 2. Definition

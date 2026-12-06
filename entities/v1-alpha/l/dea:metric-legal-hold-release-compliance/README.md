@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legal Hold Release Compliance** (LHRC)
 - **Name:** Legal Hold Release Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LHRC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Segregation of Duties Violation Count*
 - **Name:** Segregation of Duties Violation Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SODVC
 
 ## 2. Definition

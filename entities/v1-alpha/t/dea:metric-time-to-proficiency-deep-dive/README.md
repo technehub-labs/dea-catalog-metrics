@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Proficiency (Deep Dive)** (TTP
 - **Name:** Time to Proficiency (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTP-D
 
 ## 2. Definition

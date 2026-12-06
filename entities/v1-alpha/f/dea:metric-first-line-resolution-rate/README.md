@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Line Resolution Rate** (FLRR) in
 - **Name:** First Line Resolution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FLRR
 
 ## 2. Definition

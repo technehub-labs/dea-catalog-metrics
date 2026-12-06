@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alkylation or Reforming On-Stream Fact
 - **Name:** Alkylation or Reforming On-Stream Factor
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AOSF
 
 ## 2. Definition

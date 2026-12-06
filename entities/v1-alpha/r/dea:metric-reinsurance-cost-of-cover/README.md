@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reinsurance Cost of Cover** (RCC) in t
 - **Name:** Reinsurance Cost of Cover
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCC
 
 ## 2. Definition

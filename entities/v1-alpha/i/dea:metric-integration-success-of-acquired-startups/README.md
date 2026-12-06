@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Integration Success of Acquired Startu
 - **Name:** Integration Success of Acquired Startups
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ISAS
 
 ## 2. Definition

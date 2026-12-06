@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Booking Value** (ABV-T) in the
 - **Name:** Average Booking Value
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ABV-T
 
 ## 2. Definition

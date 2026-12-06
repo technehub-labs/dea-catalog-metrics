@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Design Review Coverage** (DRC) in the 
 - **Name:** Design Review Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRC
 
 ## 2. Definition

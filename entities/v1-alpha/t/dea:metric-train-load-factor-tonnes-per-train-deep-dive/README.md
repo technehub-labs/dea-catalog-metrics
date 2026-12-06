@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Train Load Factor - Tonnes per Train (
 - **Name:** Train Load Factor - Tonnes per Train (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TLF-D
 
 ## 2. Definition

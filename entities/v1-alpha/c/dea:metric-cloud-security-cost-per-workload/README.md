@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cloud Security Cost per Workload** (CS
 - **Name:** Cloud Security Cost per Workload
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSCW
 
 ## 2. Definition

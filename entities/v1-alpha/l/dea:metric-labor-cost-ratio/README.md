@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Labor Cost Ratio** (LCR) in the OpenDE
 - **Name:** Labor Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCR
 
 ## 2. Definition

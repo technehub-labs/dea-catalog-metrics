@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Franchisee Satisfaction Index (Deep Di
 - **Name:** Franchisee Satisfaction Index (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSI-D
 
 ## 2. Definition

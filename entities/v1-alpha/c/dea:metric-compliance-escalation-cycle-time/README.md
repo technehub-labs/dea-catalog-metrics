@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance Escalation Cycle Time** (CE
 - **Name:** Compliance Escalation Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CECT
 
 ## 2. Definition

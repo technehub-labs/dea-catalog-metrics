@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Grant Disbursement Timeliness** (GDT) 
 - **Name:** Grant Disbursement Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GDT
 
 ## 2. Definition

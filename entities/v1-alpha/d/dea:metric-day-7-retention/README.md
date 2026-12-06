@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Day 7 Retention** (D7R) in the OpenDEA
 - **Name:** Day 7 Retention
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** D7R
 
 ## 2. Definition

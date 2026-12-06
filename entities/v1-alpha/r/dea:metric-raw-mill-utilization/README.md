@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Raw Mill Utilization** (RMU-C) in the 
 - **Name:** Raw Mill Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RMU-C
 
 ## 2. Definition

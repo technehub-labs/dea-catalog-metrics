@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Per Capita Spend (Venues)** (PCSV) in 
 - **Name:** Per Capita Spend (Venues)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCSV
 
 ## 2. Definition

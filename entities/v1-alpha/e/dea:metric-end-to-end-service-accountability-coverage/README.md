@@ -8,7 +8,7 @@ Candidate Performance Metric record for **End-to-End Service Accountability Cove
 - **Name:** End-to-End Service Accountability Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EESAC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CI Build Duration - 95th Percentile** 
 - **Name:** CI Build Duration - 95th Percentile
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIBD95
 
 ## 2. Definition

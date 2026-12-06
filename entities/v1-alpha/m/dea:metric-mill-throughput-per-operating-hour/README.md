@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mill Throughput per Operating Hour** (
 - **Name:** Mill Throughput per Operating Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTOH
 
 ## 2. Definition

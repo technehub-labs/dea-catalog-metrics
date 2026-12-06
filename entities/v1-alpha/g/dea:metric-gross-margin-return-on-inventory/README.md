@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gross Margin Return on Inventory** (GM
 - **Name:** Gross Margin Return on Inventory
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GMROI
 
 ## 2. Definition

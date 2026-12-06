@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Zero-Day Response Time** (ZDRT) in the
 - **Name:** Zero-Day Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ZDRT
 
 ## 2. Definition

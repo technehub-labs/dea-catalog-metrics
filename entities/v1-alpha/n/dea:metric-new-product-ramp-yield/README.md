@@ -8,7 +8,7 @@ Candidate Performance Metric record for **New Product Ramp Yield** (NPRY) in the
 - **Name:** New Product Ramp Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NPRY
 
 ## 2. Definition

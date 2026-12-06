@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Instructor Class Coverage Rate** (ICCR
 - **Name:** Instructor Class Coverage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICCR
 
 ## 2. Definition

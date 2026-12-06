@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Device Lot Acceptance Rate** (DLAR) in
 - **Name:** Device Lot Acceptance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DLAR
 
 ## 2. Definition

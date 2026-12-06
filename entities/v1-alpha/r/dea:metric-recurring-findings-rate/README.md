@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recurring Findings Rate** (RFR) in the
 - **Name:** Recurring Findings Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFR
 
 ## 2. Definition

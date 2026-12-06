@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Culture Alignment Index** (CAI) in the
 - **Name:** Culture Alignment Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Training Effectiveness Score** (TES) i
 - **Name:** Training Effectiveness Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TES
 
 ## 2. Definition

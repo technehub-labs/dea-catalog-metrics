@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fraud Case Investigation Cycle Time** 
 - **Name:** Fraud Case Investigation Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCICT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loyalty Member Stay Share (Deep Dive)*
 - **Name:** Loyalty Member Stay Share (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LMSS-D
 
 ## 2. Definition

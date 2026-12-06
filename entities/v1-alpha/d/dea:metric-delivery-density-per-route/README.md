@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Delivery Density per Route** (DDPR) in
 - **Name:** Delivery Density per Route
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDPR
 
 ## 2. Definition

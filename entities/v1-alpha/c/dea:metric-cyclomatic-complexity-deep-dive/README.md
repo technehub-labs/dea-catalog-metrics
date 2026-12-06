@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cyclomatic Complexity (Deep Dive)** (C
 - **Name:** Cyclomatic Complexity (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CYCD
 
 ## 2. Definition

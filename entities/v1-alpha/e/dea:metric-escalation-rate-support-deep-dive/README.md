@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Escalation Rate (Support Deep Dive)** 
 - **Name:** Escalation Rate (Support Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESCR-D
 
 ## 2. Definition

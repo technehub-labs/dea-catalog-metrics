@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Marketing Attributed Revenue** (MAR) i
 - **Name:** Marketing Attributed Revenue
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MAR
 
 ## 2. Definition

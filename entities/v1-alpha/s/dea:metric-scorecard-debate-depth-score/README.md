@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scorecard Debate Depth Score** (SDDS) 
 - **Name:** Scorecard Debate Depth Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDDS
 
 ## 2. Definition

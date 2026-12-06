@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Internal Mobility Fill Ratio** (IMFR) 
 - **Name:** Internal Mobility Fill Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IMFR
 
 ## 2. Definition

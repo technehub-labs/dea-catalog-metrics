@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Respond - Security** (MTT
 - **Name:** Mean Time to Respond - Security
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTTR-S
 
 ## 2. Definition

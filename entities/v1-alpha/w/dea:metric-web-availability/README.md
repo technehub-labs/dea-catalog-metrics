@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Web Availability** (WA) in the OpenDEA
 - **Name:** Web Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WA
 
 ## 2. Definition

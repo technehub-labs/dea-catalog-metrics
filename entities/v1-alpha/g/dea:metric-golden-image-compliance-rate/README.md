@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Golden Image Compliance Rate** (GICR) 
 - **Name:** Golden Image Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GICR
 
 ## 2. Definition

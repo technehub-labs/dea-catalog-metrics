@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Third-Party Compliance Attestation Rat
 - **Name:** Third-Party Compliance Attestation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPCAR
 
 ## 2. Definition

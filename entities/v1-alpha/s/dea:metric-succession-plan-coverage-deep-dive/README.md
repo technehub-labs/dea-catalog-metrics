@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Succession Plan Coverage (Deep Dive)**
 - **Name:** Succession Plan Coverage (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPC-D
 
 ## 2. Definition

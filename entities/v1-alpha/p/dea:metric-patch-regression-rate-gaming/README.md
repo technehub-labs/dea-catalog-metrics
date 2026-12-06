@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patch Regression Rate (Gaming)** (PRR-
 - **Name:** Patch Regression Rate (Gaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRR-G
 
 ## 2. Definition

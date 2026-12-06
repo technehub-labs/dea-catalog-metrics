@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attribution Model Coverage (Deep Dive)
 - **Name:** Attribution Model Coverage (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AMCDD
 
 ## 2. Definition

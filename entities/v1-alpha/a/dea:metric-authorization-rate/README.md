@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Authorization Rate** (AUTH) in the Ope
 - **Name:** Authorization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AUTH
 
 ## 2. Definition

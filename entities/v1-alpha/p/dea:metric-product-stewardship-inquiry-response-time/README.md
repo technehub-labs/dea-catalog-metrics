@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product Stewardship Inquiry Response T
 - **Name:** Product Stewardship Inquiry Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIRT
 
 ## 2. Definition

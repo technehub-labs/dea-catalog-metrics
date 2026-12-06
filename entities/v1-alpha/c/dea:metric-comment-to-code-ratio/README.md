@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Comment-to-Code Ratio** (CCR-CQ) in th
 - **Name:** Comment-to-Code Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCR-CQ
 
 ## 2. Definition

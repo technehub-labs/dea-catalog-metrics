@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Collection Call Contact Rate** (CCCR) 
 - **Name:** Collection Call Contact Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCCR
 
 ## 2. Definition

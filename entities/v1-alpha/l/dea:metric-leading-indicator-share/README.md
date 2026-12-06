@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Leading Indicator Share** (LIS-BSC) in
 - **Name:** Leading Indicator Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LIS-BSC
 
 ## 2. Definition

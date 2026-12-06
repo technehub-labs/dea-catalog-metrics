@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Right First Time (GBS)** (RFT-GBS) in 
 - **Name:** Right First Time (GBS)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFT-GBS
 
 ## 2. Definition

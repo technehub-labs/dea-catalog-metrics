@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Investigator-Initiated Study Turnaroun
 - **Name:** Investigator-Initiated Study Turnaround
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IIST
 
 ## 2. Definition

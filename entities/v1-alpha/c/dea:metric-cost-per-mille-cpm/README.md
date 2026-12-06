@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Mille (CPM)** (CPMAD) in the 
 - **Name:** Cost per Mille (CPM)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPMAD
 
 ## 2. Definition

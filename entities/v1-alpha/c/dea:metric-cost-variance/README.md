@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost Variance** (CV) in the OpenDEAM M
 - **Name:** Cost Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CV
 
 ## 2. Definition

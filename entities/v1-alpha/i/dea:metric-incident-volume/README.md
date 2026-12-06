@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Volume** (IV) in the OpenDEAM
 - **Name:** Incident Volume
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IV
 
 ## 2. Definition

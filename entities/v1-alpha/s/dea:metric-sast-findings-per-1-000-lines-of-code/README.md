@@ -8,7 +8,7 @@ Candidate Performance Metric record for **SAST Findings per 1,000 Lines of Code*
 - **Name:** SAST Findings per 1,000 Lines of Code
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAST1K
 
 ## 2. Definition

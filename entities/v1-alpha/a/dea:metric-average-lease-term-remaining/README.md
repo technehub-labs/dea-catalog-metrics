@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Lease Term Remaining** (ALTR) 
 - **Name:** Average Lease Term Remaining
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ALTR
 
 ## 2. Definition

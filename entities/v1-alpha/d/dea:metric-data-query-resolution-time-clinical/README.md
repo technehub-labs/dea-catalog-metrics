@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Query Resolution Time (Clinical)*
 - **Name:** Data Query Resolution Time (Clinical)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DQRT
 
 ## 2. Definition

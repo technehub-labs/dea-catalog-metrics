@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Documentation Comment Coverage** (DCC-
 - **Name:** Documentation Comment Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCC-SD
 
 ## 2. Definition

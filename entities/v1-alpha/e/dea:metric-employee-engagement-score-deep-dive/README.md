@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Employee Engagement Score (Deep Dive)*
 - **Name:** Employee Engagement Score (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EESDD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **LLM Latency - First Token** (LLMFTL) i
 - **Name:** LLM Latency - First Token
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LLMFTL
 
 ## 2. Definition

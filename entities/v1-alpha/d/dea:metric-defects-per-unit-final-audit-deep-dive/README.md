@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defects per Unit - Final Audit (Deep D
 - **Name:** Defects per Unit - Final Audit (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPU-D
 
 ## 2. Definition

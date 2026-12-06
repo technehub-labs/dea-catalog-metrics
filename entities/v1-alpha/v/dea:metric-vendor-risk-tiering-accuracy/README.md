@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Risk Tiering Accuracy** (VRTA) 
 - **Name:** Vendor Risk Tiering Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VRTA
 
 ## 2. Definition

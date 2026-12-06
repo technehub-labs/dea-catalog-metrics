@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Renewal Retention Ratio (Underwriting)
 - **Name:** Renewal Retention Ratio (Underwriting)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRR-U
 
 ## 2. Definition

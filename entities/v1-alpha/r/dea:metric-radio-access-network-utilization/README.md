@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Radio Access Network Utilization** (RA
 - **Name:** Radio Access Network Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RANU
 
 ## 2. Definition

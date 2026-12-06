@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Recirculation Rate (Mining)** (W
 - **Name:** Water Recirculation Rate (Mining)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WRR-M
 
 ## 2. Definition

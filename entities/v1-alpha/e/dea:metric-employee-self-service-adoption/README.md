@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Employee Self-Service Adoption** (ESSA
 - **Name:** Employee Self-Service Adoption
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESSA
 
 ## 2. Definition

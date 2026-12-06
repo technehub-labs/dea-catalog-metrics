@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Non-Revenue Water** (NRW) in the OpenD
 - **Name:** Non-Revenue Water
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NRW
 
 ## 2. Definition

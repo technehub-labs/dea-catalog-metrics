@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pricing Review Cycle Compliance** (PRC
 - **Name:** Pricing Review Cycle Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRCC
 
 ## 2. Definition

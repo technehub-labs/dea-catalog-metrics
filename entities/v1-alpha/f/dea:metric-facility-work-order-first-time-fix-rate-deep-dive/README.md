@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Facility Work Order First-Time Fix Rat
 - **Name:** Facility Work Order First-Time Fix Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FWOF-D
 
 ## 2. Definition

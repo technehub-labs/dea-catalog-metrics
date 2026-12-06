@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Member Net Promoter Score (Deep Dive)*
 - **Name:** Member Net Promoter Score (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MNPS-D
 
 ## 2. Definition

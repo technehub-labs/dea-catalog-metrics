@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vessel Schedule Reliability** (VSR) in
 - **Name:** Vessel Schedule Reliability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VSR
 
 ## 2. Definition

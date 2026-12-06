@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deployment Success Rate** (DSR-CD) in 
 - **Name:** Deployment Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSR-CD
 
 ## 2. Definition

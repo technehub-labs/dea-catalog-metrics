@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Interest Expense Ratio** (IER) in the 
 - **Name:** Interest Expense Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IER
 
 ## 2. Definition

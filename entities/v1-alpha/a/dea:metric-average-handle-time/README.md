@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Handle Time** (AHT) in the Ope
 - **Name:** Average Handle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AHT
 
 ## 2. Definition

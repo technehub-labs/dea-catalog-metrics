@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Maturity Index** (DMI) in the 
 - **Name:** Digital Maturity Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DMI
 
 ## 2. Definition

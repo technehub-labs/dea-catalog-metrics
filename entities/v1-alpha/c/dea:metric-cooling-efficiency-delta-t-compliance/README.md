@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cooling Efficiency - Delta-T Complianc
 - **Name:** Cooling Efficiency - Delta-T Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CEDT
 
 ## 2. Definition

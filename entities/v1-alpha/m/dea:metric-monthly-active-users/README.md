@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Monthly Active Users** (MAU) in the Op
 - **Name:** Monthly Active Users
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MAU
 
 ## 2. Definition

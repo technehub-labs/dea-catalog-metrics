@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dependency Lockfile Compliance** (DLC-
 - **Name:** Dependency Lockfile Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DLC-CI
 
 ## 2. Definition

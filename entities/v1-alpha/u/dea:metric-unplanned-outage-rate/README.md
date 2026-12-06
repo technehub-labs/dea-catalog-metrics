@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Unplanned Outage Rate** (UOR) in the O
 - **Name:** Unplanned Outage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UOR
 
 ## 2. Definition

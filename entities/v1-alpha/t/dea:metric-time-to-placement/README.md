@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Placement** (TTP) in the OpenD
 - **Name:** Time to Placement
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTP
 
 ## 2. Definition

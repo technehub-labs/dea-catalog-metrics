@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Largest Contentful Paint (P75)** (LCP7
 - **Name:** Largest Contentful Paint (P75)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCP75
 
 ## 2. Definition

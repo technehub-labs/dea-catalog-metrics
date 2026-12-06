@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Learning Platform Engagement Rate** (L
 - **Name:** Learning Platform Engagement Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LPER
 
 ## 2. Definition

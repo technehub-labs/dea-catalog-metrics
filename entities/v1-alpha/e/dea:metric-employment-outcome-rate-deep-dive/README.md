@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Employment Outcome Rate (Deep Dive)** 
 - **Name:** Employment Outcome Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EOR-D
 
 ## 2. Definition

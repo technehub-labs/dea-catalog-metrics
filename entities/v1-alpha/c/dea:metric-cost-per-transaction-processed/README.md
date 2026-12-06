@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Transaction Processed** (CPT-
 - **Name:** Cost per Transaction Processed
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPT-P
 
 ## 2. Definition

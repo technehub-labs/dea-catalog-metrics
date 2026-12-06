@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patient Access - Third Next Available 
 - **Name:** Patient Access - Third Next Available Appointment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TNAA
 
 ## 2. Definition

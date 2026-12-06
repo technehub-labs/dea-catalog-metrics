@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Promoter Score (Product)** (NPS-P)
 - **Name:** Net Promoter Score (Product)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NPS-P
 
 ## 2. Definition

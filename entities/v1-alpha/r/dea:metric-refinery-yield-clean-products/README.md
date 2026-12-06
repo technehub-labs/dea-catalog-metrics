@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Refinery Yield - Clean Products** (RYC
 - **Name:** Refinery Yield - Clean Products
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RYCP
 
 ## 2. Definition

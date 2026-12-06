@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cash Ratio** (CR) in the OpenDEAM Metr
 - **Name:** Cash Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CR
 
 ## 2. Definition

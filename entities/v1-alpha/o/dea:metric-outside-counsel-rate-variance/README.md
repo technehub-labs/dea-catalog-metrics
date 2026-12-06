@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Outside Counsel Rate Variance** (OCRV)
 - **Name:** Outside Counsel Rate Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCRV
 
 ## 2. Definition

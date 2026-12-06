@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crisis Response Time** (CRT-C) in the 
 - **Name:** Crisis Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRT-C
 
 ## 2. Definition

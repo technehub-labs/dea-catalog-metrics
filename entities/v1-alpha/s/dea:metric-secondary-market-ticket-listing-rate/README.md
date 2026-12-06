@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Secondary Market Ticket Listing Rate**
 - **Name:** Secondary Market Ticket Listing Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SMTL
 
 ## 2. Definition

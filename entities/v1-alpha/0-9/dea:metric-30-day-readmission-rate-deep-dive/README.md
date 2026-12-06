@@ -8,7 +8,7 @@ Candidate Performance Metric record for **30-Day Readmission Rate (Deep Dive)** 
 - **Name:** 30-Day Readmission Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** R30DD
 
 ## 2. Definition

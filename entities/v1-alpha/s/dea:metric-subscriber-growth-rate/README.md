@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Subscriber Growth Rate** (SBGR) in the
 - **Name:** Subscriber Growth Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SBGR
 
 ## 2. Definition

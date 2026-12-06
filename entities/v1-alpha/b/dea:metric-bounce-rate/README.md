@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bounce Rate** (BounceR) in the OpenDEA
 - **Name:** Bounce Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BounceR
 
 ## 2. Definition

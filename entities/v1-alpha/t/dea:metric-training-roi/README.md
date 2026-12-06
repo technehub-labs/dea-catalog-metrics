@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Training ROI** (TRoi) in the OpenDEAM 
 - **Name:** Training ROI
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TRoi
 
 ## 2. Definition

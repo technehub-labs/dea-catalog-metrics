@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Data Platform Coverage** (CDP
 - **Name:** Customer Data Platform Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDPC
 
 ## 2. Definition

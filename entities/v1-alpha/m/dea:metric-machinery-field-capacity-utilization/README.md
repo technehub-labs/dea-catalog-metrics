@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Machinery Field Capacity Utilization**
 - **Name:** Machinery Field Capacity Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MFCU
 
 ## 2. Definition

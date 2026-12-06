@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Payables Turnover Ratio (Deep Dive)** 
 - **Name:** Payables Turnover Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTRDD
 
 ## 2. Definition

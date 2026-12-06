@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time-to-Productivity Ratio** (TPR-WF) 
 - **Name:** Time-to-Productivity Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPR-WF
 
 ## 2. Definition

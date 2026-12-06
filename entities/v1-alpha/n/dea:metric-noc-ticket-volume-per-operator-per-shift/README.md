@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NOC Ticket Volume per Operator per Shi
 - **Name:** NOC Ticket Volume per Operator per Shift
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NOC-TVS
 
 ## 2. Definition

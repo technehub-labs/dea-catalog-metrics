@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cutover Runbook Compliance** (CRC-RM) 
 - **Name:** Cutover Runbook Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRC-RM
 
 ## 2. Definition

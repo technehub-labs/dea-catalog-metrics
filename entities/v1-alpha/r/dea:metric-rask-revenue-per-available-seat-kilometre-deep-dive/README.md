@@ -8,7 +8,7 @@ Candidate Performance Metric record for **RASK - Revenue per Available Seat Kilo
 - **Name:** RASK - Revenue per Available Seat Kilometre (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RASK-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Creative Production Cycle Time (Ads)**
 - **Name:** Creative Production Cycle Time (Ads)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPCT-A
 
 ## 2. Definition

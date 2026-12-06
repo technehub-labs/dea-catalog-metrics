@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Deal Size** (ADS) in the OpenD
 - **Name:** Average Deal Size
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADS
 
 ## 2. Definition

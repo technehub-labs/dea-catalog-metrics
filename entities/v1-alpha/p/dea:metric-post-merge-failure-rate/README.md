@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Post-Merge Failure Rate** (PMFR-CI) in
 - **Name:** Post-Merge Failure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMFR-CI
 
 ## 2. Definition

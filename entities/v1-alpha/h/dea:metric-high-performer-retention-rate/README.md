@@ -8,7 +8,7 @@ Candidate Performance Metric record for **High-Performer Retention Rate** (HPRR)
 - **Name:** High-Performer Retention Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HPRR
 
 ## 2. Definition

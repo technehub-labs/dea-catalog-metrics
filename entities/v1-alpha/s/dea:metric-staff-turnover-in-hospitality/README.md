@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Staff Turnover in Hospitality** (STOH)
 - **Name:** Staff Turnover in Hospitality
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STOH
 
 ## 2. Definition

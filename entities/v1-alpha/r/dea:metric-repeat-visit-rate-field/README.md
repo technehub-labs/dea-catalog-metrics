@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Repeat Visit Rate (Field)** (RVR-F) in
 - **Name:** Repeat Visit Rate (Field)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RVR-F
 
 ## 2. Definition

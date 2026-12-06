@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Settlement Timeliness** (STL) in the O
 - **Name:** Settlement Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STL
 
 ## 2. Definition

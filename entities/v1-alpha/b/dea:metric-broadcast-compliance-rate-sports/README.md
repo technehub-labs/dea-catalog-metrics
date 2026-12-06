@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Broadcast Compliance Rate (Sports)** (
 - **Name:** Broadcast Compliance Rate (Sports)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCR-S
 
 ## 2. Definition

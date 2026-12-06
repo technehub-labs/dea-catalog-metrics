@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Visual Management Board Effectiveness*
 - **Name:** Visual Management Board Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VMBE
 
 ## 2. Definition

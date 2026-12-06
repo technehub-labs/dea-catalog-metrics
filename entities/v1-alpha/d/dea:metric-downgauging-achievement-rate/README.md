@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Downgauging Achievement Rate** (DAR) i
 - **Name:** Downgauging Achievement Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DAR
 
 ## 2. Definition

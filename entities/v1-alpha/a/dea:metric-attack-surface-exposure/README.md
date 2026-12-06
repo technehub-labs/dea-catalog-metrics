@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attack Surface Exposure** (ASE) in the
 - **Name:** Attack Surface Exposure
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASE
 
 ## 2. Definition

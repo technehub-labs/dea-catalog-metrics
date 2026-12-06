@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product Discovery-to-Delivery Ratio** 
 - **Name:** Product Discovery-to-Delivery Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDDR
 
 ## 2. Definition

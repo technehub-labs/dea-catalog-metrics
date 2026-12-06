@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NOC Staffing versus Roster Coverage** 
 - **Name:** NOC Staffing versus Roster Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NSVRC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Quality Certification Rate** (DQC
 - **Name:** Data Quality Certification Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DQCRT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NOC Quality Assurance Audit Score** (N
 - **Name:** NOC Quality Assurance Audit Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NQAS
 
 ## 2. Definition

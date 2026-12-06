@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Labor Cost per Order Shipped** (LCPO) 
 - **Name:** Labor Cost per Order Shipped
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCPO
 
 ## 2. Definition

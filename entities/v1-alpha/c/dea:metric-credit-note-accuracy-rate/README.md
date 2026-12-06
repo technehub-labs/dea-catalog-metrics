@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Credit Note Accuracy Rate** (CNAR) in 
 - **Name:** Credit Note Accuracy Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CNAR
 
 ## 2. Definition

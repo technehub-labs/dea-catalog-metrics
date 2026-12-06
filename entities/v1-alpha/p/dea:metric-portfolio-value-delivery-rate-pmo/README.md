@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Value Delivery Rate (PMO)** 
 - **Name:** Portfolio Value Delivery Rate (PMO)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PVDR
 
 ## 2. Definition

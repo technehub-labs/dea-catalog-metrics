@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shrinkage Rate** (ShR) in the OpenDEAM
 - **Name:** Shrinkage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ShR
 
 ## 2. Definition

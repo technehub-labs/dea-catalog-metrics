@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident-Free Release Rate (Deep Dive)
 - **Name:** Incident-Free Release Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IFRRD
 
 ## 2. Definition

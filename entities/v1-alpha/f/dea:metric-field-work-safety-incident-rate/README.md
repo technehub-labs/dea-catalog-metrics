@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Field Work Safety Incident Rate** (FWS
 - **Name:** Field Work Safety Incident Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FWSIR
 
 ## 2. Definition

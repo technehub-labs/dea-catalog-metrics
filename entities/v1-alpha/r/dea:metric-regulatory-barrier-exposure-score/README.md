@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Barrier Exposure Score** (R
 - **Name:** Regulatory Barrier Exposure Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RBES
 
 ## 2. Definition

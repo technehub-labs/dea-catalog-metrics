@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patent Grant Success Rate** (PGSR) in 
 - **Name:** Patent Grant Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PGSR
 
 ## 2. Definition

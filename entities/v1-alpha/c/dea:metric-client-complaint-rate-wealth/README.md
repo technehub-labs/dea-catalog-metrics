@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Client Complaint Rate (Wealth)** (CCR-
 - **Name:** Client Complaint Rate (Wealth)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCR-W
 
 ## 2. Definition

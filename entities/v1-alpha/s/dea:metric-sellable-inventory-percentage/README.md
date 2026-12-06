@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sellable Inventory Percentage** (SIP) 
 - **Name:** Sellable Inventory Percentage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIP
 
 ## 2. Definition

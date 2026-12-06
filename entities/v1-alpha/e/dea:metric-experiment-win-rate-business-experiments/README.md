@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Experiment Win Rate - Business Experim
 - **Name:** Experiment Win Rate - Business Experiments
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EWR-B
 
 ## 2. Definition

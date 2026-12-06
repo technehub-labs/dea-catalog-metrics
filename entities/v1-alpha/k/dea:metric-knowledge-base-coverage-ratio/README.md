@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Knowledge Base Coverage Ratio** (KBCR-
 - **Name:** Knowledge Base Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KBCR-KM
 
 ## 2. Definition

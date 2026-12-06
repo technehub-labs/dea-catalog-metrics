@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Override Justification Compliance** (O
 - **Name:** Override Justification Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OJC-AI
 
 ## 2. Definition

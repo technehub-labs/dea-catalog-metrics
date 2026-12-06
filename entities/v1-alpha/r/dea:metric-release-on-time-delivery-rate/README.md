@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Release On-Time Delivery Rate** (ROTD)
 - **Name:** Release On-Time Delivery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ROTD
 
 ## 2. Definition

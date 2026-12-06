@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hazard Rate (Instantaneous Failure Rat
 - **Name:** Hazard Rate (Instantaneous Failure Rate)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HRIFR
 
 ## 2. Definition

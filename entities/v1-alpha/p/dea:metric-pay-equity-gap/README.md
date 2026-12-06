@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pay Equity Gap** (PEG-DEI) in the Open
 - **Name:** Pay Equity Gap
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PEG-DEI
 
 ## 2. Definition

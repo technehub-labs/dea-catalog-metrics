@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Data Element Quality Index** 
 - **Name:** Critical Data Element Quality Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDEQI
 
 ## 2. Definition

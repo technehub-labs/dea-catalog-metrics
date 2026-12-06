@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Guaranteed Service Level Payments** (G
 - **Name:** Guaranteed Service Level Payments
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GSLP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Financial Restatement Count** (FRC) in
 - **Name:** Financial Restatement Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRC
 
 ## 2. Definition

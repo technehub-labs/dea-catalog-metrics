@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Standard Change Pre-Approval Ratio** (
 - **Name:** Standard Change Pre-Approval Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCPR
 
 ## 2. Definition

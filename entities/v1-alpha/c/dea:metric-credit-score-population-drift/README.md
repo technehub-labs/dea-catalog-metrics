@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Credit Score Population Drift** (CSPD)
 - **Name:** Credit Score Population Drift
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSPD
 
 ## 2. Definition

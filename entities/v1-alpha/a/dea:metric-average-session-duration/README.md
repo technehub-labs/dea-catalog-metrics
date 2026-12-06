@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Session Duration** (ASD) in th
 - **Name:** Average Session Duration
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASD
 
 ## 2. Definition

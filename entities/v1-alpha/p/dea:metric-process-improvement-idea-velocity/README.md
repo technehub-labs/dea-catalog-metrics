@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Improvement Idea Velocity** (P
 - **Name:** Process Improvement Idea Velocity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIIV
 
 ## 2. Definition

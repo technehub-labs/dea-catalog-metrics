@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Runtime Application Self-Protection Co
 - **Name:** Runtime Application Self-Protection Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RASPC
 
 ## 2. Definition

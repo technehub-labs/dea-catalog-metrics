@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Opportunity Solution Mapping Coverage*
 - **Name:** Opportunity Solution Mapping Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OSMC
 
 ## 2. Definition

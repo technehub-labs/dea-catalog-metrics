@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Complaint Rate (Transit Deep 
 - **Name:** Customer Complaint Rate (Transit Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCR-T
 
 ## 2. Definition

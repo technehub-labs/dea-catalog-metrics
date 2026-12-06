@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crisis Role Clarity Score** (CRCS) in 
 - **Name:** Crisis Role Clarity Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRCS
 
 ## 2. Definition

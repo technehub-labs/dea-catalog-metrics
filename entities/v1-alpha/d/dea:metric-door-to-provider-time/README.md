@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Door-to-Provider Time** (D2PT) in the 
 - **Name:** Door-to-Provider Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** D2PT
 
 ## 2. Definition

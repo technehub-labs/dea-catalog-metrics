@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bug Reopen Rate** (BRR-QA) in the Open
 - **Name:** Bug Reopen Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRR-QA
 
 ## 2. Definition

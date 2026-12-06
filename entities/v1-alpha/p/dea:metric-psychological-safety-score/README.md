@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Psychological Safety Score** (PSS-E) i
 - **Name:** Psychological Safety Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSS-E
 
 ## 2. Definition

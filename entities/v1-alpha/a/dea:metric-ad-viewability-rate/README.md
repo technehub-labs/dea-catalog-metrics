@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ad Viewability Rate** (AVR-MK) in the 
 - **Name:** Ad Viewability Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AVR-MK
 
 ## 2. Definition

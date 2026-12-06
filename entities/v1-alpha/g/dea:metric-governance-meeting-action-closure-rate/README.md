@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Governance Meeting Action Closure Rate
 - **Name:** Governance Meeting Action Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GMACR
 
 ## 2. Definition

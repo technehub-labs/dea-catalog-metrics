@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Profitability Segmentation In
 - **Name:** Customer Profitability Segmentation Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPSI-BSC
 
 ## 2. Definition

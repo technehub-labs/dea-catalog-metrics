@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Economic Value Added (Standard Measure
 - **Name:** Economic Value Added (Standard Measure)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EVA
 
 ## 2. Definition

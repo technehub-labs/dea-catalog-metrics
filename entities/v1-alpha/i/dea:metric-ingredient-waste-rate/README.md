@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ingredient Waste Rate** (IWR) in the O
 - **Name:** Ingredient Waste Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IWR
 
 ## 2. Definition

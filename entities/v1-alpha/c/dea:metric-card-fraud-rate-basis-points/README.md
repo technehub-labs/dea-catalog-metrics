@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Card Fraud Rate Basis Points** (CFRB) 
 - **Name:** Card Fraud Rate Basis Points
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFRB
 
 ## 2. Definition

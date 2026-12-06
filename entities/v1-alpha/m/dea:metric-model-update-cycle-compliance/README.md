@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Update Cycle Compliance** (MUCC-
 - **Name:** Model Update Cycle Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MUCC-RS
 
 ## 2. Definition

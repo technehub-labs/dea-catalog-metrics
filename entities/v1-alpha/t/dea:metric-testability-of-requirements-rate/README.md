@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Testability of Requirements Rate** (TO
 - **Name:** Testability of Requirements Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TORR-RE
 
 ## 2. Definition

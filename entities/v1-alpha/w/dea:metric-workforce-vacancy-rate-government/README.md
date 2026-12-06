@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Workforce Vacancy Rate (Government)** 
 - **Name:** Workforce Vacancy Rate (Government)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WVR-G
 
 ## 2. Definition

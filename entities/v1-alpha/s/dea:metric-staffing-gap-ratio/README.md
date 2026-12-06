@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Staffing Gap Ratio** (SGR-W) in the Op
 - **Name:** Staffing Gap Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGR-W
 
 ## 2. Definition

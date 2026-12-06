@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Eligibility Determination Cycle Time**
 - **Name:** Eligibility Determination Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EDCT
 
 ## 2. Definition

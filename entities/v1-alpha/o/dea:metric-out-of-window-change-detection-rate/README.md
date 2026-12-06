@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Out-of-Window Change Detection Rate** 
 - **Name:** Out-of-Window Change Detection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OWCDR
 
 ## 2. Definition

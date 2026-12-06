@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Review Rework Cycle Count** (RRC) in t
 - **Name:** Review Rework Cycle Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRC
 
 ## 2. Definition

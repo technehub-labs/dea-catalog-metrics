@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scorecard Discrimination (Gini - Deep 
 - **Name:** Scorecard Discrimination (Gini - Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GINI-D
 
 ## 2. Definition

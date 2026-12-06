@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Excess Return Consistency Rate** (ERCR
 - **Name:** Excess Return Consistency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERCR
 
 ## 2. Definition

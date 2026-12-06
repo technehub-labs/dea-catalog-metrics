@@ -8,7 +8,7 @@ Candidate Performance Metric record for **ROIC-WACC Spread** (ROICWACCS) in the 
 - **Name:** ROIC-WACC Spread
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ROICWACCS
 
 ## 2. Definition

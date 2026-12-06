@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Collateral Dispute Rate** (CDR-IR) in 
 - **Name:** Collateral Dispute Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDR-IR
 
 ## 2. Definition

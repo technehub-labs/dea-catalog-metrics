@@ -8,7 +8,7 @@ Candidate Performance Metric record for **VAT Compliance Rate** (VATR) in the Op
 - **Name:** VAT Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VATR
 
 ## 2. Definition

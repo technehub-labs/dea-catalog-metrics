@@ -8,7 +8,7 @@ Candidate Performance Metric record for **R&D Cost Recovery** (RDCC) in the Open
 - **Name:** R&D Cost Recovery
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDCC
 
 ## 2. Definition

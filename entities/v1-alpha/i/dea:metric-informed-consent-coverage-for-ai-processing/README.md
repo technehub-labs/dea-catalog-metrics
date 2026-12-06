@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Informed Consent Coverage for AI Proce
 - **Name:** Informed Consent Coverage for AI Processing
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICCAP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Adverse Impact Analysis Currency** (AI
 - **Name:** Adverse Impact Analysis Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AIAC-E
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recall Rate (Automotive)** (RRA) in th
 - **Name:** Recall Rate (Automotive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRA
 
 ## 2. Definition

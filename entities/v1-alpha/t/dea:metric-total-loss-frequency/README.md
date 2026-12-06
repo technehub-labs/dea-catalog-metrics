@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Total Loss Frequency** (TLF) in the Op
 - **Name:** Total Loss Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TLF
 
 ## 2. Definition

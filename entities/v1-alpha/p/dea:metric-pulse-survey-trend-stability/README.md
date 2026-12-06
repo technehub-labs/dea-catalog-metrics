@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pulse Survey Trend Stability** (PSTS) 
 - **Name:** Pulse Survey Trend Stability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSTS
 
 ## 2. Definition

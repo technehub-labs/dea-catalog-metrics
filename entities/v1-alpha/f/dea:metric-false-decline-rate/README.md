@@ -8,7 +8,7 @@ Candidate Performance Metric record for **False Decline Rate** (FDR-P) in the Op
 - **Name:** False Decline Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FDR-P
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategic Alliance Health Score** (SAH
 - **Name:** Strategic Alliance Health Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAHS
 
 ## 2. Definition

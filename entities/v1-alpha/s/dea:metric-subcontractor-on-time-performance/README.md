@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Subcontractor On-Time Performance** (S
 - **Name:** Subcontractor On-Time Performance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOTP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Kitchen Ticket Time (Deep Dive)** (KTT
 - **Name:** Kitchen Ticket Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KTT-D
 
 ## 2. Definition

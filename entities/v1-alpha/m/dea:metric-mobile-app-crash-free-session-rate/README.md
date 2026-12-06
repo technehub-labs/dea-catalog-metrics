@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mobile App Crash-Free Session Rate** (
 - **Name:** Mobile App Crash-Free Session Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MACFS
 
 ## 2. Definition

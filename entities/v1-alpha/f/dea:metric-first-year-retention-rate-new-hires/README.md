@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First-Year Retention Rate (New Hires)*
 - **Name:** First-Year Retention Rate (New Hires)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FYRR
 
 ## 2. Definition

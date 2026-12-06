@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Single-Source Style Coverage** (SSSC) 
 - **Name:** Single-Source Style Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSSC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Out-of-Policy Spend Rate** (OPSR) in t
 - **Name:** Out-of-Policy Spend Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OPSR
 
 ## 2. Definition

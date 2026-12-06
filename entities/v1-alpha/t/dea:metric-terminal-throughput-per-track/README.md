@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Terminal Throughput per Track** (TTPT)
 - **Name:** Terminal Throughput per Track
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTPT
 
 ## 2. Definition

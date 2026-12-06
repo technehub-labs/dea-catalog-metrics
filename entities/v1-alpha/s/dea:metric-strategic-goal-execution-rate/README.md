@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategic Goal Execution Rate** (SGER)
 - **Name:** Strategic Goal Execution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGER
 
 ## 2. Definition

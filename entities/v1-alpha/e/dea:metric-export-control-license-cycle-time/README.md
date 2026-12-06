@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Export Control License Cycle Time** (E
 - **Name:** Export Control License Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ECLC
 
 ## 2. Definition

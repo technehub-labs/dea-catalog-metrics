@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Interview Completion SLA Rate** (ICSLA
 - **Name:** Interview Completion SLA Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICSLA
 
 ## 2. Definition

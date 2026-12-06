@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tracking Event Timeliness** (TET) in t
 - **Name:** Tracking Event Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TET
 
 ## 2. Definition

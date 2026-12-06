@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Converting Downtime Rate (Paper)** (CD
 - **Name:** Converting Downtime Rate (Paper)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDR-P
 
 ## 2. Definition

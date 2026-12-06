@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk Appetite Threshold Utilization** 
 - **Name:** Risk Appetite Threshold Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RATU-GOV
 
 ## 2. Definition

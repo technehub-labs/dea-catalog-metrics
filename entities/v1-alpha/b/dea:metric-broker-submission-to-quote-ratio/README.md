@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Broker Submission-to-Quote Ratio** (BS
 - **Name:** Broker Submission-to-Quote Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSQR
 
 ## 2. Definition

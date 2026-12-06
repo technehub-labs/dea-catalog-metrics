@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Failed Delivery Re-attempt Cost Ratio*
 - **Name:** Failed Delivery Re-attempt Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FDRC
 
 ## 2. Definition

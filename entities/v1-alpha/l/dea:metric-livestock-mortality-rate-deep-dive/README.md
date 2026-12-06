@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Livestock Mortality Rate (Deep Dive)**
 - **Name:** Livestock Mortality Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LMR-D
 
 ## 2. Definition

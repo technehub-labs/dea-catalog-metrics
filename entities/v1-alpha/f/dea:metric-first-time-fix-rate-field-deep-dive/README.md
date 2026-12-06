@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First-Time Fix Rate - Field (Deep Dive
 - **Name:** First-Time Fix Rate - Field (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTFR-D
 
 ## 2. Definition

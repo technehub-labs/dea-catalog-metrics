@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Policy Attestation Rate (Deep Dive)** 
 - **Name:** Policy Attestation Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PAR-C
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Configuration Drift Incidents** (CDI-C
 - **Name:** Configuration Drift Incidents
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDI-CD
 
 ## 2. Definition

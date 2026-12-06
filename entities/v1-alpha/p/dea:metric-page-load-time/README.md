@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Page Load Time** (PLT) in the OpenDEAM
 - **Name:** Page Load Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLT
 
 ## 2. Definition

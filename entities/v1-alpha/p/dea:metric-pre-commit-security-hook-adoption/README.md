@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pre-Commit Security Hook Adoption** (P
 - **Name:** Pre-Commit Security Hook Adoption
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCSHA
 
 ## 2. Definition

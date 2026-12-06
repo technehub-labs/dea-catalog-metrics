@@ -8,7 +8,7 @@ Candidate Performance Metric record for **RCA Quality Audit Pass Rate** (RQAPR) 
 - **Name:** RCA Quality Audit Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RQAPR
 
 ## 2. Definition

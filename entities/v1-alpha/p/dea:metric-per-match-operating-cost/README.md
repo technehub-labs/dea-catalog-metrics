@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Per-Match Operating Cost** (PMOC) in t
 - **Name:** Per-Match Operating Cost
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMOC
 
 ## 2. Definition

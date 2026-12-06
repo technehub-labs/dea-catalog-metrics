@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Operating Model Health Index** (OMHI) 
 - **Name:** Operating Model Health Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OMHI
 
 ## 2. Definition

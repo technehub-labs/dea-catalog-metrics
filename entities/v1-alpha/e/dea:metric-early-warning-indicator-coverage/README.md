@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Early Warning Indicator Coverage** (EW
 - **Name:** Early Warning Indicator Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EWIC
 
 ## 2. Definition

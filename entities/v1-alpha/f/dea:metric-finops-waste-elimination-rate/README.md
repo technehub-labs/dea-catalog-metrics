@@ -8,7 +8,7 @@ Candidate Performance Metric record for **FinOps Waste Elimination Rate** (FWER)
 - **Name:** FinOps Waste Elimination Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FWER
 
 ## 2. Definition

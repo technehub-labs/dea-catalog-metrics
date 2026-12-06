@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Value Stream Cycle Time (Deep Dive)** 
 - **Name:** Value Stream Cycle Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VSCT-D
 
 ## 2. Definition

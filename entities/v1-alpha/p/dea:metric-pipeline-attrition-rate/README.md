@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pipeline Attrition Rate** (PAR-P) in t
 - **Name:** Pipeline Attrition Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PAR-P
 
 ## 2. Definition

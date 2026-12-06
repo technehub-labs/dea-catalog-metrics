@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Realization Rate** (RLZ) in the OpenDE
 - **Name:** Realization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RLZ
 
 ## 2. Definition

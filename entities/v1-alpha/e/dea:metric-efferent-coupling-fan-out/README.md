@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Efferent Coupling (Fan-Out)** (EFFC) i
 - **Name:** Efferent Coupling (Fan-Out)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EFFC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Outsourced versus In-House Cost Delta*
 - **Name:** Outsourced versus In-House Cost Delta
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OVIHC
 
 ## 2. Definition

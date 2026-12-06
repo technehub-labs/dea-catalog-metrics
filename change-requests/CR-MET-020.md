@@ -5,6 +5,7 @@
 | Status | Proposed (this document) |
 | Target repository | `technehub-labs/dea-catalog-metrics` |
 | Author | Emmanuel A. Otchere |
+| **Reviewer** | Emmanuel A. Otchere |
 | Date | 2026-10-26 |
 | Depends on | CR-MET-016 (the candidate corpus); CR-MET-017 (canonical unit references); CR-MET-018 (the domain and sector reconciliation input); CR-MET-019 (the readiness assessment) |
 | Blocks | the admission tranches |

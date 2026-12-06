@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Life (MTTF Deep Dive)** (MLDD) in
 - **Name:** Mean Life (MTTF Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MLDD
 
 ## 2. Definition

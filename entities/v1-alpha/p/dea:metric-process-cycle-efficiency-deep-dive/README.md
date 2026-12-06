@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Cycle Efficiency (Deep Dive)**
 - **Name:** Process Cycle Efficiency (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCED
 
 ## 2. Definition

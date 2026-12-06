@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Line Efficiency (Food Processing)** (L
 - **Name:** Line Efficiency (Food Processing)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LEF
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Well Completion Cycle Time** (WCCT) in
 - **Name:** Well Completion Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WCCT
 
 ## 2. Definition

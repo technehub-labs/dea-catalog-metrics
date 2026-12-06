@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Offboarding Completeness Rate** (OCR-T
 - **Name:** Offboarding Completeness Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCR-TP
 
 ## 2. Definition

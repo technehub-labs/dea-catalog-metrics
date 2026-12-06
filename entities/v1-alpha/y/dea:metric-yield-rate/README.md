@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Yield Rate** (YR) in the OpenDEAM Metr
 - **Name:** Yield Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** YR
 
 ## 2. Definition

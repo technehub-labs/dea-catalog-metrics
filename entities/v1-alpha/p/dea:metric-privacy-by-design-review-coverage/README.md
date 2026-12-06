@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Privacy-by-Design Review Coverage** (P
 - **Name:** Privacy-by-Design Review Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PBDRC
 
 ## 2. Definition

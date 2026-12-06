@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tier 1 Capital Ratio** (T1CR) in the O
 - **Name:** Tier 1 Capital Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** T1CR
 
 ## 2. Definition

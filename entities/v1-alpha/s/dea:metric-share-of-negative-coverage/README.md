@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Share of Negative Coverage** (SNC) in 
 - **Name:** Share of Negative Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SNC
 
 ## 2. Definition

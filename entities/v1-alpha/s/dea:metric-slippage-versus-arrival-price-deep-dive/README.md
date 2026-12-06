@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Slippage versus Arrival Price (Deep Di
 - **Name:** Slippage versus Arrival Price (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAP-D
 
 ## 2. Definition

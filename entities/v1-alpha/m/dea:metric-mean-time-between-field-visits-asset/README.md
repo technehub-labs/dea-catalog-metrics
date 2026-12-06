@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time between Field Visits - Asset
 - **Name:** Mean Time between Field Visits - Asset
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTBFV
 
 ## 2. Definition

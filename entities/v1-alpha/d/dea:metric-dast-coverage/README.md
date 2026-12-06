@@ -8,7 +8,7 @@ Candidate Performance Metric record for **DAST Coverage** (DASTC) in the OpenDEA
 - **Name:** DAST Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DASTC
 
 ## 2. Definition

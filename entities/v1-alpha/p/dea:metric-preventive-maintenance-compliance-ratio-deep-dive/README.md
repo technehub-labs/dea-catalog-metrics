@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Preventive Maintenance Compliance Rati
 - **Name:** Preventive Maintenance Compliance Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMCRD
 
 ## 2. Definition

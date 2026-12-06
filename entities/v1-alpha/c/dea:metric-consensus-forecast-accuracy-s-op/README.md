@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Consensus Forecast Accuracy (S&OP)** (
 - **Name:** Consensus Forecast Accuracy (S&OP)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFA-S
 
 ## 2. Definition

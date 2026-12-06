@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maverick Spend Rate** (MSR-P) in the O
 - **Name:** Maverick Spend Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSR-P
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Investigation Cycle Time (Deep Dive)**
 - **Name:** Investigation Cycle Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICT-D
 
 ## 2. Definition

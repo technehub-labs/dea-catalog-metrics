@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Share of Voice** (SOV) in the OpenDEAM
 - **Name:** Share of Voice
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOV
 
 ## 2. Definition

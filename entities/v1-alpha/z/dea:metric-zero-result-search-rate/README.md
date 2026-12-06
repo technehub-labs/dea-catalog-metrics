@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Zero Result Search Rate** (ZRS) in the
 - **Name:** Zero Result Search Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ZRS
 
 ## 2. Definition

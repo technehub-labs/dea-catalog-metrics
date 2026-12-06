@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hold Time Percentage** (HTP) in the Op
 - **Name:** Hold Time Percentage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HTP
 
 ## 2. Definition

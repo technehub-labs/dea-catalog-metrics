@@ -8,7 +8,7 @@ Candidate Performance Metric record for **BSC Data Source Automation Rate** (BSA
 - **Name:** BSC Data Source Automation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSAR
 
 ## 2. Definition

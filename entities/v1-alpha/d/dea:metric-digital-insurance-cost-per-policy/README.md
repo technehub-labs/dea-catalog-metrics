@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Insurance Cost per Policy** (D
 - **Name:** Digital Insurance Cost per Policy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DICPP
 
 ## 2. Definition

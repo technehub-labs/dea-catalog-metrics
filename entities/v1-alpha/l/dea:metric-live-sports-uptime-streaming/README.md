@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Live Sports Uptime (Streaming)** (LSUS
 - **Name:** Live Sports Uptime (Streaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LSUS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Leachate Compliance Rate** (LCR-W) in 
 - **Name:** Leachate Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCR-W
 
 ## 2. Definition

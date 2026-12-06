@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Champions Coverage** (SECCO) 
 - **Name:** Security Champions Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SECCO
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Preventive Care Screening Compliance**
 - **Name:** Preventive Care Screening Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCSC
 
 ## 2. Definition

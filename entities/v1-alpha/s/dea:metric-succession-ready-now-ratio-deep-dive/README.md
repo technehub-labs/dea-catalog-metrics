@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Succession Ready-now Ratio (Deep Dive)
 - **Name:** Succession Ready-now Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRNRD
 
 ## 2. Definition

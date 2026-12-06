@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Drive-Thru Service Time** (DTST) in th
 - **Name:** Drive-Thru Service Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DTST
 
 ## 2. Definition

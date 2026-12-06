@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hospital-Acquired Infection Rate (Deep
 - **Name:** Hospital-Acquired Infection Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HAI-D
 
 ## 2. Definition

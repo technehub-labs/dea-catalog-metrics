@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Field Action Recall Effectiveness** (F
 - **Name:** Field Action Recall Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FARE
 
 ## 2. Definition

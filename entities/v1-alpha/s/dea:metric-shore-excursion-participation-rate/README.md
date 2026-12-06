@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shore Excursion Participation Rate** (
 - **Name:** Shore Excursion Participation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SEPR
 
 ## 2. Definition

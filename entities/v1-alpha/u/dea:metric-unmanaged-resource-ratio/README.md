@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Unmanaged Resource Ratio** (URR-CS) in
 - **Name:** Unmanaged Resource Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** URR-CS
 
 ## 2. Definition

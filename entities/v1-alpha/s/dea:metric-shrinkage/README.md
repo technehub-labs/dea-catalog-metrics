@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shrinkage** (SHK) in the OpenDEAM Metr
 - **Name:** Shrinkage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SHK
 
 ## 2. Definition

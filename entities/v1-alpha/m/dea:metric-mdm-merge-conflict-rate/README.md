@@ -8,7 +8,7 @@ Candidate Performance Metric record for **MDM Merge Conflict Rate** (MDCR-MD) in
 - **Name:** MDM Merge Conflict Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDCR-MD
 
 ## 2. Definition

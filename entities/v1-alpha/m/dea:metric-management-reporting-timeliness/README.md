@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Management Reporting Timeliness** (MRT
 - **Name:** Management Reporting Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRT-FP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Throughput** (THR) in the OpenDEAM Met
 - **Name:** Throughput
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** THR
 
 ## 2. Definition

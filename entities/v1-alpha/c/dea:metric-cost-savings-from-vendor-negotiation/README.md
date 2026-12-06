@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost Savings from Vendor Negotiation**
 - **Name:** Cost Savings from Vendor Negotiation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSVN
 
 ## 2. Definition

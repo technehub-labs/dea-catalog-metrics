@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Litigation Win-Settle-Favorable Ratio*
 - **Name:** Litigation Win-Settle-Favorable Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LWSF
 
 ## 2. Definition

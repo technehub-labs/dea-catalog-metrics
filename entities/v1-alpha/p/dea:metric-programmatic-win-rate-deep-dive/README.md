@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Programmatic Win Rate (Deep Dive)** (P
 - **Name:** Programmatic Win Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PWR-D
 
 ## 2. Definition

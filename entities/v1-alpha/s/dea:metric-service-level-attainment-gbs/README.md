@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Level Attainment (GBS)** (SLA-
 - **Name:** Service Level Attainment (GBS)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLA-G
 
 ## 2. Definition

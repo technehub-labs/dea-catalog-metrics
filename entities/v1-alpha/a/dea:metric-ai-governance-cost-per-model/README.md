@@ -8,7 +8,7 @@ Candidate Performance Metric record for **AI Governance Cost per Model** (AIGCM)
 - **Name:** AI Governance Cost per Model
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AIGCM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Agent Occupancy Rate** (AOR) in the Op
 - **Name:** Agent Occupancy Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AOR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Target Price Accuracy Band** (TPAB) in
 - **Name:** Target Price Accuracy Band
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPAB
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Transaction Value (Payments)**
 - **Name:** Average Transaction Value (Payments)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATV-P
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Accessibility Conformance Level** (ACL
 - **Name:** Accessibility Conformance Level
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACL-UX
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Placement Rate** (PLR) in the OpenDEAM
 - **Name:** Placement Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLR
 
 ## 2. Definition

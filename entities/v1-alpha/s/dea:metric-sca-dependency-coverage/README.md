@@ -8,7 +8,7 @@ Candidate Performance Metric record for **SCA Dependency Coverage** (SCADC) in t
 - **Name:** SCA Dependency Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCADC
 
 ## 2. Definition

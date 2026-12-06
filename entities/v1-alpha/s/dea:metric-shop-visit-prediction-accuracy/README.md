@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shop Visit Prediction Accuracy** (SVPA
 - **Name:** Shop Visit Prediction Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SVPA
 
 ## 2. Definition

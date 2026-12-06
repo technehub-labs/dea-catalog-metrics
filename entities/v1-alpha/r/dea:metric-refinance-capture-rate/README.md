@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Refinance Capture Rate** (RCR-RE) in t
 - **Name:** Refinance Capture Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCR-RE
 
 ## 2. Definition

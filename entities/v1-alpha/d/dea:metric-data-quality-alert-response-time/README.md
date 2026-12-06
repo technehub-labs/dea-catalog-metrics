@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Quality Alert Response Time** (DQ
 - **Name:** Data Quality Alert Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DQART
 
 ## 2. Definition

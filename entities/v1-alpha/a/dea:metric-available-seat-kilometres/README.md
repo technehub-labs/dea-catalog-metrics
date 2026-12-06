@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Available Seat Kilometres** (ASK) in t
 - **Name:** Available Seat Kilometres
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASK
 
 ## 2. Definition

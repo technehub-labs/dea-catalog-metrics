@@ -8,7 +8,7 @@ Candidate Performance Metric record for **LLM Containment Rate** (LLMCR) in the 
 - **Name:** LLM Containment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LLMCR
 
 ## 2. Definition

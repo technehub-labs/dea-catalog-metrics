@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Policy Implementation On-Time Rate** (
 - **Name:** Policy Implementation On-Time Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIT
 
 ## 2. Definition

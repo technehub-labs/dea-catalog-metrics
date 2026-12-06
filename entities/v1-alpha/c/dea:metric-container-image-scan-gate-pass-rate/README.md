@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Container Image Scan Gate Pass Rate** 
 - **Name:** Container Image Scan Gate Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CISGPR
 
 ## 2. Definition

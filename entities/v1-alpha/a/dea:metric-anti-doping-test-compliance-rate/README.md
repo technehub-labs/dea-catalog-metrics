@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Anti-Doping Test Compliance Rate** (AD
 - **Name:** Anti-Doping Test Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADTC
 
 ## 2. Definition

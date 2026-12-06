@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Port Dwell Time** (PDT) in the OpenDEA
 - **Name:** Port Dwell Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Transmission Losses** (TL) in the Open
 - **Name:** Transmission Losses
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TL
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supply Chain Cycle Time** (SCCT) in th
 - **Name:** Supply Chain Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCCT
 
 ## 2. Definition

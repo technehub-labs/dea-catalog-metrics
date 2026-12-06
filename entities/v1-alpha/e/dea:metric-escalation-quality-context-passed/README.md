@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Escalation Quality (Context Passed)** 
 - **Name:** Escalation Quality (Context Passed)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EQCP
 
 ## 2. Definition

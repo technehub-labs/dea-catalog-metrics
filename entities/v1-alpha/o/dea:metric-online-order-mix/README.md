@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Online Order Mix** (OOM) in the OpenDE
 - **Name:** Online Order Mix
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OOM
 
 ## 2. Definition

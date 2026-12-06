@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Revenue per Paying User** (ARP
 - **Name:** Average Revenue per Paying User
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARPPU
 
 ## 2. Definition

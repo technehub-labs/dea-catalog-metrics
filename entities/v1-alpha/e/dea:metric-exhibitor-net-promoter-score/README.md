@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Exhibitor Net Promoter Score** (XNPS) 
 - **Name:** Exhibitor Net Promoter Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** XNPS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Beta to Benchmark (Deep Dive)** (BETA-
 - **Name:** Beta to Benchmark (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BETA-D
 
 ## 2. Definition

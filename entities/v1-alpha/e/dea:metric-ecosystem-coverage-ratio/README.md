@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ecosystem Coverage Ratio** (ECR-AP) in
 - **Name:** Ecosystem Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ECR-AP
 
 ## 2. Definition

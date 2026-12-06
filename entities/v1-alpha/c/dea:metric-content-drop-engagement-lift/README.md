@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Content Drop Engagement Lift** (CDEL) 
 - **Name:** Content Drop Engagement Lift
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDEL
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time on Task** (TOT-UX) in the OpenDEA
 - **Name:** Time on Task
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TOT-UX
 
 ## 2. Definition

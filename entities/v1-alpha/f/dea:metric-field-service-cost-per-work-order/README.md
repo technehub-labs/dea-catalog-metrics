@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Field Service Cost per Work Order** (F
 - **Name:** Field Service Cost per Work Order
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSCWO
 
 ## 2. Definition

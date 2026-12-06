@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Interface Error Rate** (IER-NW) in the
 - **Name:** Interface Error Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IER-NW
 
 ## 2. Definition

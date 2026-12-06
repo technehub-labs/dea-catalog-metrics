@@ -8,7 +8,7 @@ Candidate Performance Metric record for **MDM Cost per Million Records** (MDMCPR
 - **Name:** MDM Cost per Million Records
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDMCPR
 
 ## 2. Definition

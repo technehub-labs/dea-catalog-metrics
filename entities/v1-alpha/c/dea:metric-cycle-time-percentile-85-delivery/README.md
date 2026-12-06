@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cycle Time Percentile 85 - Delivery** 
 - **Name:** Cycle Time Percentile 85 - Delivery
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTP85-AG
 
 ## 2. Definition

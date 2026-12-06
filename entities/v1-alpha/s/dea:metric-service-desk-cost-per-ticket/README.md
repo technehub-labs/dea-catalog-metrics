@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Desk Cost per Ticket** (SDCT) 
 - **Name:** Service Desk Cost per Ticket
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDCT
 
 ## 2. Definition

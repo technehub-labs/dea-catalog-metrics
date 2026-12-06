@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Conversion Rate (Retail)** (CVR-R) in 
 - **Name:** Conversion Rate (Retail)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CVR-R
 
 ## 2. Definition

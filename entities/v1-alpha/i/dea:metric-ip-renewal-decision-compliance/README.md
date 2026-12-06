@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IP Renewal Decision Compliance** (IRDC
 - **Name:** IP Renewal Decision Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRDC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Location Strategy Compliance Rate** (L
 - **Name:** Location Strategy Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LSCR-OM
 
 ## 2. Definition

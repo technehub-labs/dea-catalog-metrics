@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Number of Security Incidents** (NSI) i
 - **Name:** Number of Security Incidents
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NSI
 
 ## 2. Definition

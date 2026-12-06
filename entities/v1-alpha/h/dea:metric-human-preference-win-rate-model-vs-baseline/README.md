@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Human Preference Win Rate - Model vs B
 - **Name:** Human Preference Win Rate - Model vs Baseline
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HPWR
 
 ## 2. Definition

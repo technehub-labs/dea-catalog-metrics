@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recycling Contamination Rate** (RCR-E2
 - **Name:** Recycling Contamination Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCR-E2
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Privileged Account Ratio** (PAR-IAM) i
 - **Name:** Privileged Account Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PAR-IAM
 
 ## 2. Definition

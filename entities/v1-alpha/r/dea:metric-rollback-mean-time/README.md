@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rollback Mean Time** (RMT-CD) in the O
 - **Name:** Rollback Mean Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RMT-CD
 
 ## 2. Definition

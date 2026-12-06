@@ -8,7 +8,7 @@ Candidate Performance Metric record for **New Franchise Ramp Time (Deep Dive)** 
 - **Name:** New Franchise Ramp Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NFRM-D
 
 ## 2. Definition

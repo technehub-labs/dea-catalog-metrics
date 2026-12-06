@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IP Docketing Deadline Compliance** (ID
 - **Name:** IP Docketing Deadline Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IDDC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Time to First Hello** (TTFH) in th
 - **Name:** API Time to First Hello
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTFH
 
 ## 2. Definition

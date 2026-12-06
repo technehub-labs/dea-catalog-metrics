@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Change Failure Rate** (CFR) in the Ope
 - **Name:** Change Failure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFR
 
 ## 2. Definition

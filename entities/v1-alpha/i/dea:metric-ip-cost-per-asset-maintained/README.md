@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IP Cost per Asset Maintained** (IPCpA)
 - **Name:** IP Cost per Asset Maintained
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IPCpA
 
 ## 2. Definition

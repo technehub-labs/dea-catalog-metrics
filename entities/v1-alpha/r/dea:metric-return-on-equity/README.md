@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Return on Equity** (ROE) in the OpenDE
 - **Name:** Return on Equity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ROE
 
 ## 2. Definition

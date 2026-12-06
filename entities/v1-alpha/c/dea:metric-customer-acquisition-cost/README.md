@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Acquisition Cost** (CAC) in t
 - **Name:** Customer Acquisition Cost
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAC
 
 ## 2. Definition

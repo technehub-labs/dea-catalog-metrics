@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Modularity Reuse Rate** (MRR-SA) in th
 - **Name:** Modularity Reuse Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRR-SA
 
 ## 2. Definition

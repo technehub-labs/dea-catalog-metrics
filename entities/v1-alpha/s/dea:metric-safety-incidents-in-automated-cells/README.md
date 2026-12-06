@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Safety Incidents in Automated Cells** 
 - **Name:** Safety Incidents in Automated Cells
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIAC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Provisioning Cycle Time (Telecom)** (P
 - **Name:** Provisioning Cycle Time (Telecom)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCT-T
 
 ## 2. Definition

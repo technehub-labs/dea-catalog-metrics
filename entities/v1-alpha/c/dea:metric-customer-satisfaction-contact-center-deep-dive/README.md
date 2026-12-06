@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Satisfaction (Contact Center)
 - **Name:** Customer Satisfaction (Contact Center) (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSATDD
 
 ## 2. Definition

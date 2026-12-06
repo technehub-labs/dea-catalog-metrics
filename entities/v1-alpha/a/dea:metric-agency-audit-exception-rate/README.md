@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Agency Audit Exception Rate** (AAER) i
 - **Name:** Agency Audit Exception Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AAER
 
 ## 2. Definition

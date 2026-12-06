@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Version Currency Ratio** (APIVC) i
 - **Name:** API Version Currency Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APIVC
 
 ## 2. Definition

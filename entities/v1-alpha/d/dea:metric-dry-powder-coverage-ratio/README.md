@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dry Powder Coverage Ratio** (DPCR-IM) 
 - **Name:** Dry Powder Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPCR-IM
 
 ## 2. Definition

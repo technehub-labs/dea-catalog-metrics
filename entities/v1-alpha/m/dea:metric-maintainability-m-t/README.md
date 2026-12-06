@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maintainability M(t)** (MTAIN) in the 
 - **Name:** Maintainability M(t)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTAIN
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Waste Diversion Rate (Facilities Deep 
 - **Name:** Waste Diversion Rate (Facilities Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WDR-D
 
 ## 2. Definition

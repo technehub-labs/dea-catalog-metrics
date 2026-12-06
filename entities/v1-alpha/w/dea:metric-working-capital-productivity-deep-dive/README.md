@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Working Capital Productivity (Deep Div
 - **Name:** Working Capital Productivity (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WCP-D
 
 ## 2. Definition

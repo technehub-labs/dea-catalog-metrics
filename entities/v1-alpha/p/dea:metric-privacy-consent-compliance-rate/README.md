@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Privacy Consent Compliance Rate** (PCC
 - **Name:** Privacy Consent Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCCR-A
 
 ## 2. Definition

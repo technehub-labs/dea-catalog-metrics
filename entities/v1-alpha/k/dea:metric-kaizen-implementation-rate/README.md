@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Kaizen Implementation Rate** (KIR) in 
 - **Name:** Kaizen Implementation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KIR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Kiln Availability (Deep Dive)** (KA-D)
 - **Name:** Kiln Availability (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KA-D
 
 ## 2. Definition

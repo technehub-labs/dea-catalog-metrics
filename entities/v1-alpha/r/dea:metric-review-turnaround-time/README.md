@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Review Turnaround Time** (RTT-PR) in t
 - **Name:** Review Turnaround Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTT-PR
 
 ## 2. Definition

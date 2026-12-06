@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Carbon Usage Effectiveness** (CUE) in 
 - **Name:** Carbon Usage Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CUE
 
 ## 2. Definition

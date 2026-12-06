@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Complaint Rate per 1,000 Guests** (CRP
 - **Name:** Complaint Rate per 1,000 Guests
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRPG
 
 ## 2. Definition

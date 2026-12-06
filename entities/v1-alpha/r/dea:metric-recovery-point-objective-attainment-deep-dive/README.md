@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recovery Point Objective Attainment (D
 - **Name:** Recovery Point Objective Attainment (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPOA-SA
 
 ## 2. Definition

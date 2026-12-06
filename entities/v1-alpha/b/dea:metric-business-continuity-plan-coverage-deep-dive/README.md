@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Business Continuity Plan Coverage (Dee
 - **Name:** Business Continuity Plan Coverage (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCPC
 
 ## 2. Definition

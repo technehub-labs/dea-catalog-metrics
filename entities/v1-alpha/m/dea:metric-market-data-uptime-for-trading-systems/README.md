@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Market Data Uptime for Trading Systems
 - **Name:** Market Data Uptime for Trading Systems
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDUT-T
 
 ## 2. Definition

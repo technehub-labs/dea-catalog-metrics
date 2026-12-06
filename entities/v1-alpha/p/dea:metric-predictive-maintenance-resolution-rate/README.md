@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Predictive Maintenance Resolution Rate
 - **Name:** Predictive Maintenance Resolution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMRR
 
 ## 2. Definition

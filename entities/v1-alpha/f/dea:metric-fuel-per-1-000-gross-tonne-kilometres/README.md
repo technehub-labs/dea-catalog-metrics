@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fuel per 1,000 Gross Tonne Kilometres*
 - **Name:** Fuel per 1,000 Gross Tonne Kilometres
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FGTK
 
 ## 2. Definition

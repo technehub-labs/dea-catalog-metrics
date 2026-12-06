@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Over-Privileged Role Ratio** (OPRR) in
 - **Name:** Over-Privileged Role Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OPRR
 
 ## 2. Definition

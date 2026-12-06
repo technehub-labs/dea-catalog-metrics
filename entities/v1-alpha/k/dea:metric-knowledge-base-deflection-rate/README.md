@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Knowledge Base Deflection Rate** (KBDR
 - **Name:** Knowledge Base Deflection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KBDR
 
 ## 2. Definition

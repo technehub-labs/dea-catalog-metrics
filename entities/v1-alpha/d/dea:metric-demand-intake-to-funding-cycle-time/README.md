@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Demand Intake to Funding Cycle Time** 
 - **Name:** Demand Intake to Funding Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DITFCT
 
 ## 2. Definition

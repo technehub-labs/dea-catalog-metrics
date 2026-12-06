@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trade Lane Cost Variance** (TLCV) in t
 - **Name:** Trade Lane Cost Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TLCV
 
 ## 2. Definition

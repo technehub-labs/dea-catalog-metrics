@@ -8,7 +8,7 @@ Candidate Performance Metric record for **RFx Participation Breadth** (RFXPB) in
 - **Name:** RFx Participation Breadth
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFXPB
 
 ## 2. Definition

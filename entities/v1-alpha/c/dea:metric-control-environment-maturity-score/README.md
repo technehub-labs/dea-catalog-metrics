@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Control Environment Maturity Score** (
 - **Name:** Control Environment Maturity Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CEMS
 
 ## 2. Definition

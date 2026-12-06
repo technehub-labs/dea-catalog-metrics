@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue Churn with Expansion Offset** 
 - **Name:** Revenue Churn with Expansion Offset
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCWEO
 
 ## 2. Definition

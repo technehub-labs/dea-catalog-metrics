@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Privacy Complaint Resolution Time** (P
 - **Name:** Privacy Complaint Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCRT-DP
 
 ## 2. Definition

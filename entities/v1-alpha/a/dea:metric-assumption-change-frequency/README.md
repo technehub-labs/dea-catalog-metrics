@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Assumption Change Frequency** (ACF-A) 
 - **Name:** Assumption Change Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACF-A
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Cycle Time in Warehouse** (OCT) 
 - **Name:** Order Cycle Time in Warehouse
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCT
 
 ## 2. Definition

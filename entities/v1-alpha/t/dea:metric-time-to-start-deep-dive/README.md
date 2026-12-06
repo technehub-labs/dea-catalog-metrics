@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Start (Deep Dive)** (TTSDD) in
 - **Name:** Time to Start (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTSDD
 
 ## 2. Definition

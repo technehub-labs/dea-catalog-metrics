@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Role Clarity Score** (RCS-OM) in the O
 - **Name:** Role Clarity Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCS-OM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Workforce Scenario Readiness Score** (
 - **Name:** Workforce Scenario Readiness Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WSRS
 
 ## 2. Definition

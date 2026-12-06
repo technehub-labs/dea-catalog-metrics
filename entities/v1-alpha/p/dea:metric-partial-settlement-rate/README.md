@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partial Settlement Rate** (PSR-C) in t
 - **Name:** Partial Settlement Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSR-C
 
 ## 2. Definition

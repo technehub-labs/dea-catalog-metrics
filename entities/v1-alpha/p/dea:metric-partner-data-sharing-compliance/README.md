@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partner Data Sharing Compliance** (PDS
 - **Name:** Partner Data Sharing Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDSC-AP
 
 ## 2. Definition

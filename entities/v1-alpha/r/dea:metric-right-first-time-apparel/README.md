@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Right First Time (Apparel)** (RFT-A) i
 - **Name:** Right First Time (Apparel)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFT-A
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Uniqueness Rate** (DUR-DQ) in the
 - **Name:** Data Uniqueness Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DUR-DQ
 
 ## 2. Definition

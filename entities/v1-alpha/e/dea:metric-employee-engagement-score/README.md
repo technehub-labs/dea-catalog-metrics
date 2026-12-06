@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Employee Engagement Score** (EES) in t
 - **Name:** Employee Engagement Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EES
 
 ## 2. Definition

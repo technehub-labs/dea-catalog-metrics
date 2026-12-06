@@ -8,7 +8,7 @@ Candidate Performance Metric record for **League Table Rank** (LTR) in the OpenD
 - **Name:** League Table Rank
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LTR
 
 ## 2. Definition

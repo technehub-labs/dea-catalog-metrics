@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time-to-Competency Compression** (TTCC
 - **Name:** Time-to-Competency Compression
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTCC
 
 ## 2. Definition

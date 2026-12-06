@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Student-to-Faculty Ratio (Standard)** 
 - **Name:** Student-to-Faculty Ratio (Standard)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STFR
 
 ## 2. Definition

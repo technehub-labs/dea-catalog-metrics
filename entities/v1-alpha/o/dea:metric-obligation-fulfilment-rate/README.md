@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Obligation Fulfilment Rate** (OFR-CL) 
 - **Name:** Obligation Fulfilment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OFR-CL
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Support Tickets per 1,000 Users** (STK
 - **Name:** Support Tickets per 1,000 Users
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STK
 
 ## 2. Definition

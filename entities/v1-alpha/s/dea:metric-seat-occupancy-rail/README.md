@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Seat Occupancy (Rail)** (SO-R) in the 
 - **Name:** Seat Occupancy (Rail)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SO-R
 
 ## 2. Definition

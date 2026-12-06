@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Care Worker Turnover** (CWT) in the Op
 - **Name:** Care Worker Turnover
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CWT
 
 ## 2. Definition

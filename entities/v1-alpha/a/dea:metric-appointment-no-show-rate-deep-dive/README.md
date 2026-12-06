@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Appointment No-Show Rate (Deep Dive)**
 - **Name:** Appointment No-Show Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ANSR-D
 
 ## 2. Definition

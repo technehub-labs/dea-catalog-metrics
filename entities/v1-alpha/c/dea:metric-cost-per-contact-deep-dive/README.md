@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Contact (Deep Dive)** (CPCDD)
 - **Name:** Cost per Contact (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPCDD
 
 ## 2. Definition

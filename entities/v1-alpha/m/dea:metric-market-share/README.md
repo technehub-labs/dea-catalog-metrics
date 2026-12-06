@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Market Share** (MSH) in the OpenDEAM M
 - **Name:** Market Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSH
 
 ## 2. Definition

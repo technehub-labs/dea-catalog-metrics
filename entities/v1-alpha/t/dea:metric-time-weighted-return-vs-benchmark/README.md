@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time-Weighted Return vs Benchmark** (T
 - **Name:** Time-Weighted Return vs Benchmark
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TWRB
 
 ## 2. Definition

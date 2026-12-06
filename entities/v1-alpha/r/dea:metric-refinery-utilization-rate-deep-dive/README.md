@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Refinery Utilization Rate (Deep Dive)*
 - **Name:** Refinery Utilization Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RUR
 
 ## 2. Definition

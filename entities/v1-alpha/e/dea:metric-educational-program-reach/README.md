@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Educational Program Reach** (EPR-A) in
 - **Name:** Educational Program Reach
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EPR-A
 
 ## 2. Definition

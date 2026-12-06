@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Feature Adoption Rate (Deep Dive)** (F
 - **Name:** Feature Adoption Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FAR-D
 
 ## 2. Definition

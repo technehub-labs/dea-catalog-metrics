@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Issue Resolution Cycle Time (Deep Dive
 - **Name:** Issue Resolution Cycle Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRCT-D
 
 ## 2. Definition

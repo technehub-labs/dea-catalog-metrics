@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Manager Span of Control (Deep Dive)** 
 - **Name:** Manager Span of Control (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOCDD
 
 ## 2. Definition

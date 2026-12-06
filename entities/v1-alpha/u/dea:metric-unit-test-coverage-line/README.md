@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Unit Test Coverage - Line** (UTCL-QA) 
 - **Name:** Unit Test Coverage - Line
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UTCL-QA
 
 ## 2. Definition

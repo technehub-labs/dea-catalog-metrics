@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legal Review Escalation Rate** (LRER) 
 - **Name:** Legal Review Escalation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LRER
 
 ## 2. Definition

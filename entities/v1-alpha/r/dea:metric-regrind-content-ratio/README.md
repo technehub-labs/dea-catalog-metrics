@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regrind Content Ratio** (RCR-P) in the
 - **Name:** Regrind Content Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCR-P
 
 ## 2. Definition

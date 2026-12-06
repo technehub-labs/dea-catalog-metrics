@@ -8,7 +8,7 @@ Candidate Performance Metric record for **RACI Clarity Index** (RACI) in the Ope
 - **Name:** RACI Clarity Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RACI
 
 ## 2. Definition

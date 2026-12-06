@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Cloud Finding Resolution Time
 - **Name:** Critical Cloud Finding Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCFRT
 
 ## 2. Definition

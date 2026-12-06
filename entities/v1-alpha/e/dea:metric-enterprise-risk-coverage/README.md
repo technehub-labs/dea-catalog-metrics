@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Enterprise Risk Coverage** (ERC) in th
 - **Name:** Enterprise Risk Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERC
 
 ## 2. Definition

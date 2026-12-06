@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Economic Capital Model Coverage** (ECM
 - **Name:** Economic Capital Model Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ECMC
 
 ## 2. Definition

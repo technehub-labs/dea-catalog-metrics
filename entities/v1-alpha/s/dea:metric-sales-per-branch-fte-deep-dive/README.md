@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sales per Branch FTE (Deep Dive)** (SP
 - **Name:** Sales per Branch FTE (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPBF-D
 
 ## 2. Definition

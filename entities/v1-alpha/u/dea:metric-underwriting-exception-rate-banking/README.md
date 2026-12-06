@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Underwriting Exception Rate (Banking)*
 - **Name:** Underwriting Exception Rate (Banking)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UER-B
 
 ## 2. Definition

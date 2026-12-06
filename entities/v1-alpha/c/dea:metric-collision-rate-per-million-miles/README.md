@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Collision Rate per Million Miles** (CR
 - **Name:** Collision Rate per Million Miles
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRPM
 
 ## 2. Definition

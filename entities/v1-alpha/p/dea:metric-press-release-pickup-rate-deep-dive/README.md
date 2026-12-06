@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Press Release Pickup Rate (Deep Dive)*
 - **Name:** Press Release Pickup Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRPR-D
 
 ## 2. Definition

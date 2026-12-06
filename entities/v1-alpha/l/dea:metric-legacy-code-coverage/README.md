@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legacy Code Coverage** (LCC) in the Op
 - **Name:** Legacy Code Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCC
 
 ## 2. Definition

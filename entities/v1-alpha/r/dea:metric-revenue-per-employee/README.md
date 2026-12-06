@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per Employee** (RPE) in the Op
 - **Name:** Revenue per Employee
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPE
 
 ## 2. Definition

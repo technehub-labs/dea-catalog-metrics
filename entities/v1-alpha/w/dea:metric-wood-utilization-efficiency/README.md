@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Wood Utilization Efficiency** (WUE) in
 - **Name:** Wood Utilization Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WUE
 
 ## 2. Definition

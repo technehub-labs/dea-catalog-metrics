@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Signal Failure Rate (Rail Deep Dive)**
 - **Name:** Signal Failure Rate (Rail Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SFR-D
 
 ## 2. Definition

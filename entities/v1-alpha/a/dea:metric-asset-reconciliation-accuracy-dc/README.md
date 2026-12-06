@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Reconciliation Accuracy (DC)** (
 - **Name:** Asset Reconciliation Accuracy (DC)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARA-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passengers per Vehicle Hour (Deep Dive
 - **Name:** Passengers per Vehicle Hour (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPVH-D
 
 ## 2. Definition

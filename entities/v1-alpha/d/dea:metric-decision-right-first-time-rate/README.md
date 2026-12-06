@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Decision Right First Time Rate** (DRFT
 - **Name:** Decision Right First Time Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRFT
 
 ## 2. Definition

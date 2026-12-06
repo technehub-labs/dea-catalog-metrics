@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Architecture Roadmap Realization** (AR
 - **Name:** Architecture Roadmap Realization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARR
 
 ## 2. Definition

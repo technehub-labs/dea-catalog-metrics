@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Best Possible DSO Gap** (BPDG) in the 
 - **Name:** Best Possible DSO Gap
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BPDG
 
 ## 2. Definition

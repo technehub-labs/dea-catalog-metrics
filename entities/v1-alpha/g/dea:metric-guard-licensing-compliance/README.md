@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Guard Licensing Compliance** (GLC-S) i
 - **Name:** Guard Licensing Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GLC-S
 
 ## 2. Definition

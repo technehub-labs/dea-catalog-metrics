@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Training Hours per Employee (Deep Dive
 - **Name:** Training Hours per Employee (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** THPE-D
 
 ## 2. Definition

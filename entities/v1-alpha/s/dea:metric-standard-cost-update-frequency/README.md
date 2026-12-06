@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Standard Cost Update Frequency** (SCUF
 - **Name:** Standard Cost Update Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCUF
 
 ## 2. Definition

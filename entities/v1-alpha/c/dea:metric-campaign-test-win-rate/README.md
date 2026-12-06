@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Campaign Test Win Rate** (CTWR) in the
 - **Name:** Campaign Test Win Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTWR
 
 ## 2. Definition

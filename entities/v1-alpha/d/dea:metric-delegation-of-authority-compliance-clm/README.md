@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Delegation of Authority Compliance (CL
 - **Name:** Delegation of Authority Compliance (CLM)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DOAC-CL
 
 ## 2. Definition

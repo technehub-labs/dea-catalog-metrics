@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Effort in Contact Resolution*
 - **Name:** Customer Effort in Contact Resolution
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CECR
 
 ## 2. Definition

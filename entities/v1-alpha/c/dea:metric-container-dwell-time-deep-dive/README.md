@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Container Dwell Time (Deep Dive)** (CD
 - **Name:** Container Dwell Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDT-D
 
 ## 2. Definition

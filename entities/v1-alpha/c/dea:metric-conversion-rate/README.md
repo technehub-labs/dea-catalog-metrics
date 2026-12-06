@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Conversion Rate** (CVR) in the OpenDEA
 - **Name:** Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CVR
 
 ## 2. Definition

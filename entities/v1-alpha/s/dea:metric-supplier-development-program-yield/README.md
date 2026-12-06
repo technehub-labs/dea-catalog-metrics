@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Development Program Yield** (
 - **Name:** Supplier Development Program Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDPY
 
 ## 2. Definition

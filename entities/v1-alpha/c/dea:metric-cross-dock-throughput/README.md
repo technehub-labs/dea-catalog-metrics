@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Dock Throughput** (CDT) in the O
 - **Name:** Cross-Dock Throughput
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDT
 
 ## 2. Definition

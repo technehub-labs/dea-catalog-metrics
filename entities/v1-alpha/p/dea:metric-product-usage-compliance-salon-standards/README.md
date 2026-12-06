@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product Usage Compliance (Salon Standa
 - **Name:** Product Usage Compliance (Salon Standards)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PUCS
 
 ## 2. Definition

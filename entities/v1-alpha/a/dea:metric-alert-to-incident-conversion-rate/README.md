@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alert-to-Incident Conversion Rate** (A
 - **Name:** Alert-to-Incident Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AICR-SOC
 
 ## 2. Definition

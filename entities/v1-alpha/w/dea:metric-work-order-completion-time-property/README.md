@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Work Order Completion Time (Property)*
 - **Name:** Work Order Completion Time (Property)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WOCT
 
 ## 2. Definition

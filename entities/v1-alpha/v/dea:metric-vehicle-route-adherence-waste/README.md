@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vehicle Route Adherence (Waste)** (VRA
 - **Name:** Vehicle Route Adherence (Waste)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VRA
 
 ## 2. Definition

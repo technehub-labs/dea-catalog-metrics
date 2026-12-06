@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Meeting-Free Focus Time Ratio** (MFFTR
 - **Name:** Meeting-Free Focus Time Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MFFTR
 
 ## 2. Definition

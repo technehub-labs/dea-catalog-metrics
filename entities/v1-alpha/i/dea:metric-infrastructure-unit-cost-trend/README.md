@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Infrastructure Unit Cost Trend** (IUCT
 - **Name:** Infrastructure Unit Cost Trend
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IUCT-ITFM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tenant Satisfaction Score (Portfolio)*
 - **Name:** Tenant Satisfaction Score (Portfolio)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSS-P
 
 ## 2. Definition

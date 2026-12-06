@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Container Moves per Crane Hour** (CMCH
 - **Name:** Container Moves per Crane Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CMCH
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Look-to-Book Ratio** (L2B) in the Open
 - **Name:** Look-to-Book Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** L2B
 
 ## 2. Definition

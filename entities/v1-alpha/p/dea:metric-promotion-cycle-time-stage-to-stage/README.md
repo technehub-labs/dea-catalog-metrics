@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Promotion Cycle Time - Stage to Stage*
 - **Name:** Promotion Cycle Time - Stage to Stage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCTSS
 
 ## 2. Definition

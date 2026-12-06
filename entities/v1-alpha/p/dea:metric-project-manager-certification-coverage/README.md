@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Project Manager Certification Coverage
 - **Name:** Project Manager Certification Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMCC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Privacy Notice Currency Rate** (PNCR) 
 - **Name:** Privacy Notice Currency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PNCR
 
 ## 2. Definition

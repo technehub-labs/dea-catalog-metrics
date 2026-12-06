@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Investigation Closure Time** 
 - **Name:** Incident Investigation Closure Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IICT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Chemical Dilution Compliance** (CDC-C)
 - **Name:** Chemical Dilution Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDC-C
 
 ## 2. Definition

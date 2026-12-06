@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stevedore Injury Rate** (SIR) in the O
 - **Name:** Stevedore Injury Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIR
 
 ## 2. Definition

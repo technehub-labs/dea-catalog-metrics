@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost of Poor Quality** (COPQ) in the O
 - **Name:** Cost of Poor Quality
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COPQ
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cavity Fill Balance Variance** (CFBV) 
 - **Name:** Cavity Fill Balance Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFBV
 
 ## 2. Definition

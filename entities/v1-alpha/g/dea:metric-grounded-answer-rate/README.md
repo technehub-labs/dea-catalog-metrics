@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Grounded Answer Rate** (GAR-LLM) in th
 - **Name:** Grounded Answer Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GAR-LLM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attributed Conversion Share** (ACS) in
 - **Name:** Attributed Conversion Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACS
 
 ## 2. Definition

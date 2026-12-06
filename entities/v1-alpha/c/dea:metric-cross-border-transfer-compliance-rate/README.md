@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Border Transfer Compliance Rate*
 - **Name:** Cross-Border Transfer Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CBTCR
 
 ## 2. Definition

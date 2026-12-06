@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capacity Decision Cycle Time** (CDCT-S
 - **Name:** Capacity Decision Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDCT-S
 
 ## 2. Definition

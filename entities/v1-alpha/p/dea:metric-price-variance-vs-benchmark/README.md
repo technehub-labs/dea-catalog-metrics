@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Price Variance vs Benchmark** (PVB-SS)
 - **Name:** Price Variance vs Benchmark
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PVB-SS
 
 ## 2. Definition

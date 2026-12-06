@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Marketing Mix Model Alignment** (MMA) 
 - **Name:** Marketing Mix Model Alignment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MMA
 
 ## 2. Definition

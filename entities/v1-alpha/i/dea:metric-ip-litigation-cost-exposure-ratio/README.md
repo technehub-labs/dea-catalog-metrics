@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IP Litigation Cost Exposure Ratio** (I
 - **Name:** IP Litigation Cost Exposure Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ILCER
 
 ## 2. Definition

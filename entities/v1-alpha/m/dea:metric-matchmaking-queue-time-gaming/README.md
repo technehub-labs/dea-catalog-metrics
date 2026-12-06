@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Matchmaking Queue Time (Gaming)** (MQT
 - **Name:** Matchmaking Queue Time (Gaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MQT
 
 ## 2. Definition

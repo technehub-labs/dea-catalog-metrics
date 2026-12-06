@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Cycle Efficiency** (PCE) in th
 - **Name:** Process Cycle Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCE
 
 ## 2. Definition

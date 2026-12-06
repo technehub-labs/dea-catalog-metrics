@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cloud Compliance Framework Coverage** 
 - **Name:** Cloud Compliance Framework Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCFC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lease Renewal Rate** (LRR) in the Open
 - **Name:** Lease Renewal Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LRR
 
 ## 2. Definition

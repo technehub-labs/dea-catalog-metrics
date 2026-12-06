@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Monthly Recurring Revenue per Account*
 - **Name:** Monthly Recurring Revenue per Account
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRRA
 
 ## 2. Definition

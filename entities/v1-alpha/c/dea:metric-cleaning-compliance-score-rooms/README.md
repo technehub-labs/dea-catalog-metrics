@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cleaning Compliance Score (Rooms)** (C
 - **Name:** Cleaning Compliance Score (Rooms)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCS-R
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **App Battery Consumption Index** (ABCI)
 - **Name:** App Battery Consumption Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ABCI
 
 ## 2. Definition

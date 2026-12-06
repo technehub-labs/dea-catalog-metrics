@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Solvent Recovery Rate** (SVR) in the O
 - **Name:** Solvent Recovery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SVR
 
 ## 2. Definition

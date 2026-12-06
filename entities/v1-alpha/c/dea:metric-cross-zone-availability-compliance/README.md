@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Zone Availability Compliance** (
 - **Name:** Cross-Zone Availability Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CZAC
 
 ## 2. Definition

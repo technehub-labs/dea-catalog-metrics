@@ -8,7 +8,7 @@ Candidate Performance Metric record for **R&D Intensity** (RDI) in the OpenDEAM 
 - **Name:** R&D Intensity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDI
 
 ## 2. Definition

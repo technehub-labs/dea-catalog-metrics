@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Role Clarity Survey Score** (RCSS-OM) 
 - **Name:** Role Clarity Survey Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCSS-OM
 
 ## 2. Definition

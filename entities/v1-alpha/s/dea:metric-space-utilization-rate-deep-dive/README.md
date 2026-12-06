@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Space Utilization Rate (Deep Dive)** (
 - **Name:** Space Utilization Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SUR-D
 
 ## 2. Definition

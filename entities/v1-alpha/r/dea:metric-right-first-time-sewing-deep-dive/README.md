@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Right First Time - Sewing (Deep Dive)*
 - **Name:** Right First Time - Sewing (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFT-S
 
 ## 2. Definition

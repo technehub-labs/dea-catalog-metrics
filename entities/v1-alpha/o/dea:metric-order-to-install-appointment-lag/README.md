@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order-to-Install Appointment Lag** (OI
 - **Name:** Order-to-Install Appointment Lag
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OIAL
 
 ## 2. Definition

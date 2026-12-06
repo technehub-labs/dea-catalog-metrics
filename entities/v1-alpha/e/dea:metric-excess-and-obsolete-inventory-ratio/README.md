@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Excess and Obsolete Inventory Ratio** 
 - **Name:** Excess and Obsolete Inventory Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EOIR
 
 ## 2. Definition

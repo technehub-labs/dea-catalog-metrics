@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Quality Incoming Rate (Deep D
 - **Name:** Supplier Quality Incoming Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SQIR-D
 
 ## 2. Definition

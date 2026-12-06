@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Claims Leakage Rate (Deep Dive)** (CLR
 - **Name:** Claims Leakage Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLR-D
 
 ## 2. Definition

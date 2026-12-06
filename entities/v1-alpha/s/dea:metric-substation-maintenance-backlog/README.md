@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Substation Maintenance Backlog** (SMB)
 - **Name:** Substation Maintenance Backlog
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SMB
 
 ## 2. Definition

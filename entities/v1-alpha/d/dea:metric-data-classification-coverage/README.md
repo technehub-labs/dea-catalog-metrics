@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Classification Coverage** (DCC-DG
 - **Name:** Data Classification Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCC-DG
 
 ## 2. Definition

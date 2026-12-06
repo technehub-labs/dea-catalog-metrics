@@ -8,7 +8,7 @@ Candidate Performance Metric record for **FSC / PEFC Certified Input Share** (FC
 - **Name:** FSC / PEFC Certified Input Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCIS
 
 ## 2. Definition

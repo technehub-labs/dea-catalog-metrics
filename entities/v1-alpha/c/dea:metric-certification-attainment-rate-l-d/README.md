@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Certification Attainment Rate (L&D)** 
 - **Name:** Certification Attainment Rate (L&D)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CART-LD
 
 ## 2. Definition

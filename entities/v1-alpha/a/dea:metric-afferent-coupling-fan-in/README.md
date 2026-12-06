@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Afferent Coupling (Fan-In)** (AFFC) in
 - **Name:** Afferent Coupling (Fan-In)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AFFC
 
 ## 2. Definition

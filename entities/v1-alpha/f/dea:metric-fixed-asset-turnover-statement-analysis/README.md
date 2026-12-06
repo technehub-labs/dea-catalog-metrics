@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fixed Asset Turnover (Statement Analys
 - **Name:** Fixed Asset Turnover (Statement Analysis)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FATO
 
 ## 2. Definition

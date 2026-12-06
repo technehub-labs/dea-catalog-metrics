@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Adjuster Case Load (Deep Dive)** (ACL-
 - **Name:** Adjuster Case Load (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACL-D
 
 ## 2. Definition

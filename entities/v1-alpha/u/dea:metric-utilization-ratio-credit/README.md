@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Utilization Ratio (Credit)** (URC-CC) 
 - **Name:** Utilization Ratio (Credit)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** URC-CC
 
 ## 2. Definition

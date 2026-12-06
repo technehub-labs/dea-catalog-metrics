@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Diversity Spend Ratio** (SDSR
 - **Name:** Supplier Diversity Spend Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDSR
 
 ## 2. Definition

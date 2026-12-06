@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Underwriting Turnaround Time** (UWTAT)
 - **Name:** Underwriting Turnaround Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UWTAT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Delegation of Authority Compliance** (
 - **Name:** Delegation of Authority Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DOAC-GOV
 
 ## 2. Definition

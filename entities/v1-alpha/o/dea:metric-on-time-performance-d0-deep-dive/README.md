@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Time Performance - D0 (Deep Dive)**
 - **Name:** On-Time Performance - D0 (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTP-D0
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Initiative-to-Objective Traceability**
 - **Name:** Initiative-to-Objective Traceability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IOT-BSC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Message Pull-Through Rate** (MPTR) in 
 - **Name:** Message Pull-Through Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MPTR
 
 ## 2. Definition

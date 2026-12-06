@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Exception Handling Rate** (EHR) in the
 - **Name:** Exception Handling Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EHR
 
 ## 2. Definition

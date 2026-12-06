@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Spend under Management** (SuM) in the 
 - **Name:** Spend under Management
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SuM
 
 ## 2. Definition

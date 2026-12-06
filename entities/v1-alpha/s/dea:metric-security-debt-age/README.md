@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Debt Age** (SDA-AS) in the Op
 - **Name:** Security Debt Age
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDA-AS
 
 ## 2. Definition

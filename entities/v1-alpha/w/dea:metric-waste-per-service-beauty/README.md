@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Waste per Service (Beauty)** (WPS-B) i
 - **Name:** Waste per Service (Beauty)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WPS-B
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Branch Coverage of Pipeline Testing** 
 - **Name:** Branch Coverage of Pipeline Testing
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCPT
 
 ## 2. Definition

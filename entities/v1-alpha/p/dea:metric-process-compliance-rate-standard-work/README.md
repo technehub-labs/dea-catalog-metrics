@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Compliance Rate (Standard Work
 - **Name:** Process Compliance Rate (Standard Work)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCR-SW
 
 ## 2. Definition

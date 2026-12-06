@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Restatement Rate (ESG Disclosures)** (
 - **Name:** Restatement Rate (ESG Disclosures)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRESD
 
 ## 2. Definition

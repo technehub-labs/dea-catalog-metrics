@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tracking Error** (TE) in the OpenDEAM 
 - **Name:** Tracking Error
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TE
 
 ## 2. Definition

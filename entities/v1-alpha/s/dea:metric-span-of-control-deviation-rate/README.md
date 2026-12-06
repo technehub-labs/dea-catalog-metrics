@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Span of Control Deviation Rate** (SOCD
 - **Name:** Span of Control Deviation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOCDEV
 
 ## 2. Definition

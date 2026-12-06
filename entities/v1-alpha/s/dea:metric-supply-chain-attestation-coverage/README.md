@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supply Chain Attestation Coverage** (S
 - **Name:** Supply Chain Attestation Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCATC
 
 ## 2. Definition

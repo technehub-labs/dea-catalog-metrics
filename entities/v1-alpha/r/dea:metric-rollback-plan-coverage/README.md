@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rollback Plan Coverage** (RBPC) in the
 - **Name:** Rollback Plan Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RBPC
 
 ## 2. Definition

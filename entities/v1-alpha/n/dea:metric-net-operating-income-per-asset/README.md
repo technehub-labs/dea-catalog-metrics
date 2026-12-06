@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Operating Income per Asset** (NOIA
 - **Name:** Net Operating Income per Asset
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NOIA
 
 ## 2. Definition

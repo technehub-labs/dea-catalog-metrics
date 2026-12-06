@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Idea-to-Launch Conversion** (I2L) in t
 - **Name:** Idea-to-Launch Conversion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** I2L
 
 ## 2. Definition

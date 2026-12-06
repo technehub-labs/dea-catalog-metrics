@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Backlog Aging (GBS)** (BAG) in the Ope
 - **Name:** Backlog Aging (GBS)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BAG
 
 ## 2. Definition

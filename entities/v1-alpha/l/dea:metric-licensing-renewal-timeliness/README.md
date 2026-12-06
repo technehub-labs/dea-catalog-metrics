@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Licensing Renewal Timeliness** (LRT) i
 - **Name:** Licensing Renewal Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LRT
 
 ## 2. Definition

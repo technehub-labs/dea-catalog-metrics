@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Change Implementation Error Rate** (CI
 - **Name:** Change Implementation Error Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIER
 
 ## 2. Definition

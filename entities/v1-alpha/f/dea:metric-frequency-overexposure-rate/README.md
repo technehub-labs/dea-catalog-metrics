@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Frequency Overexposure Rate** (FOR-A) 
 - **Name:** Frequency Overexposure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FOR-A
 
 ## 2. Definition

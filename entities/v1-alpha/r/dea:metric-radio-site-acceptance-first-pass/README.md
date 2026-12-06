@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Radio Site Acceptance First Pass** (RS
 - **Name:** Radio Site Acceptance First Pass
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RSAF
 
 ## 2. Definition

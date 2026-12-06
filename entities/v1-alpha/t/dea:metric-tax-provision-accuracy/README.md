@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tax Provision Accuracy** (TPA) in the 
 - **Name:** Tax Provision Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPA
 
 ## 2. Definition

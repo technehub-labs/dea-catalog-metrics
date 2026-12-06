@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Minute Audience** (AMA) in the
 - **Name:** Average Minute Audience
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AMA
 
 ## 2. Definition

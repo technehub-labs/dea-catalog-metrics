@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Returns Rate** (CRR) in the O
 - **Name:** Customer Returns Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRR
 
 ## 2. Definition

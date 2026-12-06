@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Safety Stock Optimization Coverage** (
 - **Name:** Safety Stock Optimization Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSOC
 
 ## 2. Definition

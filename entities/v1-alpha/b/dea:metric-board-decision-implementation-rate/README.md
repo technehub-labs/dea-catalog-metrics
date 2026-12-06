@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Board Decision Implementation Rate** (
 - **Name:** Board Decision Implementation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BDIR
 
 ## 2. Definition

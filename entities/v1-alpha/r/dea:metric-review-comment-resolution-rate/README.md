@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Review Comment Resolution Rate** (RCR-
 - **Name:** Review Comment Resolution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCR-PR
 
 ## 2. Definition

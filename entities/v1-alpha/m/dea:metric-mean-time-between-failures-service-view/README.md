@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time between Failures - Service V
 - **Name:** Mean Time between Failures - Service View
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTBF-SV
 
 ## 2. Definition

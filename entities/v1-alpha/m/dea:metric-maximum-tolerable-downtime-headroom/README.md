@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maximum Tolerable Downtime Headroom** 
 - **Name:** Maximum Tolerable Downtime Headroom
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTDH
 
 ## 2. Definition

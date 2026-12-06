@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fleet Maintenance Cost per Mile** (FMC
 - **Name:** Fleet Maintenance Cost per Mile
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FMCM
 
 ## 2. Definition

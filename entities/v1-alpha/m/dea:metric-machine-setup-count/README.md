@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Machine Setup Count** (MSC) in the Ope
 - **Name:** Machine Setup Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSC
 
 ## 2. Definition

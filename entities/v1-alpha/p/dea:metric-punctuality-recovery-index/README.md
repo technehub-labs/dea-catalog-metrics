@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Punctuality Recovery Index** (PRI-AT) 
 - **Name:** Punctuality Recovery Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRI-AT
 
 ## 2. Definition

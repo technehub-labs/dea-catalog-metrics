@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Privacy Assurance Coverage** (V
 - **Name:** Vendor Privacy Assurance Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VPAC
 
 ## 2. Definition

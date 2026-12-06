@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Litigation Rate (Claims)** (LRC) in th
 - **Name:** Litigation Rate (Claims)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LRC
 
 ## 2. Definition

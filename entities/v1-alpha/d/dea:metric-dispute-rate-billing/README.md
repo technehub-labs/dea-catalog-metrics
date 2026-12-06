@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dispute Rate (Billing)** (DRB) in the 
 - **Name:** Dispute Rate (Billing)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRB
 
 ## 2. Definition

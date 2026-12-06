@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Transport Request Cycle Time (ERP)** (
 - **Name:** Transport Request Cycle Time (ERP)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TRCT
 
 ## 2. Definition

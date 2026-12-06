@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ore Grade Variance (Deep Dive)** (OGV-
 - **Name:** Ore Grade Variance (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OGV-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sigma Shift per Year** (SSPY) in the O
 - **Name:** Sigma Shift per Year
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSPY
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lessons Learned Capture Rate** (LLCR) 
 - **Name:** Lessons Learned Capture Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LLCR
 
 ## 2. Definition

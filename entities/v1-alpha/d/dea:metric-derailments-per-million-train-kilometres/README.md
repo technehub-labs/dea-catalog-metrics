@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Derailments per Million Train Kilometr
 - **Name:** Derailments per Million Train Kilometres
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPMT
 
 ## 2. Definition

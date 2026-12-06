@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CapEx per Square Metre** (CPSM) in the
 - **Name:** CapEx per Square Metre
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPSM
 
 ## 2. Definition

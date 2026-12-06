@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Static Analysis Violation Density** (S
 - **Name:** Static Analysis Violation Density
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAVD
 
 ## 2. Definition

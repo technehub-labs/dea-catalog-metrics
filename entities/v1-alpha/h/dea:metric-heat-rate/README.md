@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Heat Rate** (HR) in the OpenDEAM Metri
 - **Name:** Heat Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HR
 
 ## 2. Definition

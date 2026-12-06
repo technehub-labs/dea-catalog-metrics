@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Field Crew Productivity (Grid)** (FCP-
 - **Name:** Field Crew Productivity (Grid)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCP-G
 
 ## 2. Definition

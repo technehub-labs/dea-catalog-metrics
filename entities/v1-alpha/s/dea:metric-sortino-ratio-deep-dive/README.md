@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sortino Ratio (Deep Dive)** (SORTDD) i
 - **Name:** Sortino Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SORTDD
 
 ## 2. Definition

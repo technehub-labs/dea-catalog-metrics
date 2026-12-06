@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Units per Transaction** (UPT) in the O
 - **Name:** Units per Transaction
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UPT
 
 ## 2. Definition

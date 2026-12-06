@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Appraisal Contingency Fall-Through Rat
 - **Name:** Appraisal Contingency Fall-Through Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACFR
 
 ## 2. Definition

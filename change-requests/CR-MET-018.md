@@ -5,6 +5,7 @@
 | Status | Proposed (this document) |
 | Target repository | `technehub-labs/dea-catalog-metrics` |
 | Author | Emmanuel A. Otchere |
+| **Reviewer** | Emmanuel A. Otchere |
 | Date | 2026-10-26 |
 | Depends on | CR-MET-016 (seed ingestion; seeded the domain and sector values); dea-metamodel CR-MET-005 (dimensionality vocabulary) |
 | Blocks | the Q16 enrichment slice in dea-metaframework (board card #649) |

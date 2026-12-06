@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tacit-to-Explicit Conversion Rate** (T
 - **Name:** Tacit-to-Explicit Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TECR
 
 ## 2. Definition

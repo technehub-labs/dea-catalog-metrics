@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategic Alignment Score - Initiative
 - **Name:** Strategic Alignment Score - Initiatives
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SASI-PPM
 
 ## 2. Definition

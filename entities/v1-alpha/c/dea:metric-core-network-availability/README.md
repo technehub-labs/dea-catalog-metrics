@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Core Network Availability** (CNA) in t
 - **Name:** Core Network Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CNA
 
 ## 2. Definition

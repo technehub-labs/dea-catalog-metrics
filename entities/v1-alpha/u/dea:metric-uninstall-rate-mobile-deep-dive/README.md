@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Uninstall Rate (Mobile Deep Dive)** (U
 - **Name:** Uninstall Rate (Mobile Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UNR-D
 
 ## 2. Definition

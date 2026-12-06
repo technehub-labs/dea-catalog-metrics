@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Workforce Forecast Accuracy (Contact C
 - **Name:** Workforce Forecast Accuracy (Contact Center)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WFA-CC
 
 ## 2. Definition

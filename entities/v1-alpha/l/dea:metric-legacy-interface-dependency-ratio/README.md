@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legacy Interface Dependency Ratio** (L
 - **Name:** Legacy Interface Dependency Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LIDR-SA
 
 ## 2. Definition

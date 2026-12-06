@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maintenance Contract SLA Attainment - 
 - **Name:** Maintenance Contract SLA Attainment - Field
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCSLAF
 
 ## 2. Definition

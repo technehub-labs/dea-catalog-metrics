@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Total Cost of Ownership** (TCO) in the
 - **Name:** Total Cost of Ownership
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCO
 
 ## 2. Definition

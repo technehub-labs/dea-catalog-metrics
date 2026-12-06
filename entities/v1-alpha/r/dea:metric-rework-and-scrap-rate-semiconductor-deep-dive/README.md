@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rework and Scrap Rate (Semiconductor D
 - **Name:** Rework and Scrap Rate (Semiconductor Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RSR-S
 
 ## 2. Definition

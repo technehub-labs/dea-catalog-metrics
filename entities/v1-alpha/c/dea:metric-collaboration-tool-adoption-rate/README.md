@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Collaboration Tool Adoption Rate** (CT
 - **Name:** Collaboration Tool Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTAR
 
 ## 2. Definition

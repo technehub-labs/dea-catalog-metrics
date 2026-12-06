@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Labor Cost per Guest (Deep Dive)** (LC
 - **Name:** Labor Cost per Guest (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCPG-D
 
 ## 2. Definition

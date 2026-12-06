@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Value - Onboarding (SaaS Deep 
 - **Name:** Time to Value - Onboarding (SaaS Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTV-D
 
 ## 2. Definition

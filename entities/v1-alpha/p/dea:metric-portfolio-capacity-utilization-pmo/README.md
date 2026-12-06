@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Capacity Utilization (PMO)**
 - **Name:** Portfolio Capacity Utilization (PMO)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCU-P
 
 ## 2. Definition

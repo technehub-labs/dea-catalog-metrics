@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Downtime Rate** (DTR) in the OpenDEAM 
 - **Name:** Downtime Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DTR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Assortment Depth Compliance** (ADC-RT)
 - **Name:** Assortment Depth Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADC-RT
 
 ## 2. Definition

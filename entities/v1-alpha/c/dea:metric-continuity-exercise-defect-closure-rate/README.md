@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Continuity Exercise Defect Closure Rat
 - **Name:** Continuity Exercise Defect Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CEDCR
 
 ## 2. Definition

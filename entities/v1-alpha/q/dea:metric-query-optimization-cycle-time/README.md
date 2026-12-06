@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Query Optimization Cycle Time** (QOCT)
 - **Name:** Query Optimization Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QOCT
 
 ## 2. Definition

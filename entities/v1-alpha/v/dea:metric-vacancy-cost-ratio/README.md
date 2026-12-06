@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vacancy Cost Ratio** (VCR-E) in the Op
 - **Name:** Vacancy Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VCR-E
 
 ## 2. Definition

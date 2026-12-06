@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Lead** (CPL) in the OpenDEAM 
 - **Name:** Cost per Lead
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPL
 
 ## 2. Definition

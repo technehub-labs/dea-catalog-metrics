@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Change Saturation Index** (CSI) in the
 - **Name:** Change Saturation Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSI
 
 ## 2. Definition

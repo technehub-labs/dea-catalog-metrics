@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fraud Detection Hit Rate** (FDHR) in t
 - **Name:** Fraud Detection Hit Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FDHR
 
 ## 2. Definition

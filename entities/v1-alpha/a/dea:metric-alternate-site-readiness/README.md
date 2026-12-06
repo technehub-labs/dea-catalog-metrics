@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alternate Site Readiness** (ASR-B) in 
 - **Name:** Alternate Site Readiness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASR-B
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Parts Inventory Turnover (Deep
 - **Name:** Service Parts Inventory Turnover (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPIT-D
 
 ## 2. Definition

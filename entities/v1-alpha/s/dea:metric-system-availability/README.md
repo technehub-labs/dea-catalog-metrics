@@ -8,7 +8,7 @@ Candidate Performance Metric record for **System Availability** (SYS-A) in the O
 - **Name:** System Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SYS-A
 
 ## 2. Definition

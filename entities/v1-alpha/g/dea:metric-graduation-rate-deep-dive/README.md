@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Graduation Rate (Deep Dive)** (GRDD) i
 - **Name:** Graduation Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GRDD
 
 ## 2. Definition

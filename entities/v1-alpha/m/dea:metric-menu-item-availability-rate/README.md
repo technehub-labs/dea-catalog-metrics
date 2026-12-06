@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Menu Item Availability Rate** (MIAR) i
 - **Name:** Menu Item Availability Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MIAR
 
 ## 2. Definition

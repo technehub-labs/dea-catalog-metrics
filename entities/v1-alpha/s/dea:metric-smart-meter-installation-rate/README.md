@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Smart Meter Installation Rate** (SMIR)
 - **Name:** Smart Meter Installation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SMIR
 
 ## 2. Definition

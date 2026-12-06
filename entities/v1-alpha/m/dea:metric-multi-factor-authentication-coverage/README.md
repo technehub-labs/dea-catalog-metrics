@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Multi-Factor Authentication Coverage**
 - **Name:** Multi-Factor Authentication Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MFAC
 
 ## 2. Definition

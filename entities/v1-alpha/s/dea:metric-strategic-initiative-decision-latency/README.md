@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategic Initiative Decision Latency*
 - **Name:** Strategic Initiative Decision Latency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIDL
 
 ## 2. Definition

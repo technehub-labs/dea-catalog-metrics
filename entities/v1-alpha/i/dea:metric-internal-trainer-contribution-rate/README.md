@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Internal Trainer Contribution Rate** (
 - **Name:** Internal Trainer Contribution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITCR
 
 ## 2. Definition

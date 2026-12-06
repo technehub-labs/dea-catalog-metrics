@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Peak Demand Ratio** (PDR-E) in the Ope
 - **Name:** Peak Demand Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDR-E
 
 ## 2. Definition

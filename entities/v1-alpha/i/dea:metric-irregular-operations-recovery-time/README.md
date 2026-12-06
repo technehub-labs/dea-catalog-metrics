@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Irregular Operations Recovery Time** (
 - **Name:** Irregular Operations Recovery Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IROPR
 
 ## 2. Definition

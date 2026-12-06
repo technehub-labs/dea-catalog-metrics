@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Self-Service Resolution (Insu
 - **Name:** Customer Self-Service Resolution (Insurance)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSSRI
 
 ## 2. Definition

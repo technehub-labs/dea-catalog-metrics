@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Whale Share of Revenue (Gaming)** (WSR
 - **Name:** Whale Share of Revenue (Gaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WSR-G
 
 ## 2. Definition

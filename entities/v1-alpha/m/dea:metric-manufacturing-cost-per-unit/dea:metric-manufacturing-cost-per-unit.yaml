@@ -9,7 +9,7 @@ description: Within Manufacturing, Manufacturing Cost per Unit (MCU) is used to 
 abbreviation: MCU
 unit: currency
 version: 1.1.0
-lifecycle_status: candidate
+lifecycle_status: admitted
 subject_classification:
 - business_architecture
 purpose_classification:
@@ -38,7 +38,7 @@ formula_definition:
   validation_rules: []
   version: 1.1.0
 metadata:
-  established_by: CR-MET-016
+  established_by: CR-MET-025
   established_at: '2026-10-26'
   change_history:
   - cr: CR-MET-016
@@ -51,11 +51,15 @@ metadata:
     date: '2026-10-26'
     change: Derived admission fields added (subject_concept, measurement_nature, seed evidence) and the
       formula bound to its short form (Q26, Q27)
+  - cr: CR-MET-025
+    date: '2026-12-06'
+    change: Admitted to canonical (orientation + measurement-nature detail per the CR-MET-025 rule tables)
   seed:
     workbook: seeds/open-deam-candidate-metrics-seed.xlsx
     sheet: Candidate Metrics
     row: 258
     batch: '1'
+  orientation_basis: fallback/realized-conditions
 domain: manufacturing
 sector: manufacturing
 subject_concept: dea:subject-manufacturing_cost_per_unit
@@ -66,3 +70,5 @@ quality:
     Metrics', row 258
   - Public domain - no attribution required
   known_limitations: []
+orientation_classification: lagging
+measurement_nature_detail: Numeric measurement expressed in currency.

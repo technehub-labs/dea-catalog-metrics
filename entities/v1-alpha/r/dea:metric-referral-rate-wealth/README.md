@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Referral Rate (Wealth)** (REFW) in the
 - **Name:** Referral Rate (Wealth)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** REFW
 
 ## 2. Definition

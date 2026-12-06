@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fee Realization Rate (Wealth Deep Dive
 - **Name:** Fee Realization Rate (Wealth Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRR-W
 
 ## 2. Definition

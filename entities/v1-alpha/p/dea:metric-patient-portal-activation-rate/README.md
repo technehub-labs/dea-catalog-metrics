@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patient Portal Activation Rate** (PPAR
 - **Name:** Patient Portal Activation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPAR
 
 ## 2. Definition

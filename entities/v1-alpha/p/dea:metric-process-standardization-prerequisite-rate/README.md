@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Standardization Prerequisite R
 - **Name:** Process Standardization Prerequisite Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSPR
 
 ## 2. Definition

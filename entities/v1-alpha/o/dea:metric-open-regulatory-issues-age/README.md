@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Open Regulatory Issues Age** (ORIA) in
 - **Name:** Open Regulatory Issues Age
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ORIA
 
 ## 2. Definition

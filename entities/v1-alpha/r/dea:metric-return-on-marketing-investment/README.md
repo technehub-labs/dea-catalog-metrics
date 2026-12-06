@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Return on Marketing Investment** (ROMI
 - **Name:** Return on Marketing Investment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ROMI
 
 ## 2. Definition

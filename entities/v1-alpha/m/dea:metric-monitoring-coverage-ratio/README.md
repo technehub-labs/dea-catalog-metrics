@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Monitoring Coverage Ratio** (MONCR) in
 - **Name:** Monitoring Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MONCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **LLM Uptime - Service Availability** (L
 - **Name:** LLM Uptime - Service Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LLMSA
 
 ## 2. Definition

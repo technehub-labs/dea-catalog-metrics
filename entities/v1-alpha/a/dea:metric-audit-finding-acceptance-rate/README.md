@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Audit Finding Acceptance Rate** (AFAR)
 - **Name:** Audit Finding Acceptance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AFAR
 
 ## 2. Definition

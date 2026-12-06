@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Sell Attachment Rate (Insurance)
 - **Name:** Cross-Sell Attachment Rate (Insurance)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSAR-I
 
 ## 2. Definition

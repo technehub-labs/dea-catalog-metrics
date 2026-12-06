@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Effective Frequency Attainment** (EFA)
 - **Name:** Effective Frequency Attainment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EFA
 
 ## 2. Definition

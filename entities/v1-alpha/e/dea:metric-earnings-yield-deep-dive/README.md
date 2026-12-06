@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Earnings Yield (Deep Dive)** (EYDD) in
 - **Name:** Earnings Yield (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EYDD
 
 ## 2. Definition

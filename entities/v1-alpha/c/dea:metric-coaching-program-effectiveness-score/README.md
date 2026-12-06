@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Coaching Program Effectiveness Score**
 - **Name:** Coaching Program Effectiveness Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPES
 
 ## 2. Definition

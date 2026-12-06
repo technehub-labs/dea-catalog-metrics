@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tracking Error Volatility** (TEV) in t
 - **Name:** Tracking Error Volatility
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TEV
 
 ## 2. Definition

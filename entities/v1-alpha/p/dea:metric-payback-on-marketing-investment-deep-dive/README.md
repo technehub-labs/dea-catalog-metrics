@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Payback on Marketing Investment (Deep 
 - **Name:** Payback on Marketing Investment (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PROMID
 
 ## 2. Definition

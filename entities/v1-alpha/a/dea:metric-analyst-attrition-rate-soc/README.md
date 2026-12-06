@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Analyst Attrition Rate - SOC** (AAR-SO
 - **Name:** Analyst Attrition Rate - SOC
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AAR-SOC
 
 ## 2. Definition

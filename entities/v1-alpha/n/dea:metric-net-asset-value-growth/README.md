@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Asset Value Growth** (NAVG) in the
 - **Name:** Net Asset Value Growth
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NAVG
 
 ## 2. Definition

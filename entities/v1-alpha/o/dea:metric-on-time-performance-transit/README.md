@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Time Performance (Transit)** (OTP-T
 - **Name:** On-Time Performance (Transit)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTP-T
 
 ## 2. Definition

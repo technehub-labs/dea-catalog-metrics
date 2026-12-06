@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Interest Coverage Ratio (Statement Ana
 - **Name:** Interest Coverage Ratio (Statement Analysis)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICRDD
 
 ## 2. Definition

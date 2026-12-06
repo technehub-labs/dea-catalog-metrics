@@ -8,7 +8,7 @@ Candidate Performance Metric record for **SLO Review Cadence Compliance** (SLOCC
 - **Name:** SLO Review Cadence Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLOCC
 
 ## 2. Definition

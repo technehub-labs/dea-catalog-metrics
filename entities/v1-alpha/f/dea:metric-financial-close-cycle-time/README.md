@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Financial Close Cycle Time** (FCCT) in
 - **Name:** Financial Close Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCCT
 
 ## 2. Definition

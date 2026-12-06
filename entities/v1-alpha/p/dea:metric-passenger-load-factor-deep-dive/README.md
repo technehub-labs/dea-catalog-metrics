@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passenger Load Factor (Deep Dive)** (P
 - **Name:** Passenger Load Factor (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLFDD
 
 ## 2. Definition

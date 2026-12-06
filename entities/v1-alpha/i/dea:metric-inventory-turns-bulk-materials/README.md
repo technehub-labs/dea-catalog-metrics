@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inventory Turns (Bulk Materials)** (IT
 - **Name:** Inventory Turns (Bulk Materials)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITBM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Renewable Certificate Issuance Rate** 
 - **Name:** Renewable Certificate Issuance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCIR
 
 ## 2. Definition

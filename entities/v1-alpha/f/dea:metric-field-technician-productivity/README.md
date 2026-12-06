@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Field Technician Productivity** (FTP-T
 - **Name:** Field Technician Productivity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTP-T
 
 ## 2. Definition

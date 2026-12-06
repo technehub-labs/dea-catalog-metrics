@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emerging Risk Escalation Timeliness** 
 - **Name:** Emerging Risk Escalation Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERET
 
 ## 2. Definition

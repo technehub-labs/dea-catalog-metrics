@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Communities of Practice Activity Index
 - **Name:** Communities of Practice Activity Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COPI
 
 ## 2. Definition

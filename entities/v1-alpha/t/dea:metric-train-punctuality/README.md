@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Train Punctuality** (TRP) in the OpenD
 - **Name:** Train Punctuality
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TRP
 
 ## 2. Definition

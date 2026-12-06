@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Claims Expense Ratio** (CER) in the Op
 - **Name:** Claims Expense Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CER
 
 ## 2. Definition

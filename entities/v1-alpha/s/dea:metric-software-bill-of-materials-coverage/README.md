@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Software Bill of Materials Coverage** 
 - **Name:** Software Bill of Materials Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SBOMC
 
 ## 2. Definition

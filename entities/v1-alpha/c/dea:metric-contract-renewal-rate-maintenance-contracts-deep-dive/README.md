@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract Renewal Rate - Maintenance Co
 - **Name:** Contract Renewal Rate - Maintenance Contracts (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRMC-D
 
 ## 2. Definition

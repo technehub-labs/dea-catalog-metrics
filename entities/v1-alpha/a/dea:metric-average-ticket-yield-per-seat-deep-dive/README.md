@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Ticket Yield per Seat (Deep Di
 - **Name:** Average Ticket Yield per Seat (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATYS-D
 
 ## 2. Definition

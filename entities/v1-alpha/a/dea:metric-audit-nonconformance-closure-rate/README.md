@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Audit Nonconformance Closure Rate** (A
 - **Name:** Audit Nonconformance Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ANCR
 
 ## 2. Definition

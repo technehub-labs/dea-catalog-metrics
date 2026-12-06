@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Freedom of Information Request Timelin
 - **Name:** Freedom of Information Request Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FOIT
 
 ## 2. Definition

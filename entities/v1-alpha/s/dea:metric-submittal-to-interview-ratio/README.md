@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Submittal to Interview Ratio** (SIR-S)
 - **Name:** Submittal to Interview Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIR-S
 
 ## 2. Definition

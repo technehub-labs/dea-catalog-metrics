@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Operational Loss Event Rate** (OLER) i
 - **Name:** Operational Loss Event Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OLER
 
 ## 2. Definition

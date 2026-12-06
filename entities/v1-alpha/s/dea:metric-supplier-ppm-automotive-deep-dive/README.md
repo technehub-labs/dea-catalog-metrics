@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier PPM - Automotive (Deep Dive)*
 - **Name:** Supplier PPM - Automotive (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPPM-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Demand Volatility Index** (DVI-MKT) in
 - **Name:** Demand Volatility Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DVI-MKT
 
 ## 2. Definition

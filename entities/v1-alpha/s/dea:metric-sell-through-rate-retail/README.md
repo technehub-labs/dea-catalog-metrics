@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sell-Through Rate (Retail)** (STR-RT) 
 - **Name:** Sell-Through Rate (Retail)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STR-RT
 
 ## 2. Definition

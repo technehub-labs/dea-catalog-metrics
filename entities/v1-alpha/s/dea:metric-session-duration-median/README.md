@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Session Duration (Median)** (SESDUR) i
 - **Name:** Session Duration (Median)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SESDUR
 
 ## 2. Definition

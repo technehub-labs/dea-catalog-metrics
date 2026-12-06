@@ -10,7 +10,7 @@ description: Within Public Sector & Citizen Service Standard Measures (Deep Dive
 abbreviation: FOIRT
 unit: percent
 version: 1.1.0
-lifecycle_status: candidate
+lifecycle_status: admitted
 subject_classification:
 - customer
 purpose_classification:
@@ -39,7 +39,7 @@ formula_definition:
   validation_rules: []
   version: 1.1.0
 metadata:
-  established_by: CR-MET-016
+  established_by: CR-MET-025
   established_at: '2026-10-26'
   change_history:
   - cr: CR-MET-016
@@ -52,11 +52,15 @@ metadata:
     date: '2026-10-26'
     change: Derived admission fields added (subject_concept, measurement_nature, seed evidence) and the
       formula bound to its short form (Q26, Q27)
+  - cr: CR-MET-025
+    date: '2026-12-06'
+    change: Admitted to canonical (orientation + measurement-nature detail per the CR-MET-025 rule tables)
   seed:
     workbook: seeds/open-deam-candidate-metrics-seed.xlsx
     sheet: Candidate Metrics
     row: 4420
     batch: '11'
+  orientation_basis: concurrent/real-time
 domain: public_sector_citizen_service_standard_measures_deep_dive
 sector: public_sector
 subject_concept: dea:subject-freedom_of_information_response_timeliness
@@ -67,3 +71,5 @@ quality:
     Metrics', row 4420
   - Public domain - no attribution required
   known_limitations: []
+orientation_classification: concurrent
+measurement_nature_detail: Numeric measurement expressed as a percentage.

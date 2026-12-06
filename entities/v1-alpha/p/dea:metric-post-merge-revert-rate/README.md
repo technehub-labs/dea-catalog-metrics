@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Post-Merge Revert Rate** (PMRR) in the
 - **Name:** Post-Merge Revert Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMRR
 
 ## 2. Definition

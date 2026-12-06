@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Literacy Program Reach** (DLPR) i
 - **Name:** Data Literacy Program Reach
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DLPR
 
 ## 2. Definition

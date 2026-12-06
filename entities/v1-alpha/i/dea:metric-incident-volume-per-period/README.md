@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Volume per Period** (IVPP-IT)
 - **Name:** Incident Volume per Period
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IVPP-IT
 
 ## 2. Definition

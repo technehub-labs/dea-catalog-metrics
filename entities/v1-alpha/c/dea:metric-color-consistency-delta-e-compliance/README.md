@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Color Consistency Delta-E Compliance**
 - **Name:** Color Consistency Delta-E Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCDC
 
 ## 2. Definition

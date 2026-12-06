@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Steam Consumption per Tonne of Paper**
 - **Name:** Steam Consumption per Tonne of Paper
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCPT
 
 ## 2. Definition

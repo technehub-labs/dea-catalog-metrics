@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Failover Exercise Frequency** (FEF-BC)
 - **Name:** Failover Exercise Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FEF-BC
 
 ## 2. Definition

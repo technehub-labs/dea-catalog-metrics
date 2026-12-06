@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Promotional Reach Conversion** (PRC) i
 - **Name:** Promotional Reach Conversion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRC
 
 ## 2. Definition

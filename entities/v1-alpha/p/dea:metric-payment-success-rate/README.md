@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Payment Success Rate** (PSR) in the Op
 - **Name:** Payment Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSR
 
 ## 2. Definition

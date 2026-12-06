@@ -8,7 +8,7 @@ Candidate Performance Metric record for **E-Discovery Readiness Score** (EDRS) i
 - **Name:** E-Discovery Readiness Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EDRS
 
 ## 2. Definition

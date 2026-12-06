@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Volunteering Hours per Employee** (VHP
 - **Name:** Volunteering Hours per Employee
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VHPE
 
 ## 2. Definition

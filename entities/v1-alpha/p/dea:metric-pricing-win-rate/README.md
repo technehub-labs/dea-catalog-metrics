@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pricing Win Rate** (PWR-P) in the Open
 - **Name:** Pricing Win Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PWR-P
 
 ## 2. Definition

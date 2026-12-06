@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Error Budget Policy Enforcement Rate**
 - **Name:** Error Budget Policy Enforcement Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EBPER
 
 ## 2. Definition

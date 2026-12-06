@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract Repository Coverage** (CRC-CL
 - **Name:** Contract Repository Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRC-CL
 
 ## 2. Definition

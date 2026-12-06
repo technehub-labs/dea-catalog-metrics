@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passenger Load Factor** (PLF-A) in the
 - **Name:** Passenger Load Factor
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLF-A
 
 ## 2. Definition

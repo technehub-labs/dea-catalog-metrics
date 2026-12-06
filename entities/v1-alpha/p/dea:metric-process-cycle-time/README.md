@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Cycle Time** (PCT) in the Open
 - **Name:** Process Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCT
 
 ## 2. Definition

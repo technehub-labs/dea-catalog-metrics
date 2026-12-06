@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dropout Risk Model Recall** (DRMR) in 
 - **Name:** Dropout Risk Model Recall
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRMR
 
 ## 2. Definition

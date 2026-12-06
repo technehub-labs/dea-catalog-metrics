@@ -8,7 +8,7 @@ Candidate Performance Metric record for **HACCP Compliance Rate** (HCR) in the O
 - **Name:** HACCP Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HCR
 
 ## 2. Definition

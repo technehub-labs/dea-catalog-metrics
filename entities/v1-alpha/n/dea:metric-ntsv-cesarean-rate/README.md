@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NTSV Cesarean Rate** (NTSV) in the Ope
 - **Name:** NTSV Cesarean Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NTSV
 
 ## 2. Definition

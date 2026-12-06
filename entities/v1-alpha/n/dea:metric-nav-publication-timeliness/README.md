@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NAV Publication Timeliness** (NAVPT) i
 - **Name:** NAV Publication Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NAVPT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gross Profit Margin (Deep Dive)** (GPM
 - **Name:** Gross Profit Margin (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GPMD
 
 ## 2. Definition

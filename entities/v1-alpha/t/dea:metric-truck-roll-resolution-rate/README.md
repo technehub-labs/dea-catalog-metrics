@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Truck Roll Resolution Rate** (TRRR) in
 - **Name:** Truck Roll Resolution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TRRR
 
 ## 2. Definition

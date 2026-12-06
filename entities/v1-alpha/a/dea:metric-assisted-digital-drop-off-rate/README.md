@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Assisted Digital Drop-off Rate** (ADDR
 - **Name:** Assisted Digital Drop-off Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADDR
 
 ## 2. Definition

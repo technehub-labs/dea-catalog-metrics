@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Consumer Onboarding Cycle Time** (
 - **Name:** API Consumer Onboarding Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APIONB
 
 ## 2. Definition

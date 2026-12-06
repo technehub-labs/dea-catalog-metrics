@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Parcels per Route per Day** (PPRD) in 
 - **Name:** Parcels per Route per Day
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPRD
 
 ## 2. Definition

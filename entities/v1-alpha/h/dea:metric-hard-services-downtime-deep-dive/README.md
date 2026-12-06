@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hard Services Downtime (Deep Dive)** (
 - **Name:** Hard Services Downtime (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HSD-D
 
 ## 2. Definition

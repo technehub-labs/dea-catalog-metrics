@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Benefit Cost per Employee** (BCPE) in 
 - **Name:** Benefit Cost per Employee
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCPE
 
 ## 2. Definition

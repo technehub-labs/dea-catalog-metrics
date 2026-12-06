@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Centering Ratio** (PCR-SS) in 
 - **Name:** Process Centering Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCR-SS
 
 ## 2. Definition

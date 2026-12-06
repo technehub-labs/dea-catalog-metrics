@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Training Completion Rate** (TCR-L) in 
 - **Name:** Training Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCR-L
 
 ## 2. Definition

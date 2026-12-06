@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fiber Cut Restoration Time** (FCRT) in
 - **Name:** Fiber Cut Restoration Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCRT
 
 ## 2. Definition

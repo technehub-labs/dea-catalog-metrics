@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Code Review Turnaround** (CRT) in the 
 - **Name:** Code Review Turnaround
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRT
 
 ## 2. Definition

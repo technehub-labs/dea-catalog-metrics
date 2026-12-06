@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Retail Revenue per Passenger** (RRPP) 
 - **Name:** Retail Revenue per Passenger
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRPP
 
 ## 2. Definition

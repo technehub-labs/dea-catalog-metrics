@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Expense Ratio** (ExR) in the OpenDEAM 
 - **Name:** Expense Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ExR
 
 ## 2. Definition

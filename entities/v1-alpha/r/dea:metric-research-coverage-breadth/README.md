@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Research Coverage Breadth** (RCB) in t
 - **Name:** Research Coverage Breadth
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCB
 
 ## 2. Definition

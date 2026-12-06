@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Research Note Timeliness** (RNT-RS) in
 - **Name:** Research Note Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RNT-RS
 
 ## 2. Definition

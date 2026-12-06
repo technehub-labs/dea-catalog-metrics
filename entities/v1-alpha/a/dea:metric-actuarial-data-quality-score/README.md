@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Actuarial Data Quality Score** (ADQS) 
 - **Name:** Actuarial Data Quality Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADQS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Makeready Time** (MKT) in the OpenDEAM
 - **Name:** Makeready Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MKT
 
 ## 2. Definition

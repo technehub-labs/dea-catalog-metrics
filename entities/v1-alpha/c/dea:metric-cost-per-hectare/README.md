@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Hectare** (CPh) in the OpenDE
 - **Name:** Cost per Hectare
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPh
 
 ## 2. Definition

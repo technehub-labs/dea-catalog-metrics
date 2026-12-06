@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Business Partner Escalation Rate** (BP
 - **Name:** Business Partner Escalation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BPER
 
 ## 2. Definition

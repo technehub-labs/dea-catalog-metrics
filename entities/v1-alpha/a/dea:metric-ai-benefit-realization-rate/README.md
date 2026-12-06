@@ -8,7 +8,7 @@ Candidate Performance Metric record for **AI Benefit Realization Rate** (AIBRR) 
 - **Name:** AI Benefit Realization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AIBRR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **App Crash Rate** (ACR2) in the OpenDEA
 - **Name:** App Crash Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACR2
 
 ## 2. Definition

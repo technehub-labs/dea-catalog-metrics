@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Audit Plan Completion** (APC) in the O
 - **Name:** Audit Plan Completion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APC
 
 ## 2. Definition

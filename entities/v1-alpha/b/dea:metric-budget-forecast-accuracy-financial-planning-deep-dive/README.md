@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Budget Forecast Accuracy - Financial P
 - **Name:** Budget Forecast Accuracy - Financial Planning (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BFAD
 
 ## 2. Definition

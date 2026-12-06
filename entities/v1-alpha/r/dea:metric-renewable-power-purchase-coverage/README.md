@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Renewable Power Purchase Coverage** (R
 - **Name:** Renewable Power Purchase Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPPC
 
 ## 2. Definition

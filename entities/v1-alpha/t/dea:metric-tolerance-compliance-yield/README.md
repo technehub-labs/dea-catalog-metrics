@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tolerance Compliance Yield** (TCY) in 
 - **Name:** Tolerance Compliance Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCY
 
 ## 2. Definition

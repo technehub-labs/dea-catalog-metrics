@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Interchange Cost per Transaction (Deep
 - **Name:** Interchange Cost per Transaction (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICPT-D
 
 ## 2. Definition

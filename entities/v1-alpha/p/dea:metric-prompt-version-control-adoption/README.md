@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Prompt Version Control Adoption** (PVC
 - **Name:** Prompt Version Control Adoption
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PVCA-LLM
 
 ## 2. Definition

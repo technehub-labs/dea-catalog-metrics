@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Script Complement Rate - OTC Attach** 
 - **Name:** Script Complement Rate - OTC Attach
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCR-O
 
 ## 2. Definition

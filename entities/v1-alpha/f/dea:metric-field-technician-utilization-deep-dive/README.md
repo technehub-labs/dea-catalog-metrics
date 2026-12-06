@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Field Technician Utilization (Deep Div
 - **Name:** Field Technician Utilization (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTU-D
 
 ## 2. Definition

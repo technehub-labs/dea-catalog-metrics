@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Datasheet Completion Rate** (DCR-AI) i
 - **Name:** Datasheet Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCR-AI
 
 ## 2. Definition

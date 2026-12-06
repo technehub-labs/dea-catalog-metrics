@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Medication Adherence Program Enrollmen
 - **Name:** Medication Adherence Program Enrollment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MAPE
 
 ## 2. Definition

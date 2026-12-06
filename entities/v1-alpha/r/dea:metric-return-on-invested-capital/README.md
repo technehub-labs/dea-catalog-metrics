@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Return on Invested Capital** (ROIC) in
 - **Name:** Return on Invested Capital
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ROIC
 
 ## 2. Definition

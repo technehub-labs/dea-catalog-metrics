@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Task Success Rate (UX)** (TSR-UX) in t
 - **Name:** Task Success Rate (UX)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSR-UX
 
 ## 2. Definition

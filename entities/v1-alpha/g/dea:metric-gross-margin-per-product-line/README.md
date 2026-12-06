@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gross Margin per Product Line** (GMPL)
 - **Name:** Gross Margin per Product Line
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GMPL
 
 ## 2. Definition

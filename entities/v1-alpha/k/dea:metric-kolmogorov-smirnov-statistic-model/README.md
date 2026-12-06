@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Kolmogorov-Smirnov Statistic (Model)**
 - **Name:** Kolmogorov-Smirnov Statistic (Model)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KSM
 
 ## 2. Definition

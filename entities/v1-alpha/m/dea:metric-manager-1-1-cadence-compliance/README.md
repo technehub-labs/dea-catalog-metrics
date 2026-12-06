@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Manager 1:1 Cadence Compliance** (MCC)
 - **Name:** Manager 1:1 Cadence Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCC
 
 ## 2. Definition

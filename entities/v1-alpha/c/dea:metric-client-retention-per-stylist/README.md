@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Client Retention per Stylist** (CRPS) 
 - **Name:** Client Retention per Stylist
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRPS
 
 ## 2. Definition

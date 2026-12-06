@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Handoff Error Rate (Deep Dive)
 - **Name:** Process Handoff Error Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PHER-D
 
 ## 2. Definition

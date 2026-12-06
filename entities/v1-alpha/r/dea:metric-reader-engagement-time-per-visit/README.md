@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reader Engagement Time per Visit** (RE
 - **Name:** Reader Engagement Time per Visit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RETV
 
 ## 2. Definition

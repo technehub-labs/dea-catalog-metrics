@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cookie Consent Opt-In Rate** (CCOIR) i
 - **Name:** Cookie Consent Opt-In Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCOIR
 
 ## 2. Definition

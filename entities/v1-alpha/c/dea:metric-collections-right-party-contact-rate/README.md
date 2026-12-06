@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Collections Right-Party Contact Rate**
 - **Name:** Collections Right-Party Contact Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPCR
 
 ## 2. Definition

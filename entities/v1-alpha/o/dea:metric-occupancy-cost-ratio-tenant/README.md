@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Occupancy Cost Ratio (Tenant)** (OCR-R
 - **Name:** Occupancy Cost Ratio (Tenant)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCR-RE
 
 ## 2. Definition

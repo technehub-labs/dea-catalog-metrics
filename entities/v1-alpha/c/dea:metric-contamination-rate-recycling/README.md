@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contamination Rate (Recycling)** (CNTR
 - **Name:** Contamination Rate (Recycling)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CNTR
 
 ## 2. Definition

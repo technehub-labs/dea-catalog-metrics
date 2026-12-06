@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supply Risk Early Warning Coverage** (
 - **Name:** Supply Risk Early Warning Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SREWC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Body-in-White Geometry Compliance** (B
 - **Name:** Body-in-White Geometry Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BWGC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Handle Time (Contact Center)**
 - **Name:** Average Handle Time (Contact Center)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AHTDD
 
 ## 2. Definition

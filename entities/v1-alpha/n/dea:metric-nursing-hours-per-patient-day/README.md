@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Nursing Hours per Patient Day** (NHPPD
 - **Name:** Nursing Hours per Patient Day
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NHPPD
 
 ## 2. Definition

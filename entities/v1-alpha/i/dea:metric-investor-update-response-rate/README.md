@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Investor Update Response Rate** (IURR)
 - **Name:** Investor Update Response Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IURR
 
 ## 2. Definition

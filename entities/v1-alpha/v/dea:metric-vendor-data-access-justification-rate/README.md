@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Data Access Justification Rate*
 - **Name:** Vendor Data Access Justification Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VDAJR
 
 ## 2. Definition

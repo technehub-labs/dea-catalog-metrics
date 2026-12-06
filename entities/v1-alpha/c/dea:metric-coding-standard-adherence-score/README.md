@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Coding Standard Adherence Score** (CSA
 - **Name:** Coding Standard Adherence Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSAS-SD
 
 ## 2. Definition

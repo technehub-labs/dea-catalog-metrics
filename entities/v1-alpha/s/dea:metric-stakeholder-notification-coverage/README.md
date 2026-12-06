@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stakeholder Notification Coverage** (S
 - **Name:** Stakeholder Notification Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SNC-CM
 
 ## 2. Definition

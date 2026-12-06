@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Board Skills Coverage** (BSC) in the O
 - **Name:** Board Skills Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sales Growth Rate** (SGR) in the OpenD
 - **Name:** Sales Growth Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGR
 
 ## 2. Definition

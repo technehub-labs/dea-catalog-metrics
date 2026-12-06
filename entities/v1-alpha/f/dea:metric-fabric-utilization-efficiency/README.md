@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fabric Utilization Efficiency** (FUE) 
 - **Name:** Fabric Utilization Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FUE
 
 ## 2. Definition

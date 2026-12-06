@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vital Records Protection Coverage** (V
 - **Name:** Vital Records Protection Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VRPC
 
 ## 2. Definition

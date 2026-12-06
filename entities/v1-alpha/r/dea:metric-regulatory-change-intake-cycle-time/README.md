@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Change Intake Cycle Time** 
 - **Name:** Regulatory Change Intake Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCICT
 
 ## 2. Definition

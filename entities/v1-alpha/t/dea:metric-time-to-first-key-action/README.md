@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to First Key Action** (TTKA) in t
 - **Name:** Time to First Key Action
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTKA
 
 ## 2. Definition

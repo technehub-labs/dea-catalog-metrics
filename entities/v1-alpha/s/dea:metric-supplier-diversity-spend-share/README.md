@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Diversity Spend Share** (SDS)
 - **Name:** Supplier Diversity Spend Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDS
 
 ## 2. Definition

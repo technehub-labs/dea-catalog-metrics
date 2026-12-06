@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gig Quality Score** (GQS) in the OpenD
 - **Name:** Gig Quality Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GQS
 
 ## 2. Definition

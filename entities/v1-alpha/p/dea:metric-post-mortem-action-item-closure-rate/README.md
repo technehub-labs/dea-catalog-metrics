@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Post-Mortem Action Item Closure Rate**
 - **Name:** Post-Mortem Action Item Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMAICR
 
 ## 2. Definition

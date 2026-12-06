@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shrinkage Rate (Retail Deep Dive)** (S
 - **Name:** Shrinkage Rate (Retail Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SHR
 
 ## 2. Definition

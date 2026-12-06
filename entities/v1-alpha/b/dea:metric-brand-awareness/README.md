@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Brand Awareness** (BRA) in the OpenDEA
 - **Name:** Brand Awareness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRA
 
 ## 2. Definition

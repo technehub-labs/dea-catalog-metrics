@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Restructuring Success Rate** (RSR-CC) 
 - **Name:** Restructuring Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RSR-CC
 
 ## 2. Definition

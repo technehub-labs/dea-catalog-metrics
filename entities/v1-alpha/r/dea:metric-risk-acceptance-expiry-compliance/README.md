@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk Acceptance Expiry Compliance** (R
 - **Name:** Risk Acceptance Expiry Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RAEC
 
 ## 2. Definition

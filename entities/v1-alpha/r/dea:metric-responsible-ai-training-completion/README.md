@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Responsible AI Training Completion** (
 - **Name:** Responsible AI Training Completion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RAITC
 
 ## 2. Definition

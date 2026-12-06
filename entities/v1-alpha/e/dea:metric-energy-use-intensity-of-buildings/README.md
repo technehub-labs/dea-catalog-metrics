@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Energy Use Intensity of Buildings** (E
 - **Name:** Energy Use Intensity of Buildings
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EUI
 
 ## 2. Definition

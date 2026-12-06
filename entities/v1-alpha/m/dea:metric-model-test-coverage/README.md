@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Test Coverage** (MTC-M) in the O
 - **Name:** Model Test Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTC-M
 
 ## 2. Definition

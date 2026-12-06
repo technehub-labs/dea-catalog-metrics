@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Access Request Fulfilment Cycle Time**
 - **Name:** Access Request Fulfilment Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARFCT
 
 ## 2. Definition

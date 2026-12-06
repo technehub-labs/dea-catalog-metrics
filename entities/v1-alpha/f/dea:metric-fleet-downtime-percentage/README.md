@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fleet Downtime Percentage** (FDP) in t
 - **Name:** Fleet Downtime Percentage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FDP
 
 ## 2. Definition

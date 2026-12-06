@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passenger Assist Compliance Rate (Whee
 - **Name:** Passenger Assist Compliance Rate (Wheelchair)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PACRW
 
 ## 2. Definition

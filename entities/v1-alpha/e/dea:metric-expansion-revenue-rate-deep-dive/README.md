@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Expansion Revenue Rate (Deep Dive)** (
 - **Name:** Expansion Revenue Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EXPRD
 
 ## 2. Definition

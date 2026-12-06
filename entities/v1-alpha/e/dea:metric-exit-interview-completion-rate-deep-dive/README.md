@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Exit Interview Completion Rate (Deep D
 - **Name:** Exit Interview Completion Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EICR-EE
 
 ## 2. Definition

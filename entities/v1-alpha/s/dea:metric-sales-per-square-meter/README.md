@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sales per Square Meter** (SPSM) in the
 - **Name:** Sales per Square Meter
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPSM
 
 ## 2. Definition

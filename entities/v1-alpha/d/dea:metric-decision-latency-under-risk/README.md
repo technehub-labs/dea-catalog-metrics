@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Decision Latency under Risk** (DLUR) i
 - **Name:** Decision Latency under Risk
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DLUR
 
 ## 2. Definition

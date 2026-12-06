@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Appointment No-Show Rate** (NSR) in th
 - **Name:** Appointment No-Show Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NSR
 
 ## 2. Definition

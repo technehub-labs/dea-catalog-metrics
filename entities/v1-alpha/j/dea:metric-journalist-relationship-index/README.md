@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Journalist Relationship Index** (JRI) 
 - **Name:** Journalist Relationship Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** JRI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Talent Coverage** (DTC) in the
 - **Name:** Digital Talent Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DTC
 
 ## 2. Definition

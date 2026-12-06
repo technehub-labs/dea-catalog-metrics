@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Design-to-Dev Handoff Rework Rate** (D
 - **Name:** Design-to-Dev Handoff Rework Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DHR-UX
 
 ## 2. Definition

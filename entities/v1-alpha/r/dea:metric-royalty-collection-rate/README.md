@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Royalty Collection Rate** (RCR-F) in t
 - **Name:** Royalty Collection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCR-F
 
 ## 2. Definition

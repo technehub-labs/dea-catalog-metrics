@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Security Rating Currency** (VSR
 - **Name:** Vendor Security Rating Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VSRC
 
 ## 2. Definition

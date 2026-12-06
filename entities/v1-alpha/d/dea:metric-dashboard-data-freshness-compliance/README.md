@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dashboard Data Freshness Compliance** 
 - **Name:** Dashboard Data Freshness Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDFC
 
 ## 2. Definition

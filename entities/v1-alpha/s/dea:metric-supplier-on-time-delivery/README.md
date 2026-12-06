@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier On-Time Delivery** (SOTD) in 
 - **Name:** Supplier On-Time Delivery
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOTD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Problem Record Backlog Age** (PRBA) in
 - **Name:** Problem Record Backlog Age
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRBA
 
 ## 2. Definition

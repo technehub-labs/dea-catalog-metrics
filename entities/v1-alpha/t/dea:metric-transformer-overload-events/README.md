@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Transformer Overload Events** (TOE) in
 - **Name:** Transformer Overload Events
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TOE
 
 ## 2. Definition

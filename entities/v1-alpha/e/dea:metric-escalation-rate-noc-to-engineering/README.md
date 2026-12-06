@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Escalation Rate - NOC to Engineering**
 - **Name:** Escalation Rate - NOC to Engineering
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERNOC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Effective Rent Ratio** (NERR) in t
 - **Name:** Net Effective Rent Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NERR
 
 ## 2. Definition

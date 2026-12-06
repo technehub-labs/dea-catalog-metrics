@@ -8,7 +8,7 @@ Candidate Performance Metric record for **TRevPAR - Total Revenue per Available 
 - **Name:** TRevPAR - Total Revenue per Available Room
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TRevPAR
 
 ## 2. Definition

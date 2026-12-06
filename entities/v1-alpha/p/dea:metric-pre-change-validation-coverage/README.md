@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pre-Change Validation Coverage** (PCVC
 - **Name:** Pre-Change Validation Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCVC
 
 ## 2. Definition

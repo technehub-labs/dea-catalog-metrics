@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deployment Downtime per Release** (DDP
 - **Name:** Deployment Downtime per Release
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDPR-CD
 
 ## 2. Definition

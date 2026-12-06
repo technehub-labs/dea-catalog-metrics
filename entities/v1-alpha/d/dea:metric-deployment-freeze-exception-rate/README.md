@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deployment Freeze Exception Rate** (DF
 - **Name:** Deployment Freeze Exception Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DFER
 
 ## 2. Definition

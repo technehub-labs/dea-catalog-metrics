@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Return-to-Work Rate (Absence)** (RTWR)
 - **Name:** Return-to-Work Rate (Absence)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTWR
 
 ## 2. Definition

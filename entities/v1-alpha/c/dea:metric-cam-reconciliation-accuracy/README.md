@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CAM Reconciliation Accuracy** (CAMRA) 
 - **Name:** CAM Reconciliation Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAMRA
 
 ## 2. Definition

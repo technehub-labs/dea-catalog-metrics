@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Environment Parity Compliance** (EPC-C
 - **Name:** Environment Parity Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EPC-CD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Retirement Cycle Time** (MRCT-AI
 - **Name:** Model Retirement Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRCT-AI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NDA Self-Service Rate** (NSR-L) in the
 - **Name:** NDA Self-Service Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NSR-L
 
 ## 2. Definition

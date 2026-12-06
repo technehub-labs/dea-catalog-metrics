@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Demand-to-Delivery Cycle Time** (DDCT-
 - **Name:** Demand-to-Delivery Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDCT-PPM
 
 ## 2. Definition

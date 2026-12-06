@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NOC Certification Currency Rate** (NCC
 - **Name:** NOC Certification Currency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NCCR
 
 ## 2. Definition

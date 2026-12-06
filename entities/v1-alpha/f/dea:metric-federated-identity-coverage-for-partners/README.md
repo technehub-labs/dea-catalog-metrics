@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Federated Identity Coverage for Partne
 - **Name:** Federated Identity Coverage for Partners
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FICP
 
 ## 2. Definition

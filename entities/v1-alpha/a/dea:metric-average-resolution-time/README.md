@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Resolution Time** (ART) in the
 - **Name:** Average Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ART
 
 ## 2. Definition

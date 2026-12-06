@@ -8,7 +8,7 @@ Candidate Performance Metric record for **QBR Completion Rate** (QBRC) in the Op
 - **Name:** QBR Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QBRC
 
 ## 2. Definition

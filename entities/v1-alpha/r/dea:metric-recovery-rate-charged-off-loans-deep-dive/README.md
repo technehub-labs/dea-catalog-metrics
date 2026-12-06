@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recovery Rate (Charged-Off Loans Deep 
 - **Name:** Recovery Rate (Charged-Off Loans Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRCL-D
 
 ## 2. Definition

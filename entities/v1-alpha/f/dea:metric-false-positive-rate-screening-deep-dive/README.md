@@ -8,7 +8,7 @@ Candidate Performance Metric record for **False Positive Rate - Screening (Deep 
 - **Name:** False Positive Rate - Screening (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPR-S
 
 ## 2. Definition

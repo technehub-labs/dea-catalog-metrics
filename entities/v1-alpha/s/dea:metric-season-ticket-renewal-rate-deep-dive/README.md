@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Season Ticket Renewal Rate (Deep Dive)
 - **Name:** Season Ticket Renewal Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STRR-D
 
 ## 2. Definition

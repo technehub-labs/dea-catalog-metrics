@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Measurement System Analysis Acceptance
 - **Name:** Measurement System Analysis Acceptance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **e-Invoicing Adoption Rate** (EIA) in t
 - **Name:** e-Invoicing Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EIA
 
 ## 2. Definition

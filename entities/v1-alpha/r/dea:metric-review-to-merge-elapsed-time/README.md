@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Review-to-Merge Elapsed Time** (RMET) 
 - **Name:** Review-to-Merge Elapsed Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RMET
 
 ## 2. Definition

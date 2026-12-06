@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Architect Review Coverage** (
 - **Name:** Security Architect Review Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SARC
 
 ## 2. Definition

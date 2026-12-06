@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Requirement-Code Trace Accuracy** (RCT
 - **Name:** Requirement-Code Trace Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCTA-SD
 
 ## 2. Definition

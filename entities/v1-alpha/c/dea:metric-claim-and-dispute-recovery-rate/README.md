@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Claim and Dispute Recovery Rate** (CDR
 - **Name:** Claim and Dispute Recovery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDRR
 
 ## 2. Definition

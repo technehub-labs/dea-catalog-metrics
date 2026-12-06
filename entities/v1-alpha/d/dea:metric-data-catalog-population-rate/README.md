@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Catalog Population Rate** (DCPR-D
 - **Name:** Data Catalog Population Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCPR-DG
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Accuracy (Restaurants)** (OAR) i
 - **Name:** Order Accuracy (Restaurants)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OAR
 
 ## 2. Definition

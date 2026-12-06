@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Advertising Value Equivalency to Cost 
 - **Name:** Advertising Value Equivalency to Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AVECR
 
 ## 2. Definition

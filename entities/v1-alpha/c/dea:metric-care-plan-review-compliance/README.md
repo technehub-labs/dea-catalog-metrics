@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Care Plan Review Compliance** (CPRC) i
 - **Name:** Care Plan Review Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPRC
 
 ## 2. Definition

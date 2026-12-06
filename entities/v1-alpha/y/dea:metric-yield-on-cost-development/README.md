@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Yield on Cost (Development)** (YOC-RE)
 - **Name:** Yield on Cost (Development)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** YOC-RE
 
 ## 2. Definition

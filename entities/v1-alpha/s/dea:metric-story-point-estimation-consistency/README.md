@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Story Point Estimation Consistency** (
 - **Name:** Story Point Estimation Consistency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPEC-AG
 
 ## 2. Definition

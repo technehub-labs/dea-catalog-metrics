@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Chemical Recovery Efficiency (Kraft)**
 - **Name:** Chemical Recovery Efficiency (Kraft)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CREK
 
 ## 2. Definition

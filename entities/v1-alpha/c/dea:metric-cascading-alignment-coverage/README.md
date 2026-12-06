@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cascading Alignment Coverage** (CAC-BS
 - **Name:** Cascading Alignment Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAC-BSC
 
 ## 2. Definition

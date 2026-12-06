@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Public Consultation Participation Rate
 - **Name:** Public Consultation Participation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCPR-PS
 
 ## 2. Definition

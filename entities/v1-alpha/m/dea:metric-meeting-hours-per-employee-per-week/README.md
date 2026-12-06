@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Meeting Hours per Employee per Week** 
 - **Name:** Meeting Hours per Employee per Week
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MHPE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **JavaScript Error Rate (Sessions)** (JS
 - **Name:** JavaScript Error Rate (Sessions)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** JSERR
 
 ## 2. Definition

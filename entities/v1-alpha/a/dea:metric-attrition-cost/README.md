@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attrition Cost** (AC) in the OpenDEAM 
 - **Name:** Attrition Cost
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AC
 
 ## 2. Definition

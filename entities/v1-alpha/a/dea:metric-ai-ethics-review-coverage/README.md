@@ -8,7 +8,7 @@ Candidate Performance Metric record for **AI Ethics Review Coverage** (AIERC) in
 - **Name:** AI Ethics Review Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AIERC
 
 ## 2. Definition

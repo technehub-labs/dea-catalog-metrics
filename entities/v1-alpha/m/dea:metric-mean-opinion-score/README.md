@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Opinion Score** (MOS) in the Open
 - **Name:** Mean Opinion Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MOS
 
 ## 2. Definition

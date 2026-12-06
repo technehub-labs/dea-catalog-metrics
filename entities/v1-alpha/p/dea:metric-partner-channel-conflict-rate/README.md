@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partner Channel Conflict Rate** (PCCR)
 - **Name:** Partner Channel Conflict Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCCR
 
 ## 2. Definition

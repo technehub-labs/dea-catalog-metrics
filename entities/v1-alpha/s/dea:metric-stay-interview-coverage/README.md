@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stay Interview Coverage** (SIC-EE) in 
 - **Name:** Stay Interview Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIC-EE
 
 ## 2. Definition

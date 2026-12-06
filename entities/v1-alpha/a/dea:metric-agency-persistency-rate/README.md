@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Agency Persistency Rate** (APR-I) in t
 - **Name:** Agency Persistency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APR-I
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **App Adoption Rate** (AAR-MOB) in the O
 - **Name:** App Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AAR-MOB
 
 ## 2. Definition

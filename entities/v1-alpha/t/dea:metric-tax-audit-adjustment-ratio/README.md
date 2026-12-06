@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tax Audit Adjustment Ratio** (TAAR) in
 - **Name:** Tax Audit Adjustment Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TAAR
 
 ## 2. Definition

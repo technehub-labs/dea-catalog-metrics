@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Satisfaction Score** (CSAT) i
 - **Name:** Customer Satisfaction Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSAT
 
 ## 2. Definition

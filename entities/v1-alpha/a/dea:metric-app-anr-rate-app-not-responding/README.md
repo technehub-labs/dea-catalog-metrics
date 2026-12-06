@@ -8,7 +8,7 @@ Candidate Performance Metric record for **App ANR Rate (App Not Responding)** (A
 - **Name:** App ANR Rate (App Not Responding)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ANRR
 
 ## 2. Definition

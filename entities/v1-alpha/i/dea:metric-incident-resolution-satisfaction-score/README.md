@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Resolution Satisfaction Score
 - **Name:** Incident Resolution Satisfaction Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRSS-IT
 
 ## 2. Definition
