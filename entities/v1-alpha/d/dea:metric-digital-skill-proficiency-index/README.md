@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Skill Proficiency Index** (DSP
 - **Name:** Digital Skill Proficiency Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSPI-BSC
 
 ## 2. Definition

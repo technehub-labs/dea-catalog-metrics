@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lifting Cost per Barrel** (LCB) in the
 - **Name:** Lifting Cost per Barrel
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCB
 
 ## 2. Definition

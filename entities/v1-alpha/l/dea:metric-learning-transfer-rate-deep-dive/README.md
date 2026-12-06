@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Learning Transfer Rate (Deep Dive)** (
 - **Name:** Learning Transfer Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LTR-BSC
 
 ## 2. Definition

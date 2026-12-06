@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recovery Rate (Fraud Losses)** (RRFL) 
 - **Name:** Recovery Rate (Fraud Losses)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRFL
 
 ## 2. Definition

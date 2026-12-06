@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Margin Call Response Time** (MCRT) in 
 - **Name:** Margin Call Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCRT
 
 ## 2. Definition

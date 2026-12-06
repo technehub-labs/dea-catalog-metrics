@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Release Approval Cycle Time** (RACT-RM
 - **Name:** Release Approval Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RACT-RM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract Deviation Approval Cycle Time
 - **Name:** Contract Deviation Approval Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDAT
 
 ## 2. Definition

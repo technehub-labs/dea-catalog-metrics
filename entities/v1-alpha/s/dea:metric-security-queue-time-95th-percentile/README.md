@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Queue Time - 95th Percentile*
 - **Name:** Security Queue Time - 95th Percentile
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SQT95
 
 ## 2. Definition

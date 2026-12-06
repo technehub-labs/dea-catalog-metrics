@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Functional Dependency Count** (C
 - **Name:** Cross-Functional Dependency Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFDC
 
 ## 2. Definition

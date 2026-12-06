@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Physical Records Location Accuracy** (
 - **Name:** Physical Records Location Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRLA
 
 ## 2. Definition

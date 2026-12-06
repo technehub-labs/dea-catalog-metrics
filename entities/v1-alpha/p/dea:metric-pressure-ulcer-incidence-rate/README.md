@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pressure Ulcer Incidence Rate** (PUIR)
 - **Name:** Pressure Ulcer Incidence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PUIR
 
 ## 2. Definition

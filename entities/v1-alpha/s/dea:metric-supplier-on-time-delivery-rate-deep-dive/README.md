@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier On-time Delivery Rate (Deep D
 - **Name:** Supplier On-time Delivery Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOTDR
 
 ## 2. Definition

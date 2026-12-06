@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Measure Owner Assignment Coverage** (M
 - **Name:** Measure Owner Assignment Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MOAC-BSC
 
 ## 2. Definition

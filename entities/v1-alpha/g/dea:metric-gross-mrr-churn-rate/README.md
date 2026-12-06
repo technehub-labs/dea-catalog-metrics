@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gross MRR Churn Rate** (GMChurn) in th
 - **Name:** Gross MRR Churn Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GMChurn
 
 ## 2. Definition

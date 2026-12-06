@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asynchronous Work Ratio** (ASWR) in th
 - **Name:** Asynchronous Work Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASWR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Third-Party AI Risk Assessment Coverag
 - **Name:** Third-Party AI Risk Assessment Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TAIRA
 
 ## 2. Definition

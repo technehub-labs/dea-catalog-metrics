@@ -8,7 +8,7 @@ Candidate Performance Metric record for **App Store Rating (Insurance App)** (AS
 - **Name:** App Store Rating (Insurance App)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASR-I
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Interaction to Next Paint (P75)** (INP
 - **Name:** Interaction to Next Paint (P75)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** INP75
 
 ## 2. Definition

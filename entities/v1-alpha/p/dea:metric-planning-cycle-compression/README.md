@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Planning Cycle Compression** (PCC-FP) 
 - **Name:** Planning Cycle Compression
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCC-FP
 
 ## 2. Definition

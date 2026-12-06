@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Version Control Compliance** (MV
 - **Name:** Model Version Control Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MVCC-M
 
 ## 2. Definition

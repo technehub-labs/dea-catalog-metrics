@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Delivery Completion Rate (Gove
 - **Name:** Service Delivery Completion Rate (Government)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDCR
 
 ## 2. Definition

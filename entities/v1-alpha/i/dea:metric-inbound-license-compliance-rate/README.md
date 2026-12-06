@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inbound License Compliance Rate** (ILC
 - **Name:** Inbound License Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ILCR
 
 ## 2. Definition

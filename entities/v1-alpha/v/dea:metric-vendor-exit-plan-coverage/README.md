@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Exit Plan Coverage** (VEPC) in 
 - **Name:** Vendor Exit Plan Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VEPC
 
 ## 2. Definition

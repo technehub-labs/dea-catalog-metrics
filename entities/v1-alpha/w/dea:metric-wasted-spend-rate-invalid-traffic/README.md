@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Wasted Spend Rate (Invalid Traffic)** 
 - **Name:** Wasted Spend Rate (Invalid Traffic)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WSRIVT
 
 ## 2. Definition

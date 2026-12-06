@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hazardous Waste per Tonne Output** (HW
 - **Name:** Hazardous Waste per Tonne Output
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HWTO
 
 ## 2. Definition

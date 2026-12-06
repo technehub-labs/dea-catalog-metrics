@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fuel Burn per Block Hour** (FBH) in th
 - **Name:** Fuel Burn per Block Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FBH
 
 ## 2. Definition

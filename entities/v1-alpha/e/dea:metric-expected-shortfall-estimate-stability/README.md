@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Expected Shortfall Estimate Stability*
 - **Name:** Expected Shortfall Estimate Stability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESES
 
 ## 2. Definition

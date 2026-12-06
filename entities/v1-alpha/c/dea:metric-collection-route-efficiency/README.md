@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Collection Route Efficiency** (CRE) in
 - **Name:** Collection Route Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRE
 
 ## 2. Definition

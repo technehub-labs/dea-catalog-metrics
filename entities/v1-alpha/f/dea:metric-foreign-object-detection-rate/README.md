@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Foreign Object Detection Rate** (FODR)
 - **Name:** Foreign Object Detection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FODR
 
 ## 2. Definition

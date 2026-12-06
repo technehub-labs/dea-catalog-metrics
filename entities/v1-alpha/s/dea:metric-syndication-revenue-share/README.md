@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Syndication Revenue Share** (SRS-B) in
 - **Name:** Syndication Revenue Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRS-B
 
 ## 2. Definition

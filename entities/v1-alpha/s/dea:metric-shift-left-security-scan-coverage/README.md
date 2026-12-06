@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shift-Left Security Scan Coverage** (S
 - **Name:** Shift-Left Security Scan Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLSSC
 
 ## 2. Definition

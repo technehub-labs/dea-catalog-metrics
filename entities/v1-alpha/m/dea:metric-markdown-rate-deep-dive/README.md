@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Markdown Rate (Deep Dive)** (MKDD) in 
 - **Name:** Markdown Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MKDD
 
 ## 2. Definition

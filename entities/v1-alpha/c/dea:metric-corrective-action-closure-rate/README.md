@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Corrective Action Closure Rate** (CACR
 - **Name:** Corrective Action Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CACR
 
 ## 2. Definition

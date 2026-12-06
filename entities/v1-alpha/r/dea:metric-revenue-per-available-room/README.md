@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per Available Room** (RevPAR) 
 - **Name:** Revenue per Available Room
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RevPAR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Range Penetration Ratio** (RPR-PAY) in
 - **Name:** Range Penetration Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPR-PAY
 
 ## 2. Definition

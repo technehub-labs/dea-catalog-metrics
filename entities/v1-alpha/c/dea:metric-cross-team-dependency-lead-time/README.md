@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Team Dependency Lead Time** (CTD
 - **Name:** Cross-Team Dependency Lead Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTDLT-AG
 
 ## 2. Definition

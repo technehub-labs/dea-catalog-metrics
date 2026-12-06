@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Additions** (NADD) in the OpenDEAM
 - **Name:** Net Additions
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NADD
 
 ## 2. Definition

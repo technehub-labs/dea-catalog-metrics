@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Structural Duplication Index** (SDI-OM
 - **Name:** Structural Duplication Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDI-OM
 
 ## 2. Definition

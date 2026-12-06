@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stakeholder Satisfaction - Project (De
 - **Name:** Stakeholder Satisfaction - Project (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSP-D
 
 ## 2. Definition

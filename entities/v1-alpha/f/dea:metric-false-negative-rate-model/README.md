@@ -8,7 +8,7 @@ Candidate Performance Metric record for **False Negative Rate (Model)** (FNRM) i
 - **Name:** False Negative Rate (Model)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FNRM
 
 ## 2. Definition

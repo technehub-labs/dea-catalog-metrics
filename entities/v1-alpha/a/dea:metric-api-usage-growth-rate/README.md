@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Usage Growth Rate** (AUGR) in the 
 - **Name:** API Usage Growth Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AUGR
 
 ## 2. Definition

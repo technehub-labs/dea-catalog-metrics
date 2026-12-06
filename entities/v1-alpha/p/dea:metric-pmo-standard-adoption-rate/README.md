@@ -8,7 +8,7 @@ Candidate Performance Metric record for **PMO Standard Adoption Rate** (PSAR) in
 - **Name:** PMO Standard Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSAR
 
 ## 2. Definition

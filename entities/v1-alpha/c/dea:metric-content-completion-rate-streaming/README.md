@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Content Completion Rate (Streaming)** 
 - **Name:** Content Completion Rate (Streaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCR-S
 
 ## 2. Definition

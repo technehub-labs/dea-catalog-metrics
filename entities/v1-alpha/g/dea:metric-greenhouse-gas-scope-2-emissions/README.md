@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Greenhouse Gas Scope 2 Emissions** (GH
 - **Name:** Greenhouse Gas Scope 2 Emissions
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GHG2
 
 ## 2. Definition

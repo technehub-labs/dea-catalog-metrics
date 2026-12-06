@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Policy Exception Escalation Compliance
 - **Name:** Policy Exception Escalation Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PEEC
 
 ## 2. Definition

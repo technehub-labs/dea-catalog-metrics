@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Launch New Telecom Product** (
 - **Name:** Time to Launch New Telecom Product
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTLN
 
 ## 2. Definition

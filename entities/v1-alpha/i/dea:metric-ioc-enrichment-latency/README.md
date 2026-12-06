@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IOC Enrichment Latency** (IOEL) in the
 - **Name:** IOC Enrichment Latency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IOEL
 
 ## 2. Definition

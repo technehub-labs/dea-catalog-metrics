@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier ESG Assessment Coverage** (SE
 - **Name:** Supplier ESG Assessment Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SESG
 
 ## 2. Definition

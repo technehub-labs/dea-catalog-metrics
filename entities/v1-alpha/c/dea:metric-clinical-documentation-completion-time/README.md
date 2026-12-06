@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Clinical Documentation Completion Time
 - **Name:** Clinical Documentation Completion Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDCT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **OKR Review Cadence Compliance** (OKRRC
 - **Name:** OKR Review Cadence Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OKRRCC
 
 ## 2. Definition

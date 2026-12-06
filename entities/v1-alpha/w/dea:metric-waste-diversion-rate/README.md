@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Waste Diversion Rate** (WDR) in the Op
 - **Name:** Waste Diversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WDR
 
 ## 2. Definition

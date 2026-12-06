@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partner Portal Adoption Rate** (PPA-AP
 - **Name:** Partner Portal Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPA-AP
 
 ## 2. Definition

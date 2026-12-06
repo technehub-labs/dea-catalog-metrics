@@ -8,7 +8,7 @@ Candidate Performance Metric record for **S&OP Forecast Consensus Rate** (SFCSR)
 - **Name:** S&OP Forecast Consensus Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SFCSR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Content Freshness Index** (CFI) in the
 - **Name:** Content Freshness Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFI
 
 ## 2. Definition

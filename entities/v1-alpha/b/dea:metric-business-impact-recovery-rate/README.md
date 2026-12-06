@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Business Impact Recovery Rate** (BIRR)
 - **Name:** Business Impact Recovery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BIRR
 
 ## 2. Definition

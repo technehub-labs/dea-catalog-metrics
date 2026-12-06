@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Access Request Fulfilment Time** 
 - **Name:** Data Access Request Fulfilment Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DARFT
 
 ## 2. Definition

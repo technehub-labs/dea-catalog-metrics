@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Experiment Velocity** (EXPV) in the Op
 - **Name:** Experiment Velocity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EXPV
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maintenance Request Resolution Time** 
 - **Name:** Maintenance Request Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRRT
 
 ## 2. Definition

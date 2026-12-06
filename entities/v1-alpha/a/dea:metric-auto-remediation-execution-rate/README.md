@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Auto-Remediation Execution Rate** (ARE
 - **Name:** Auto-Remediation Execution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARER-NOC
 
 ## 2. Definition

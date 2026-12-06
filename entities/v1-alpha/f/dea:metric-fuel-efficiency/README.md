@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fuel Efficiency** (FUE) in the OpenDEA
 - **Name:** Fuel Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FUE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rights Cost per Viewing Hour** (RCPH) 
 - **Name:** Rights Cost per Viewing Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCPH
 
 ## 2. Definition

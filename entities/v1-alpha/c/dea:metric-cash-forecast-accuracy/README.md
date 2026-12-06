@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cash Forecast Accuracy** (CFA) in the 
 - **Name:** Cash Forecast Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFA
 
 ## 2. Definition

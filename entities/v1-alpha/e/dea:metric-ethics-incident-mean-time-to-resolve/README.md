@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ethics Incident Mean Time to Resolve**
 - **Name:** Ethics Incident Mean Time to Resolve
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EIMTTR
 
 ## 2. Definition

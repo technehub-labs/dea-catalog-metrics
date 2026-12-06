@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Request Cycle Time (GBS)** (SR
 - **Name:** Service Request Cycle Time (GBS)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRCT
 
 ## 2. Definition

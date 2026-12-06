@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Serving Latency - 95th Percentil
 - **Name:** Model Serving Latency - 95th Percentile
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSL95
 
 ## 2. Definition

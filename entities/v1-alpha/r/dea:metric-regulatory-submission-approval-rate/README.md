@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Submission Approval Rate** 
 - **Name:** Regulatory Submission Approval Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RSAR
 
 ## 2. Definition

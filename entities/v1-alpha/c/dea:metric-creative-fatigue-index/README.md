@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Creative Fatigue Index** (CFI-M) in th
 - **Name:** Creative Fatigue Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFI-M
 
 ## 2. Definition

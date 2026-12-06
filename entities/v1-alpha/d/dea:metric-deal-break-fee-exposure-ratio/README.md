@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deal Break Fee Exposure Ratio** (DBFE)
 - **Name:** Deal Break Fee Exposure Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DBFE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Concession Spend per Capita** (CSPC) i
 - **Name:** Concession Spend per Capita
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSPC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Transparency Score (Open Data)** (TSOD
 - **Name:** Transparency Score (Open Data)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSOD
 
 ## 2. Definition

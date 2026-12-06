@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Platform Cost per TB** (DPC-TB) i
 - **Name:** Data Platform Cost per TB
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPC-TB
 
 ## 2. Definition

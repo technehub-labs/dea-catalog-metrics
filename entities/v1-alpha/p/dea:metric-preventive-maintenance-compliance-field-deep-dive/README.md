@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Preventive Maintenance Compliance - Fi
 - **Name:** Preventive Maintenance Compliance - Field (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMCF-D
 
 ## 2. Definition

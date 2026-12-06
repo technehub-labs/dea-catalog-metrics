@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Write-Off Rate** (WOR) in the OpenDEAM
 - **Name:** Write-Off Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WOR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emergency Drill Compliance** (EDC) in 
 - **Name:** Emergency Drill Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EDC
 
 ## 2. Definition

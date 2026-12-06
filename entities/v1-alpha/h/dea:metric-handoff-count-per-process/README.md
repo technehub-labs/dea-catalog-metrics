@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Handoff Count per Process** (HCPP) in 
 - **Name:** Handoff Count per Process
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HCPP
 
 ## 2. Definition

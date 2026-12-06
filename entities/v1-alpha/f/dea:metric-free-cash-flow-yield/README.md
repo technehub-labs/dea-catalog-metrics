@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Free Cash Flow Yield** (FCFY) in the O
 - **Name:** Free Cash Flow Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCFY
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Story WIP per Team Member** (SWTM-AG) 
 - **Name:** Story WIP per Team Member
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SWTM-AG
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Flexibility Program Utilization** (FPU
 - **Name:** Flexibility Program Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPU-DEI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inventory Turnover** (ITR) in the Open
 - **Name:** Inventory Turnover
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CAC Payback Period (Unit Economics)** 
 - **Name:** CAC Payback Period (Unit Economics)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CACPPD
 
 ## 2. Definition

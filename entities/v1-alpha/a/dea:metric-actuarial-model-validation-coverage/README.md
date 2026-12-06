@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Actuarial Model Validation Coverage** 
 - **Name:** Actuarial Model Validation Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AMVC
 
 ## 2. Definition

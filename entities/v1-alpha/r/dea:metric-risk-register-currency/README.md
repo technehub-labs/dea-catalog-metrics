@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk Register Currency** (RRC-P) in th
 - **Name:** Risk Register Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRC-P
 
 ## 2. Definition

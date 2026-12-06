@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legacy Application Ratio** (LAR) in th
 - **Name:** Legacy Application Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LAR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per Strategic Business Unit** 
 - **Name:** Revenue per Strategic Business Unit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPSBU
 
 ## 2. Definition

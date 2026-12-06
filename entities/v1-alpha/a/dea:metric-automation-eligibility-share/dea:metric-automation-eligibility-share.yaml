@@ -1,17 +1,17 @@
 id: dea:metric-automation-eligibility-share
 name: Automation Eligibility Share
 type: Metric
-description: Automation Eligibility Share (AES) quantifies the automatable base of a process - the
-  share of assessed work items classified eligible for automation under documented, versioned
-  criteria. The formula is Work Items Classified Eligible / Assessed Work Items - reported in percent
-  (%). Eligibility judgments are assessor-dependent, so the criteria version and inter-assessor
-  agreement are part of any reported value. Higher values are better; gains are read as improvement
-  and losses as deterioration. Its use is not sector-specific; it supports automation scoping,
-  eligibility assessment, and investment decisions.
+description: Automation Eligibility Share (AES) quantifies the automatable base of a process - the share
+  of assessed work items classified eligible for automation under documented, versioned criteria. The
+  formula is Work Items Classified Eligible / Assessed Work Items - reported in percent (%). Eligibility
+  judgments are assessor-dependent, so the criteria version and inter-assessor agreement are part of any
+  reported value. Higher values are better; gains are read as improvement and losses as deterioration.
+  Its use is not sector-specific; it supports automation scoping, eligibility assessment, and investment
+  decisions.
 abbreviation: AES
 unit: percent
 version: 1.0.0
-lifecycle_status: candidate
+lifecycle_status: admitted
 subject_classification:
 - business_architecture
 purpose_classification:
@@ -49,24 +49,32 @@ external_references:
   source_id: mama-metrics:card/automation-eligibility-share
   url: https://github.com/Measuring-Automation-Managing-Autonomy/mama-metrics/blob/main/cards/automation-eligibility-share.yaml
   relationship: aligns_with
-  note: Source definition for this record. The MAMA card carries the automation-measurement
-    reporting rules (criteria-version pinning, assessment-coverage reporting, exclusion of
-    unassessed items). Meaning boundaries are managed in mama-metrics external/dea-mapping.yaml
-    (version-pinned).
+  note: Source definition for this record. The MAMA card carries the automation-measurement reporting
+    rules (criteria-version pinning, assessment-coverage reporting, exclusion of unassessed items). Meaning
+    boundaries are managed in mama-metrics external/dea-mapping.yaml (version-pinned).
   recorded_by: CR-MET-022
 metadata:
-  established_by: CR-MET-022
+  established_by: CR-MET-025
   established_at: '2026-11-04'
   change_history:
   - cr: CR-MET-022
     date: '2026-11-04'
     change: Initial record, contributed from the MAMA mama-metrics library (proposed in CR-MET-021)
+  - cr: CR-MET-025
+    date: '2026-12-06'
+    change: Admitted to canonical (orientation + measurement-nature detail per the CR-MET-025 rule tables)
+  orientation_basis: fallback/realized-conditions
 subject_concept: dea:subject-automation_eligibility_share
 measurement_nature: numeric
 quality:
   validation_rules:
   - Eligibility criteria version MUST be recorded with every reported value.
-  - Items without a completed eligibility assessment MUST be excluded and reported separately as assessment coverage.
+  - Items without a completed eligibility assessment MUST be excluded and reported separately as assessment
+    coverage.
   known_limitations:
   - High eligibility is not high value or benefit; the measure says nothing about risk or outcomes.
   - Permissive criteria inflate the share; criteria versions are part of the provenance.
+  measurement_evidence:
+  - MAMA (Measuring Automation & Measuring Autonomy) mama-metrics metric library v0.1.1 (CC-BY-4.0)
+orientation_classification: lagging
+measurement_nature_detail: Numeric measurement expressed as a percentage.

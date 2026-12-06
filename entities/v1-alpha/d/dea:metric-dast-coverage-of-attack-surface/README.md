@@ -8,7 +8,7 @@ Candidate Performance Metric record for **DAST Coverage of Attack Surface** (DAS
 - **Name:** DAST Coverage of Attack Surface
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DASC-DV
 
 ## 2. Definition

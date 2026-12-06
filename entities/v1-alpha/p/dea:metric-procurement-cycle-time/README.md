@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Procurement Cycle Time** (PCT-P) in th
 - **Name:** Procurement Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCT-P
 
 ## 2. Definition

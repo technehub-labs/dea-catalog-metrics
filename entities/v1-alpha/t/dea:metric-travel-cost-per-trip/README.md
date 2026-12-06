@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Travel Cost per Trip** (TCPT) in the O
 - **Name:** Travel Cost per Trip
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCPT
 
 ## 2. Definition

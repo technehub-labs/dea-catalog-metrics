@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Component Defect Rate (SMT)** (CDR-SMT
 - **Name:** Component Defect Rate (SMT)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDR-SMT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Levelized Cost of Storage** (LCOS) in 
 - **Name:** Levelized Cost of Storage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCOS
 
 ## 2. Definition

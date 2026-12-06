@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Inspection Observation Rate
 - **Name:** Regulatory Inspection Observation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RIOR
 
 ## 2. Definition

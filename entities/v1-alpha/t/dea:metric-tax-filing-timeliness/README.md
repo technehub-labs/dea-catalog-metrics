@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tax Filing Timeliness** (TFT) in the O
 - **Name:** Tax Filing Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TFT
 
 ## 2. Definition

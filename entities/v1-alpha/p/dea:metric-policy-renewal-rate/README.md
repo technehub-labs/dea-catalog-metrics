@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Policy Renewal Rate** (PoRR) in the Op
 - **Name:** Policy Renewal Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PoRR
 
 ## 2. Definition

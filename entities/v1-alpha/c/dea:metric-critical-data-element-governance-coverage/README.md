@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Data Element Governance Cover
 - **Name:** Critical Data Element Governance Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDEGC
 
 ## 2. Definition

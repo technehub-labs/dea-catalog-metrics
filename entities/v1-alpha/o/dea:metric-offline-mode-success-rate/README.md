@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Offline Mode Success Rate** (OMSR) in 
 - **Name:** Offline Mode Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OMSR
 
 ## 2. Definition

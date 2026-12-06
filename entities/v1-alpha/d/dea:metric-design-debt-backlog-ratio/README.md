@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Design Debt Backlog Ratio** (DDBR-UX) 
 - **Name:** Design Debt Backlog Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDBR-UX
 
 ## 2. Definition

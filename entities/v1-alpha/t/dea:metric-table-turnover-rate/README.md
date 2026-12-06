@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Table Turnover Rate** (TTR-H) in the O
 - **Name:** Table Turnover Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTR-H
 
 ## 2. Definition

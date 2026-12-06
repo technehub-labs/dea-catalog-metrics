@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Clinical Trial Enrollment Cycle Time**
 - **Name:** Clinical Trial Enrollment Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTEC
 
 ## 2. Definition

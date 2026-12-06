@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Threat Hunting Find Rate** (THFR) in t
 - **Name:** Threat Hunting Find Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** THFR
 
 ## 2. Definition

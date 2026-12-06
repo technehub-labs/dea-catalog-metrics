@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Registration Cycle Time** (
 - **Name:** Regulatory Registration Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRCT-C
 
 ## 2. Definition

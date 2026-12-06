@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bug Triage Cycle Time** (BTCT-QA) in t
 - **Name:** Bug Triage Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BTCT-QA
 
 ## 2. Definition

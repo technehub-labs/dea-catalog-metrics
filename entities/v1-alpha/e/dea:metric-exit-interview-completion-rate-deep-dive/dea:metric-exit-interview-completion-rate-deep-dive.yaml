@@ -10,7 +10,7 @@ description: Exit Interview Completion Rate (Deep Dive) (EICR-EE) addresses the 
 abbreviation: EICR-EE
 unit: percent
 version: 1.1.0
-lifecycle_status: candidate
+lifecycle_status: admitted
 subject_classification:
 - organization
 purpose_classification:
@@ -39,7 +39,7 @@ formula_definition:
   validation_rules: []
   version: 1.1.0
 metadata:
-  established_by: CR-MET-016
+  established_by: CR-MET-025
   established_at: '2026-10-26'
   change_history:
   - cr: CR-MET-016
@@ -52,11 +52,15 @@ metadata:
     date: '2026-10-26'
     change: Derived admission fields added (subject_concept, measurement_nature, seed evidence) and the
       formula bound to its short form (Q26, Q27)
+  - cr: CR-MET-025
+    date: '2026-12-06'
+    change: Admitted to canonical (orientation + measurement-nature detail per the CR-MET-025 rule tables)
   seed:
     workbook: seeds/open-deam-candidate-metrics-seed.xlsx
     sheet: Candidate Metrics
     row: 3868
     batch: '8'
+  orientation_basis: fallback/realized-conditions
 domain: employee_engagement_culture_deep_dive
 subject_concept: dea:subject-exit_interview_completion_rate
 measurement_nature: numeric
@@ -66,3 +70,5 @@ quality:
     Metrics', row 3868
   - Public domain - no attribution required
   known_limitations: []
+orientation_classification: lagging
+measurement_nature_detail: Numeric measurement expressed as a percentage.

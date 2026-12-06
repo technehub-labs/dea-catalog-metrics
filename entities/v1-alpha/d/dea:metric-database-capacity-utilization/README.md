@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Database Capacity Utilization** (DBCU)
 - **Name:** Database Capacity Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DBCU
 
 ## 2. Definition

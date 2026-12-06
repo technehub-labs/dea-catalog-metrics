@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Activity-Based Costing Coverage** (ABC
 - **Name:** Activity-Based Costing Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ABCC
 
 ## 2. Definition

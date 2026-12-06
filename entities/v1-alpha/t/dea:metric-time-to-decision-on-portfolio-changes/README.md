@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time-to-Decision on Portfolio Changes*
 - **Name:** Time-to-Decision on Portfolio Changes
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTDOPC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Release Calendar Adherence by Teams** 
 - **Name:** Release Calendar Adherence by Teams
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCAT
 
 ## 2. Definition

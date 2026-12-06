@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Overall Equipment Effectiveness** (OEE
 - **Name:** Overall Equipment Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OEE
 
 ## 2. Definition

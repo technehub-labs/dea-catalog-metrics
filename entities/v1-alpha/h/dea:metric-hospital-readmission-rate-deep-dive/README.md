@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hospital Readmission Rate (Deep Dive)*
 - **Name:** Hospital Readmission Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HRR-D
 
 ## 2. Definition

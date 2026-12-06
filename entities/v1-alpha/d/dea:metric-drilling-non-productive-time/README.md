@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Drilling Non-Productive Time** (NPT) i
 - **Name:** Drilling Non-Productive Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NPT
 
 ## 2. Definition

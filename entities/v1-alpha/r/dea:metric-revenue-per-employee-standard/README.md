@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per Employee (Standard)** (RPE
 - **Name:** Revenue per Employee (Standard)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPEDD
 
 ## 2. Definition

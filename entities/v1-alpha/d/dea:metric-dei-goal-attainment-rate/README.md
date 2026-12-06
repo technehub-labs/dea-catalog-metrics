@@ -8,7 +8,7 @@ Candidate Performance Metric record for **DEI Goal Attainment Rate** (DEIGAR) in
 - **Name:** DEI Goal Attainment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DEIGAR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Page Printed** (CPP) in the O
 - **Name:** Cost per Page Printed
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPP
 
 ## 2. Definition

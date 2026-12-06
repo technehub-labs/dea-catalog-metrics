@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Action Item Closure Rate** (AICR) in t
 - **Name:** Action Item Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AICR
 
 ## 2. Definition

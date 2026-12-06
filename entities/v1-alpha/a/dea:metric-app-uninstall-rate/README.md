@@ -8,7 +8,7 @@ Candidate Performance Metric record for **App Uninstall Rate** (AUR-MOB) in the 
 - **Name:** App Uninstall Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AUR-MOB
 
 ## 2. Definition

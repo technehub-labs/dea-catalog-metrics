@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Withdrawal** (WW) in the OpenDEA
 - **Name:** Water Withdrawal
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WW
 
 ## 2. Definition

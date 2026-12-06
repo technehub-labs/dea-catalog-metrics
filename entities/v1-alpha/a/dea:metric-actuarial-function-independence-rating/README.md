@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Actuarial Function Independence Rating
 - **Name:** Actuarial Function Independence Rating
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AFIR
 
 ## 2. Definition

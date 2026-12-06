@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Technical Dispatch Reliability (Deep D
 - **Name:** Technical Dispatch Reliability (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDR-A
 
 ## 2. Definition

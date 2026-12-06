@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attrition Rate - Agents (Deep Dive)** 
 - **Name:** Attrition Rate - Agents (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARR-D
 
 ## 2. Definition

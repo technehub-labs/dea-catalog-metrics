@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Invention Disclosure Rate** (IDR-IP) i
 - **Name:** Invention Disclosure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IDR-IP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Knowledge Tooling Adoption Rate** (KTA
 - **Name:** Knowledge Tooling Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KTAR
 
 ## 2. Definition

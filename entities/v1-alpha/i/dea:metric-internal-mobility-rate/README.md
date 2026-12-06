@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Internal Mobility Rate** (IMR) in the 
 - **Name:** Internal Mobility Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IMR
 
 ## 2. Definition

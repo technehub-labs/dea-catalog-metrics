@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First-Time Match Rate** (FTMR) in the 
 - **Name:** First-Time Match Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTMR
 
 ## 2. Definition

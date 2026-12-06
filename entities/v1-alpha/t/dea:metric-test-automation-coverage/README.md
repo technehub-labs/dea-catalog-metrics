@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Test Automation Coverage** (TAC) in th
 - **Name:** Test Automation Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TAC
 
 ## 2. Definition

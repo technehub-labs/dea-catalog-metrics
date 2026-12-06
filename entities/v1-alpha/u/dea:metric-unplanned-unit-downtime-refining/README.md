@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Unplanned Unit Downtime (Refining)** (
 - **Name:** Unplanned Unit Downtime (Refining)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UUDR
 
 ## 2. Definition

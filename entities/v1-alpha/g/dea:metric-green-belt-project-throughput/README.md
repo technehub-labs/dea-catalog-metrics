@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Green Belt Project Throughput** (GBPT)
 - **Name:** Green Belt Project Throughput
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GBPT
 
 ## 2. Definition

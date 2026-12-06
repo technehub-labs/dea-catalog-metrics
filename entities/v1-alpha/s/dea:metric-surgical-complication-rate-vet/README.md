@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Surgical Complication Rate (Vet)** (SC
 - **Name:** Surgical Complication Rate (Vet)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCR-V
 
 ## 2. Definition

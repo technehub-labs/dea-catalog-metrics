@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Price-to-Book Ratio (Deep Dive)** (PTB
 - **Name:** Price-to-Book Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTBDD
 
 ## 2. Definition

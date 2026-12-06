@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Workload Balance Ratio** (WBR) in the 
 - **Name:** Workload Balance Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WBR
 
 ## 2. Definition

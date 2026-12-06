@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Promotion Forecast Accuracy** (PFA) in
 - **Name:** Promotion Forecast Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PFA
 
 ## 2. Definition

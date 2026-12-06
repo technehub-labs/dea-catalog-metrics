@@ -8,7 +8,7 @@ Candidate Performance Metric record for **App Store Rejection Rate** (ASRR) in t
 - **Name:** App Store Rejection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASRR
 
 ## 2. Definition

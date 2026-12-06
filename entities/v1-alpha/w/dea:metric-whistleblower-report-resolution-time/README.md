@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Whistleblower Report Resolution Time**
 - **Name:** Whistleblower Report Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WRRT
 
 ## 2. Definition

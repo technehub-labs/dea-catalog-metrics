@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Firmware Currency Rate** (FCR-NW) in t
 - **Name:** Firmware Currency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCR-NW
 
 ## 2. Definition

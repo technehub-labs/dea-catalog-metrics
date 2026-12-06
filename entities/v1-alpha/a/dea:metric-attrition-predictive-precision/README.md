@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attrition Predictive Precision** (APP)
 - **Name:** Attrition Predictive Precision
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APP
 
 ## 2. Definition

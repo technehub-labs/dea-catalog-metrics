@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Discount Leakage** (DLK) in the OpenDE
 - **Name:** Discount Leakage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DLK
 
 ## 2. Definition

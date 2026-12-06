@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Collection Rate (Utilities)** (CLR-U) 
 - **Name:** Collection Rate (Utilities)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLR-U
 
 ## 2. Definition

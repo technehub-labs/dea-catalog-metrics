@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alpha Generation Consistency** (AGC-W)
 - **Name:** Alpha Generation Consistency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AGC-W
 
 ## 2. Definition

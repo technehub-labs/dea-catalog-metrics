@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Release Readiness Checklist Compliance
 - **Name:** Release Readiness Checklist Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRCC
 
 ## 2. Definition

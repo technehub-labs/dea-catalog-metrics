@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Support Ticket Volume per 100 Users** 
 - **Name:** Support Ticket Volume per 100 Users
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STV100
 
 ## 2. Definition

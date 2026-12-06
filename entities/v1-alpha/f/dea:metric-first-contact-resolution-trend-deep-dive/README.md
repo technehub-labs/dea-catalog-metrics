@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Contact Resolution Trend (Deep D
 - **Name:** First Contact Resolution Trend (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCRT-D
 
 ## 2. Definition

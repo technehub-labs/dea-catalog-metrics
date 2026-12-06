@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Logistics Sequencing Accuracy (Automot
 - **Name:** Logistics Sequencing Accuracy (Automotive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LSA
 
 ## 2. Definition

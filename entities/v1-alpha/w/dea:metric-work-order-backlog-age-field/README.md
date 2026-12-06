@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Work Order Backlog Age - Field** (WOBA
 - **Name:** Work Order Backlog Age - Field
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WOBA-F
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Put-Away Accuracy** (PAA) in the OpenD
 - **Name:** Put-Away Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PAA
 
 ## 2. Definition

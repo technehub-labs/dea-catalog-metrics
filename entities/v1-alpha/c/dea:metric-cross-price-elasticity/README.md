@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Price Elasticity** (CPE) in the 
 - **Name:** Cross-Price Elasticity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPE
 
 ## 2. Definition

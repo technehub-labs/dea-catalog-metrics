@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Change Order Rate** (COR-C) in the Ope
 - **Name:** Change Order Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COR-C
 
 ## 2. Definition

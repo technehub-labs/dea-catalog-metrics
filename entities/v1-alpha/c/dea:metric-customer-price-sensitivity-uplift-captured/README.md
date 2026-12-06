@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Price Sensitivity Uplift Capt
 - **Name:** Customer Price Sensitivity Uplift Captured
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPSU
 
 ## 2. Definition

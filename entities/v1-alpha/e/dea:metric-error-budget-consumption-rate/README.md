@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Error Budget Consumption Rate** (EBCR)
 - **Name:** Error Budget Consumption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EBCR
 
 ## 2. Definition

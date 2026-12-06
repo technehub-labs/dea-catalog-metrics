@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Adviser Productivity - AUM per Adviser
 - **Name:** Adviser Productivity - AUM per Adviser
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APA-W
 
 ## 2. Definition

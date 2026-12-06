@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bunker Fuel Cost per Container** (BFCC
 - **Name:** Bunker Fuel Cost per Container
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BFCC
 
 ## 2. Definition

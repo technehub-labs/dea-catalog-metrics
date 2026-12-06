@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Zero-Downtime Deployment Rate** (ZDDR)
 - **Name:** Zero-Downtime Deployment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ZDDR
 
 ## 2. Definition

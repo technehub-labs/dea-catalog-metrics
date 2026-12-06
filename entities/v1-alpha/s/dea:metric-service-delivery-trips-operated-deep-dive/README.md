@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Delivery - Trips Operated (Dee
 - **Name:** Service Delivery - Trips Operated (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDTO-D
 
 ## 2. Definition

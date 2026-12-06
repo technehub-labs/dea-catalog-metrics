@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Point-of-Service Collection Rate** (PO
 - **Name:** Point-of-Service Collection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** POSC
 
 ## 2. Definition

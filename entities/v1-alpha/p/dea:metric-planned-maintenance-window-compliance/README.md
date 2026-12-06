@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Planned Maintenance Window Compliance*
 - **Name:** Planned Maintenance Window Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMWC
 
 ## 2. Definition

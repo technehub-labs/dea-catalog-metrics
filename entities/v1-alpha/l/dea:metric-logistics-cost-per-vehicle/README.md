@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Logistics Cost per Vehicle** (LCV) in 
 - **Name:** Logistics Cost per Vehicle
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCV
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Change Success Rate** (ChSR) in the Op
 - **Name:** Change Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ChSR
 
 ## 2. Definition

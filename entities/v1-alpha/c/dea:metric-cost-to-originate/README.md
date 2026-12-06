@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost to Originate** (CTO) in the OpenD
 - **Name:** Cost to Originate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTO
 
 ## 2. Definition

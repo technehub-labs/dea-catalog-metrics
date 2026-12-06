@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Civil Servant Productivity Index** (CS
 - **Name:** Civil Servant Productivity Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSPI
 
 ## 2. Definition

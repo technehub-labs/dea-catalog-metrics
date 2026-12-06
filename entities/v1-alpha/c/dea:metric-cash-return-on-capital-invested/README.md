@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cash Return on Capital Invested** (CRO
 - **Name:** Cash Return on Capital Invested
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CROCI
 
 ## 2. Definition

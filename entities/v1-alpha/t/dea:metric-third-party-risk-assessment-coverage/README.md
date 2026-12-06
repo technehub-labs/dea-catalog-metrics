@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Third-Party Risk Assessment Coverage**
 - **Name:** Third-Party Risk Assessment Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPRC
 
 ## 2. Definition

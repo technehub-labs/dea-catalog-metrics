@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capital Adequacy Ratio** (CAR) in the 
 - **Name:** Capital Adequacy Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAR
 
 ## 2. Definition

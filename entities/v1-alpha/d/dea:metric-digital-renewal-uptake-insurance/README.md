@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Renewal Uptake (Insurance)** (
 - **Name:** Digital Renewal Uptake (Insurance)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRU-I
 
 ## 2. Definition

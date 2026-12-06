@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Encryption at Rest Coverage** (EARC) i
 - **Name:** Encryption at Rest Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EARC
 
 ## 2. Definition

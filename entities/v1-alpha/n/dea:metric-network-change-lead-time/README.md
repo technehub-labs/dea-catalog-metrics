@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Network Change Lead Time** (NCLT) in t
 - **Name:** Network Change Lead Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NCLT
 
 ## 2. Definition

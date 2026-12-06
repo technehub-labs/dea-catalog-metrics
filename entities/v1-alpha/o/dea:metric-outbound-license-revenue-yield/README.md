@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Outbound License Revenue Yield** (OLRY
 - **Name:** Outbound License Revenue Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OLRY
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passengers per Vehicle Hour** (PPVH) i
 - **Name:** Passengers per Vehicle Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPVH
 
 ## 2. Definition

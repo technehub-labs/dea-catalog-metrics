@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Returns Handling Cycle Time** (RHCT) i
 - **Name:** Returns Handling Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RHCT
 
 ## 2. Definition

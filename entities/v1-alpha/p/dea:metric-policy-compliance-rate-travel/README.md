@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Policy Compliance Rate (Travel)** (PCR
 - **Name:** Policy Compliance Rate (Travel)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCR-T
 
 ## 2. Definition

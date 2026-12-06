@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Downstream Impact Event Rate** (DIER) 
 - **Name:** Downstream Impact Event Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DIER
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recall Readiness Drill Performance** (
 - **Name:** Recall Readiness Drill Performance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRDP
 
 ## 2. Definition

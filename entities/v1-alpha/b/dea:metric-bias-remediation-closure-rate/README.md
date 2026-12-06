@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bias Remediation Closure Rate** (BRCR-
 - **Name:** Bias Remediation Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRCR-AI
 
 ## 2. Definition

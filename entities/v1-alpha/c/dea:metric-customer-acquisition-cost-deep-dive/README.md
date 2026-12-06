@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Acquisition Cost (Deep Dive)*
 - **Name:** Customer Acquisition Cost (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CACDD
 
 ## 2. Definition

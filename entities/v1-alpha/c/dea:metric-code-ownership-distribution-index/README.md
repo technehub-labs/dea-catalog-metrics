@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Code Ownership Distribution Index** (C
 - **Name:** Code Ownership Distribution Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CODI
 
 ## 2. Definition

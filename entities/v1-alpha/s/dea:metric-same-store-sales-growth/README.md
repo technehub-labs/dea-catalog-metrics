@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Same-Store Sales Growth** (SSSG) in th
 - **Name:** Same-Store Sales Growth
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSSG
 
 ## 2. Definition

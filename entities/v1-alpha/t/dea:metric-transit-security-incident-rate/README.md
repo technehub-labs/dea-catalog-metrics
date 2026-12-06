@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Transit Security Incident Rate** (TSIR
 - **Name:** Transit Security Incident Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSIR
 
 ## 2. Definition

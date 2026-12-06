@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Media Mix Diversification Index** (MMD
 - **Name:** Media Mix Diversification Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MMDI
 
 ## 2. Definition

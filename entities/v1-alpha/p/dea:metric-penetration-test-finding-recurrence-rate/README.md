@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Penetration Test Finding Recurrence Ra
 - **Name:** Penetration Test Finding Recurrence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTFRR
 
 ## 2. Definition

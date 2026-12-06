@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Service Adoption** (DSA) in th
 - **Name:** Digital Service Adoption
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSA
 
 ## 2. Definition

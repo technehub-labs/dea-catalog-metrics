@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Master Data Compliance** (MDC) in the 
 - **Name:** Master Data Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDC
 
 ## 2. Definition

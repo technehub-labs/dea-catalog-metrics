@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Same-Store Sales Growth (Deep Dive)** 
 - **Name:** Same-Store Sales Growth (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSSGDD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Demand Forecast Accuracy (Workforce)**
 - **Name:** Demand Forecast Accuracy (Workforce)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DFAW
 
 ## 2. Definition

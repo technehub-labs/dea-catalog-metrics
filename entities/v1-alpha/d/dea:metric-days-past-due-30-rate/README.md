@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Days Past Due 30+ Rate** (DPD30) in th
 - **Name:** Days Past Due 30+ Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPD30
 
 ## 2. Definition

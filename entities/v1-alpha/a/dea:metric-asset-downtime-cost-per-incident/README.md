@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Downtime Cost per Incident** (AD
 - **Name:** Asset Downtime Cost per Incident
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADCI
 
 ## 2. Definition

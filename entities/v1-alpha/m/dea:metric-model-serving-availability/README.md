@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Serving Availability** (MSAV) in
 - **Name:** Model Serving Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSAV
 
 ## 2. Definition

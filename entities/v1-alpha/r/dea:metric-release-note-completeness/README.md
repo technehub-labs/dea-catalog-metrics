@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Release Note Completeness** (RNC-RM) i
 - **Name:** Release Note Completeness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RNC-RM
 
 ## 2. Definition

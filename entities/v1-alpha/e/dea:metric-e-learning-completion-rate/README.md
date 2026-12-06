@@ -8,7 +8,7 @@ Candidate Performance Metric record for **E-learning Completion Rate** (ELCR) in
 - **Name:** E-learning Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ELCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fabric Shrinkage Test Compliance** (FS
 - **Name:** Fabric Shrinkage Test Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSTC-T
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Release Rollback Automation Rate** (RR
 - **Name:** Release Rollback Automation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defect Density per Release** (DDPR-QA)
 - **Name:** Defect Density per Release
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDPR-QA
 
 ## 2. Definition

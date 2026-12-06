@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Delivery Stop** (CDS) in the 
 - **Name:** Cost per Delivery Stop
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDS
 
 ## 2. Definition

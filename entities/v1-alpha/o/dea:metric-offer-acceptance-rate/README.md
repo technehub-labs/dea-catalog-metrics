@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Offer Acceptance Rate** (OAR) in the O
 - **Name:** Offer Acceptance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OAR
 
 ## 2. Definition

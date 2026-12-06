@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Collection Loan Turnover** (CLT-A) in 
 - **Name:** Collection Loan Turnover
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLT-A
 
 ## 2. Definition

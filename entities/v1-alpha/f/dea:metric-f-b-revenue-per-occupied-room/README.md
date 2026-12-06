@@ -8,7 +8,7 @@ Candidate Performance Metric record for **F&B Revenue per Occupied Room** (FBRPO
 - **Name:** F&B Revenue per Occupied Room
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FBRPOR
 
 ## 2. Definition

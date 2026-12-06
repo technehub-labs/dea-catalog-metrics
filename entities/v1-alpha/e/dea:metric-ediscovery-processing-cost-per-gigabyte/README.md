@@ -8,7 +8,7 @@ Candidate Performance Metric record for **eDiscovery Processing Cost per Gigabyt
 - **Name:** eDiscovery Processing Cost per Gigabyte
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EDPC
 
 ## 2. Definition

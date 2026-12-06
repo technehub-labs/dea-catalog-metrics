@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trade Allocation Error Rate** (TAER-T)
 - **Name:** Trade Allocation Error Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TAER-T
 
 ## 2. Definition

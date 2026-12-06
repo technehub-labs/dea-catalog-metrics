@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fault Repeat Rate** (FRR-N) in the Ope
 - **Name:** Fault Repeat Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRR-N
 
 ## 2. Definition

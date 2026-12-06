@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NOC Customer Notification Timeliness**
 - **Name:** NOC Customer Notification Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NCNT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Change Readiness Score** (CRS-C) in th
 - **Name:** Change Readiness Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRS-C
 
 ## 2. Definition

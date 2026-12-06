@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maximum Drawdown** (MDD) in the OpenDE
 - **Name:** Maximum Drawdown
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gray Market Detection Rate** (GMDR) in
 - **Name:** Gray Market Detection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GMDR
 
 ## 2. Definition

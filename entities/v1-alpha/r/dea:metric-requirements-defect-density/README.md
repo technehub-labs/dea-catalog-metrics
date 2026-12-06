@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Requirements Defect Density** (RDD) in
 - **Name:** Requirements Defect Density
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDD
 
 ## 2. Definition

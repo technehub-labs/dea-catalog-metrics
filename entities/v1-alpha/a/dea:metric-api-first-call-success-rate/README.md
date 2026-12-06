@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API First-Call Success Rate** (FCSR) i
 - **Name:** API First-Call Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCSR
 
 ## 2. Definition

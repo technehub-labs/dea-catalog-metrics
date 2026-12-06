@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Backlog of Aged Cases** (BAC) in the O
 - **Name:** Backlog of Aged Cases
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BAC
 
 ## 2. Definition

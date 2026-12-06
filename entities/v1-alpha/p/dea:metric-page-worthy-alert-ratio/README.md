@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Page-Worthy Alert Ratio** (PWAR) in th
 - **Name:** Page-Worthy Alert Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PWAR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Governance Maturity Score** (DGMS
 - **Name:** Data Governance Maturity Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DGMS-DG
 
 ## 2. Definition

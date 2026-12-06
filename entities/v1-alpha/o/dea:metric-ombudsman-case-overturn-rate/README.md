@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ombudsman Case Overturn Rate** (OCOR) 
 - **Name:** Ombudsman Case Overturn Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCOR
 
 ## 2. Definition

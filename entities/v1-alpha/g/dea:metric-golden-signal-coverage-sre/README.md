@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Golden Signal Coverage (SRE)** (GSCOV)
 - **Name:** Golden Signal Coverage (SRE)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GSCOV
 
 ## 2. Definition

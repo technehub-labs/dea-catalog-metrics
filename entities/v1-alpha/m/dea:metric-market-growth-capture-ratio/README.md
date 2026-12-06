@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Market Growth Capture Ratio** (MGCR) i
 - **Name:** Market Growth Capture Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MGCR
 
 ## 2. Definition

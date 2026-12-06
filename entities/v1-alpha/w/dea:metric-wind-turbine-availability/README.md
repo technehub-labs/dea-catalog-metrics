@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Wind Turbine Availability** (WTA) in t
 - **Name:** Wind Turbine Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WTA
 
 ## 2. Definition

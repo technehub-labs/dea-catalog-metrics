@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Complaints per 100,000 Boardings** (CP
 - **Name:** Complaints per 100,000 Boardings
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPB
 
 ## 2. Definition

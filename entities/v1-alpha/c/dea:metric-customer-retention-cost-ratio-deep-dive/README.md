@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Retention Cost Ratio (Deep Di
 - **Name:** Customer Retention Cost Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRCR-D
 
 ## 2. Definition

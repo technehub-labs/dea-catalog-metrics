@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stakeholder Satisfaction with Audit** 
 - **Name:** Stakeholder Satisfaction with Audit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSA
 
 ## 2. Definition

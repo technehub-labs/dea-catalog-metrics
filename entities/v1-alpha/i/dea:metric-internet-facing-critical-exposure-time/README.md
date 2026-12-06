@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Internet-Facing Critical Exposure Time
 - **Name:** Internet-Facing Critical Exposure Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IFCET
 
 ## 2. Definition

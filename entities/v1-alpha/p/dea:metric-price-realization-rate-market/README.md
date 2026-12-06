@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Price Realization Rate (Market)** (PRR
 - **Name:** Price Realization Rate (Market)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRR-MKT
 
 ## 2. Definition

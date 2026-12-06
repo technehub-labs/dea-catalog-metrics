@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Resource Utilization on Projects** (RU
 - **Name:** Resource Utilization on Projects
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RUP
 
 ## 2. Definition

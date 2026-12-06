@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Food Safety Temperature Compliance (De
 - **Name:** Food Safety Temperature Compliance (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSTC-D
 
 ## 2. Definition

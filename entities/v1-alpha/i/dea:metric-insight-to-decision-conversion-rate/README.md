@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Insight-to-Decision Conversion Rate** 
 - **Name:** Insight-to-Decision Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IDCR-FP
 
 ## 2. Definition

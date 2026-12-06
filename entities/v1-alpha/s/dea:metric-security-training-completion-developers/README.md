@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Training Completion (Develope
 - **Name:** Security Training Completion (Developers)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STCD
 
 ## 2. Definition

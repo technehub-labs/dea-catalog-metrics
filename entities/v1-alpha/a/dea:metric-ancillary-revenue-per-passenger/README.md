@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ancillary Revenue per Passenger** (ARP
 - **Name:** Ancillary Revenue per Passenger
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARPP
 
 ## 2. Definition

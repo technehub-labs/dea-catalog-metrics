@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Line Changeover Time (Food)** (LCT-F) 
 - **Name:** Line Changeover Time (Food)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCT-F
 
 ## 2. Definition

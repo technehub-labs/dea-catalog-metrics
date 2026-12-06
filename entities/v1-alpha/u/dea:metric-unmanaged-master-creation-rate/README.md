@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Unmanaged Master Creation Rate** (UMMC
 - **Name:** Unmanaged Master Creation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UMMCR
 
 ## 2. Definition

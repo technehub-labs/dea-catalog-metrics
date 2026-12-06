@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ticket Sales Conversion** (TSC) in the
 - **Name:** Ticket Sales Conversion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSC
 
 ## 2. Definition

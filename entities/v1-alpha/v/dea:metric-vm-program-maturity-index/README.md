@@ -8,7 +8,7 @@ Candidate Performance Metric record for **VM Program Maturity Index** (VMPMI) in
 - **Name:** VM Program Maturity Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VMPMI
 
 ## 2. Definition

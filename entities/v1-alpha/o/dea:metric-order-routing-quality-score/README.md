@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Routing Quality Score** (ORQS-T)
 - **Name:** Order Routing Quality Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ORQS-T
 
 ## 2. Definition

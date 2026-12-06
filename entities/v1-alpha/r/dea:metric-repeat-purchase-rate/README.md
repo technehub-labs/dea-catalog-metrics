@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Repeat Purchase Rate** (RPR) in the Op
 - **Name:** Repeat Purchase Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPR
 
 ## 2. Definition

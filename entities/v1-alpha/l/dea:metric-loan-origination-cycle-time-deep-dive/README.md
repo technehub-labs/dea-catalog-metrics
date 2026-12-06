@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loan Origination Cycle Time (Deep Dive
 - **Name:** Loan Origination Cycle Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LOCTDD
 
 ## 2. Definition

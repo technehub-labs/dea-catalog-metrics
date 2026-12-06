@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Prototype Iterations to Release** (PIT
 - **Name:** Prototype Iterations to Release
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PITR
 
 ## 2. Definition

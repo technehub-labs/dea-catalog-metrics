@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Churn Prediction Coverage** (CPC-S) in
 - **Name:** Churn Prediction Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPC-S
 
 ## 2. Definition

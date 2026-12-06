@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sprint Goal Success Rate (Deep Dive)**
 - **Name:** Sprint Goal Success Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGSR-AG
 
 ## 2. Definition

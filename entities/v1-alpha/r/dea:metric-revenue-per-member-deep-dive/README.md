@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per Member (Deep Dive)** (RPM-
 - **Name:** Revenue per Member (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPM-D
 
 ## 2. Definition

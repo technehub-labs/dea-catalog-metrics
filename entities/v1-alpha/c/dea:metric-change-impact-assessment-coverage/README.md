@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Change Impact Assessment Coverage** (C
 - **Name:** Change Impact Assessment Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIAC
 
 ## 2. Definition

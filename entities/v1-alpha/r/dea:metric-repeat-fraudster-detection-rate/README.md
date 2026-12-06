@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Repeat Fraudster Detection Rate** (RFD
 - **Name:** Repeat Fraudster Detection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFDR
 
 ## 2. Definition

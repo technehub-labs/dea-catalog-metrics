@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Check** (AC-H) in the OpenDEAM
 - **Name:** Average Check
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AC-H
 
 ## 2. Definition

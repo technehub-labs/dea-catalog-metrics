@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loan-to-Value Ratio** (LTV) in the Ope
 - **Name:** Loan-to-Value Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LTV
 
 ## 2. Definition

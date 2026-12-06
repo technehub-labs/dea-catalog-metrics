@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Escalation Communication Compliance** 
 - **Name:** Escalation Communication Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ECC-NOC
 
 ## 2. Definition

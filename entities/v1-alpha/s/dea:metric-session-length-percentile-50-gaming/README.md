@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Session Length Percentile 50 (Gaming)*
 - **Name:** Session Length Percentile 50 (Gaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SL50
 
 ## 2. Definition

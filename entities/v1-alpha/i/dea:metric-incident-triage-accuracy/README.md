@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Triage Accuracy** (ITA-IT) in
 - **Name:** Incident Triage Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITA-IT
 
 ## 2. Definition

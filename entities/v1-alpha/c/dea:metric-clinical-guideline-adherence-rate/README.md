@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Clinical Guideline Adherence Rate** (C
 - **Name:** Clinical Guideline Adherence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CGAR
 
 ## 2. Definition

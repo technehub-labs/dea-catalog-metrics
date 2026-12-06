@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Time to Issue Audit Report** (
 - **Name:** Average Time to Issue Audit Report
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TIR
 
 ## 2. Definition

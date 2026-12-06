@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Churn Rate (Gaming)** (CHR-G) in the O
 - **Name:** Churn Rate (Gaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CHR-G
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Metric Definition Conflict Rate** (MDC
 - **Name:** Metric Definition Conflict Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDCR-DS
 
 ## 2. Definition

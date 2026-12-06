@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Automation Payback Period** (APP-A) in
 - **Name:** Automation Payback Period
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APP-A
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Error Rate (Deep Dive)** (APIER) i
 - **Name:** API Error Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APIER
 
 ## 2. Definition

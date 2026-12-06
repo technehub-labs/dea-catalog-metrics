@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Claim Settlement Ratio** (CSR) in the 
 - **Name:** Claim Settlement Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSR
 
 ## 2. Definition

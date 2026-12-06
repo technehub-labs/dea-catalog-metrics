@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defect Rate per Hundred Garments** (DR
 - **Name:** Defect Rate per Hundred Garments
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRHG
 
 ## 2. Definition

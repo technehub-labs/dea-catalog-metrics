@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Threat Landscape Coverage Score** (TLC
 - **Name:** Threat Landscape Coverage Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TLCS
 
 ## 2. Definition

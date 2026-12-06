@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Internal Mobility Rate (Deep Dive)** (
 - **Name:** Internal Mobility Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IMR-D
 
 ## 2. Definition

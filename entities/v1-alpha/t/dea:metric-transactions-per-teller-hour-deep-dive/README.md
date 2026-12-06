@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Transactions per Teller Hour (Deep Div
 - **Name:** Transactions per Teller Hour (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPTH-D
 
 ## 2. Definition

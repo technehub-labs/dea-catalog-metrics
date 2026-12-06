@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Wasted Cloud Spend** (WCS) in the Open
 - **Name:** Wasted Cloud Spend
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WCS
 
 ## 2. Definition

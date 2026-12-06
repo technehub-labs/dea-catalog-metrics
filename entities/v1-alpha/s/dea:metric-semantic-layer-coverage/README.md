@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Semantic Layer Coverage** (SLC-DS) in 
 - **Name:** Semantic Layer Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLC-DS
 
 ## 2. Definition

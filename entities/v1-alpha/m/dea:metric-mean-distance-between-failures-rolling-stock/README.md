@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Distance between Failures (Rollin
 - **Name:** Mean Distance between Failures (Rolling Stock)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDBF
 
 ## 2. Definition

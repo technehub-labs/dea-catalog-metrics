@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pseudonymization Coverage (Analytics)*
 - **Name:** Pseudonymization Coverage (Analytics)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPC
 
 ## 2. Definition

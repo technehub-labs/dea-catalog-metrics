@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Marketing Efficiency Ratio (Deep Dive)
 - **Name:** Marketing Efficiency Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MERDD
 
 ## 2. Definition

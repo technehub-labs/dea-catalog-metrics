@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Warranty versus Billable Job Mix** (WB
 - **Name:** Warranty versus Billable Job Mix
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WBJM-F
 
 ## 2. Definition

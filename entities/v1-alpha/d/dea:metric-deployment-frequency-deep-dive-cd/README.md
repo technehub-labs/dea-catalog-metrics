@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deployment Frequency (Deep Dive - CD)*
 - **Name:** Deployment Frequency (Deep Dive - CD)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DFCD-D
 
 ## 2. Definition

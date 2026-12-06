@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Overdue Compliance Action Rate** (OCAR
 - **Name:** Overdue Compliance Action Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCAR
 
 ## 2. Definition

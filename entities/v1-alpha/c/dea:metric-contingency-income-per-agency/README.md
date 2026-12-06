@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contingency Income per Agency** (CIPA)
 - **Name:** Contingency Income per Agency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIPA
 
 ## 2. Definition

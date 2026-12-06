@@ -1,13 +1,19 @@
 id: dea:metric-first-pass-anomaly-resolution-ran-operations
 name: First-Pass Anomaly Resolution (RAN Operations)
 type: Metric
-description: |
-  First-Pass Anomaly Resolution (RAN Operations) addresses the quality of first response and is a fixture of network operations reporting. It provides the standing signal that the first disposition resolves the anomaly without rework loops or unanticipated exceptions. It is defined as first-pass resolved anomaly cases divided by total triaged anomaly cases in the period; the result is stated as a percentage. It should be driven up, since higher readings signal healthier triage quality, read together with the restoration time metric so that quality is not bought with delay.
+description: 'First-Pass Anomaly Resolution (RAN Operations) addresses the quality of first response and
+  is a fixture of network operations reporting. It provides the standing signal that the first disposition
+  resolves the anomaly without rework loops or unanticipated exceptions. It is defined as first-pass resolved
+  anomaly cases divided by total triaged anomaly cases in the period; the result is stated as a percentage.
+  It should be driven up, since higher readings signal healthier triage quality, read together with the
+  restoration time metric so that quality is not bought with delay.
+
+  '
 abbreviation: FP-ANOM-RES
 unit: percent
 unit_ref: dea:unit-ratio-percent
 version: 1.0.0
-lifecycle_status: candidate
+lifecycle_status: admitted
 subject_classification:
 - operations
 purpose_classification:
@@ -33,11 +39,25 @@ formula_definition:
     output_unit: dea:unit-ratio-percent
   validation_rules: []
   version: 1.0.0
-source_credit: Agentic Operating Procedure programme (github.com/agentic-operating-procedure), worked 5G exemplar corpus
+source_credit: Agentic Operating Procedure programme (github.com/agentic-operating-procedure), worked
+  5G exemplar corpus
 metadata:
-  established_by: CR-MET-023
+  established_by: CR-MET-025
   established_at: '2026-11-06'
   change_history:
   - cr: CR-MET-023
     date: '2026-11-06'
-    change: Contributed with the RAN anomaly management process contribution; the AOP exemplar binds its human baseline to this record
+    change: Contributed with the RAN anomaly management process contribution; the AOP exemplar binds its
+      human baseline to this record
+  - cr: CR-MET-025
+    date: '2026-12-06'
+    change: Admitted to canonical (orientation + measurement-nature detail per the CR-MET-025 rule tables)
+  orientation_basis: diagnostic/current-issue
+orientation_classification: diagnostic
+measurement_nature_detail: Numeric measurement expressed as a percentage.
+quality:
+  measurement_evidence:
+  - Agentic Operating Procedure programme (github.com/agentic-operating-procedure), worked 5G exemplar
+    corpus
+measurement_nature: numeric
+subject_concept: dea:subject-first_pass_anomaly_resolution_ran_operations

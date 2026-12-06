@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Equity Duration Gap** (EDG-VCF) in the
 - **Name:** Equity Duration Gap
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EDG-VCF
 
 ## 2. Definition

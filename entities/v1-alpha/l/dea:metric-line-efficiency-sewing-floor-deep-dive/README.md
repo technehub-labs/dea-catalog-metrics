@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Line Efficiency - Sewing Floor (Deep D
 - **Name:** Line Efficiency - Sewing Floor (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LEF-D
 
 ## 2. Definition

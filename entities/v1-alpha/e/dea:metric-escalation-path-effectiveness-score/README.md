@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Escalation Path Effectiveness Score** 
 - **Name:** Escalation Path Effectiveness Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EPES
 
 ## 2. Definition

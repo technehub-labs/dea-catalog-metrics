@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Guideline Pre-Trade Compliance Coverag
 - **Name:** Guideline Pre-Trade Compliance Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GPTCC
 
 ## 2. Definition

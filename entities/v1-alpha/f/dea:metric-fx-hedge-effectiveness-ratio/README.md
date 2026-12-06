@@ -8,7 +8,7 @@ Candidate Performance Metric record for **FX Hedge Effectiveness Ratio** (FXHER)
 - **Name:** FX Hedge Effectiveness Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FXHER
 
 ## 2. Definition

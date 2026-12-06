@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategic Headcount Gap Ratio** (SHGR)
 - **Name:** Strategic Headcount Gap Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SHGR
 
 ## 2. Definition

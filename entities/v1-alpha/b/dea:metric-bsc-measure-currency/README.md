@@ -8,7 +8,7 @@ Candidate Performance Metric record for **BSC Measure Currency** (BSMC) in the O
 - **Name:** BSC Measure Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSMC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Design Pattern Standard Compliance** (
 - **Name:** Design Pattern Standard Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPSC-SA
 
 ## 2. Definition

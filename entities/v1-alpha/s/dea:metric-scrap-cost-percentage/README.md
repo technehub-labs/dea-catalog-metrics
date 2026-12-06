@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scrap Cost Percentage** (SCP) in the O
 - **Name:** Scrap Cost Percentage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCP
 
 ## 2. Definition

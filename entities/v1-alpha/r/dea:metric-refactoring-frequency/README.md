@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Refactoring Frequency** (REFF) in the 
 - **Name:** Refactoring Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** REFF
 
 ## 2. Definition

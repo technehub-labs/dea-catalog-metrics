@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Longest Delay in Queue** (LDQ-CC) in t
 - **Name:** Longest Delay in Queue
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LDQ-CC
 
 ## 2. Definition

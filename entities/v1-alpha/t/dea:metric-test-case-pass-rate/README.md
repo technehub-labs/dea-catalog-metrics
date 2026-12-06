@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Test Case Pass Rate** (TCPR-QA) in the
 - **Name:** Test Case Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCPR-QA
 
 ## 2. Definition

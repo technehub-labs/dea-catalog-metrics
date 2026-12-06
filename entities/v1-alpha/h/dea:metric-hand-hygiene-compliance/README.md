@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hand Hygiene Compliance** (HHC) in the
 - **Name:** Hand Hygiene Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HHC
 
 ## 2. Definition

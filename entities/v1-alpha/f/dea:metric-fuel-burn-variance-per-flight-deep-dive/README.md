@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fuel Burn Variance per Flight (Deep Di
 - **Name:** Fuel Burn Variance per Flight (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FBVF-D
 
 ## 2. Definition

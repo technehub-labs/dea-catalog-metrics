@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Direct-to-Channel Sales Ratio** (DCSR)
 - **Name:** Direct-to-Channel Sales Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCSR
 
 ## 2. Definition

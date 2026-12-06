@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Search Success Rate (Intranet)** (SSR-
 - **Name:** Search Success Rate (Intranet)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSR-I
 
 ## 2. Definition

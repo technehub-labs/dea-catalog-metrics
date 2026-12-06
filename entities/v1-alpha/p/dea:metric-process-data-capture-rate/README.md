@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Data Capture Rate** (PDCA-OM) 
 - **Name:** Process Data Capture Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDCA-OM
 
 ## 2. Definition

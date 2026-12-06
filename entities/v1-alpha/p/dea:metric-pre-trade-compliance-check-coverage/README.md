@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pre-Trade Compliance Check Coverage** 
 - **Name:** Pre-Trade Compliance Check Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTCCC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Backup Success Rate** (BSR-C) in the O
 - **Name:** Backup Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSR-C
 
 ## 2. Definition

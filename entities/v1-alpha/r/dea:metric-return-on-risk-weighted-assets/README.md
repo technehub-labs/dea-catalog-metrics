@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Return on Risk-Weighted Assets** (RORW
 - **Name:** Return on Risk-Weighted Assets
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RORWA
 
 ## 2. Definition

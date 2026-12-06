@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Occupational Exposure Limit Compliance
 - **Name:** Occupational Exposure Limit Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OELC
 
 ## 2. Definition

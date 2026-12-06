@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sharpe Ratio** (SHARPE) in the OpenDEA
 - **Name:** Sharpe Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SHARPE
 
 ## 2. Definition

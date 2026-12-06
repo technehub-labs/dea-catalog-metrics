@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Parts Availability for Field Visits** 
 - **Name:** Parts Availability for Field Visits
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PAFFV
 
 ## 2. Definition

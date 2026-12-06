@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Straight-Through Processing Rate (Clai
 - **Name:** Straight-Through Processing Rate (Claims)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STP-C
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Validity Rate** (DVR-DQ) in the O
 - **Name:** Data Validity Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DVR-DQ
 
 ## 2. Definition

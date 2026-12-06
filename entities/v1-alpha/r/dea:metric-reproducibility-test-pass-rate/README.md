@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reproducibility Test Pass Rate** (RTPR
 - **Name:** Reproducibility Test Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTPR-M
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Search-to-Solution Conversion** (S2SC)
 - **Name:** Search-to-Solution Conversion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** S2SC
 
 ## 2. Definition

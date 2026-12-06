@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Basket Size (Deep Dive)** (ABS
 - **Name:** Average Basket Size (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ABSDD
 
 ## 2. Definition

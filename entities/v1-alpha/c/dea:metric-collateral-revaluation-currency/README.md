@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Collateral Revaluation Currency** (CRC
 - **Name:** Collateral Revaluation Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRC-B
 
 ## 2. Definition

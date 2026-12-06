@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rehospitalization Rate (Care)** (RHR) 
 - **Name:** Rehospitalization Rate (Care)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RHR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Occupational Fraud Red Flag Detection 
 - **Name:** Occupational Fraud Red Flag Detection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OFRFDR
 
 ## 2. Definition

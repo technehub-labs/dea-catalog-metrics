@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mortality Rate** (MR) in the OpenDEAM 
 - **Name:** Mortality Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MR
 
 ## 2. Definition

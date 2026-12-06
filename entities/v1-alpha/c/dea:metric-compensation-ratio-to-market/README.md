@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compensation Ratio to Market** (CRM) i
 - **Name:** Compensation Ratio to Market
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRM
 
 ## 2. Definition

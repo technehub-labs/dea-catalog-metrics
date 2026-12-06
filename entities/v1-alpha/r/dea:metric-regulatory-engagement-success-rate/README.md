@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Engagement Success Rate** (
 - **Name:** Regulatory Engagement Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RESR
 
 ## 2. Definition

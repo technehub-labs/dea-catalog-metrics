@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Author Response Time in Review** (ART-
 - **Name:** Author Response Time in Review
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ART-PR
 
 ## 2. Definition

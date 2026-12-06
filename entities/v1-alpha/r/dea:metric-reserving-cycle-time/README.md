@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reserving Cycle Time** (RCT) in the Op
 - **Name:** Reserving Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCT
 
 ## 2. Definition

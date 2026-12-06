@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attrition Driver Insight Coverage** (A
 - **Name:** Attrition Driver Insight Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADIC
 
 ## 2. Definition

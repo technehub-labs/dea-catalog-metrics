@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Work Order Data Completeness** (WODC) 
 - **Name:** Work Order Data Completeness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WODC
 
 ## 2. Definition

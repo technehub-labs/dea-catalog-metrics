@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Find Information (Deep Dive)**
 - **Name:** Time to Find Information (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTFI
 
 ## 2. Definition

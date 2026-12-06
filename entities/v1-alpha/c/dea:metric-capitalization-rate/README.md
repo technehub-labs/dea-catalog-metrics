@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capitalization Rate** (CAPRT) in the O
 - **Name:** Capitalization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAPRT
 
 ## 2. Definition

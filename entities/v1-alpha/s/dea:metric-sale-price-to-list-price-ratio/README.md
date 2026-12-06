@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sale Price to List Price Ratio** (SPLP
 - **Name:** Sale Price to List Price Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPLP
 
 ## 2. Definition

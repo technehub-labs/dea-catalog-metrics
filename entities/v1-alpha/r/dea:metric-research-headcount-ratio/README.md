@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Research Headcount Ratio** (RHR) in th
 - **Name:** Research Headcount Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RHR
 
 ## 2. Definition

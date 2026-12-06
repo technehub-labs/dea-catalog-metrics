@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defect Detection Rate in Testing** (DD
 - **Name:** Defect Detection Rate in Testing
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDRT-QA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Port Berth Productivity - Moves per Ho
 - **Name:** Port Berth Productivity - Moves per Hour (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PBPH-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bench Strength Index (Deep Dive)** (BS
 - **Name:** Bench Strength Index (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSIDD
 
 ## 2. Definition

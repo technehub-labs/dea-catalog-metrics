@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Offer Decline Rate (Staffing)** (ODR-S
 - **Name:** Offer Decline Rate (Staffing)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ODR-S
 
 ## 2. Definition

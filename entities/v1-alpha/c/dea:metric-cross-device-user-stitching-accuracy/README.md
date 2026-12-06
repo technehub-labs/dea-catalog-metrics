@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Device User Stitching Accuracy**
 - **Name:** Cross-Device User Stitching Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDUSA
 
 ## 2. Definition

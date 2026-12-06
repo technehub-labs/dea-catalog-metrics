@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Advance Ruling Coverage** (ARC-T) in t
 - **Name:** Advance Ruling Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARC-T
 
 ## 2. Definition

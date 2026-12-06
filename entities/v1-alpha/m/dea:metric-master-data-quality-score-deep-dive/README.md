@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Master Data Quality Score (Deep Dive)*
 - **Name:** Master Data Quality Score (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDQ-D
 
 ## 2. Definition

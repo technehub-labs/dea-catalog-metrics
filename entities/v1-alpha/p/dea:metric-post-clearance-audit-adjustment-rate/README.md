@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Post-Clearance Audit Adjustment Rate**
 - **Name:** Post-Clearance Audit Adjustment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCAAR
 
 ## 2. Definition

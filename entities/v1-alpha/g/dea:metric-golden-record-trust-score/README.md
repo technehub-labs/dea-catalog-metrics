@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Golden Record Trust Score** (GRTS) in 
 - **Name:** Golden Record Trust Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GRTS
 
 ## 2. Definition

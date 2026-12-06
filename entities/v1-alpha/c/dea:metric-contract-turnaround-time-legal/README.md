@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract Turnaround Time (Legal)** (CT
 - **Name:** Contract Turnaround Time (Legal)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTTL
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Public Procurement Award Cycle Time** 
 - **Name:** Public Procurement Award Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPIACT
 
 ## 2. Definition

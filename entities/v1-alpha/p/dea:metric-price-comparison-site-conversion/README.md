@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Price Comparison Site Conversion** (PC
 - **Name:** Price Comparison Site Conversion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCSC
 
 ## 2. Definition

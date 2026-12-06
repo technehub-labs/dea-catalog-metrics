@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deployment Cost per Service** (DCPS-CD
 - **Name:** Deployment Cost per Service
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCPS-CD
 
 ## 2. Definition

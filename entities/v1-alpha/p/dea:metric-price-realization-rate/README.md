@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Price Realization Rate** (PRR-P) in th
 - **Name:** Price Realization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRR-P
 
 ## 2. Definition

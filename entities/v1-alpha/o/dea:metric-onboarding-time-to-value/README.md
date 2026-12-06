@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Onboarding Time to Value** (TTV) in th
 - **Name:** Onboarding Time to Value
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTV
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Turnover Ratio** (PTR) in th
 - **Name:** Portfolio Turnover Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTR
 
 ## 2. Definition

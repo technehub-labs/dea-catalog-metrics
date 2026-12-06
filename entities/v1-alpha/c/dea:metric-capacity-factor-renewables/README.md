@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capacity Factor (Renewables)** (CFR-E)
 - **Name:** Capacity Factor (Renewables)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFR-E
 
 ## 2. Definition

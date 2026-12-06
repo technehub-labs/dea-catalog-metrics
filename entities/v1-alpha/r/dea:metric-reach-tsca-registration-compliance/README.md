@@ -8,7 +8,7 @@ Candidate Performance Metric record for **REACH / TSCA Registration Compliance**
 - **Name:** REACH / TSCA Registration Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTCC
 
 ## 2. Definition

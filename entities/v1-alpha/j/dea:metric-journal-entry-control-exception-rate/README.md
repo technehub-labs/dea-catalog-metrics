@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Journal Entry Control Exception Rate**
 - **Name:** Journal Entry Control Exception Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** JECE
 
 ## 2. Definition

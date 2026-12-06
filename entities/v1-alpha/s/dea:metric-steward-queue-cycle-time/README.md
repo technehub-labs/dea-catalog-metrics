@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Steward Queue Cycle Time** (SQCT) in t
 - **Name:** Steward Queue Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SQCT
 
 ## 2. Definition

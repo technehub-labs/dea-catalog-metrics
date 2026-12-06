@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Organizational Memory Index** (OMI) in
 - **Name:** Organizational Memory Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OMI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **PMI Milestone Attainment Rate** (PMMA)
 - **Name:** PMI Milestone Attainment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMMA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Installation First-Time Completion** (
 - **Name:** Installation First-Time Completion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IFTC
 
 ## 2. Definition

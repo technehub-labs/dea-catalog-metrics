@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Serviceable Spares Availability** (SSP
 - **Name:** Serviceable Spares Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSPA
 
 ## 2. Definition

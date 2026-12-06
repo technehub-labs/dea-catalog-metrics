@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Safety Audit Compliance Score** (SACS)
 - **Name:** Safety Audit Compliance Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SACS
 
 ## 2. Definition

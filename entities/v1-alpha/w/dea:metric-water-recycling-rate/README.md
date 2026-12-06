@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Recycling Rate** (WRR) in the Op
 - **Name:** Water Recycling Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WRR
 
 ## 2. Definition

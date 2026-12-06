@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sanding Rework Rate** (SRR-F) in the O
 - **Name:** Sanding Rework Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRR-F
 
 ## 2. Definition

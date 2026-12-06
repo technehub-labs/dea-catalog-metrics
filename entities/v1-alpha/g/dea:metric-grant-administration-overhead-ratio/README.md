@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Grant Administration Overhead Ratio** 
 - **Name:** Grant Administration Overhead Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GAOR
 
 ## 2. Definition

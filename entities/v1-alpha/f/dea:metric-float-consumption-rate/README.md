@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Float Consumption Rate** (FCR-PM) in t
 - **Name:** Float Consumption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCR-PM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bottleneck Utilization** (BU) in the O
 - **Name:** Bottleneck Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BU
 
 ## 2. Definition

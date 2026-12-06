@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stress Test Pass Rate (Design)** (STPR
 - **Name:** Stress Test Pass Rate (Design)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STPR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cleaning Audit Pass Rate** (CAPR-C) in
 - **Name:** Cleaning Audit Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAPR-C
 
 ## 2. Definition

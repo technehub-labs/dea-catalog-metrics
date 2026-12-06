@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Configuration Drift Rate (Network)** (
 - **Name:** Configuration Drift Rate (Network)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDRN
 
 ## 2. Definition

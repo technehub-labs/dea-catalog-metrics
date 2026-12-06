@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Launch Quality Index (Deep Dive)** (LQ
 - **Name:** Launch Quality Index (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LQI-D
 
 ## 2. Definition

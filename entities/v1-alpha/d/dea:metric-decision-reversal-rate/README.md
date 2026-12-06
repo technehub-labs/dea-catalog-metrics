@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Decision Reversal Rate** (DRR-GOV) in 
 - **Name:** Decision Reversal Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRR-GOV
 
 ## 2. Definition

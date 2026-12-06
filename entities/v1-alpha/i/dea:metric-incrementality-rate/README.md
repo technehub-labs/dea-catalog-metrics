@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incrementality Rate** (INCR) in the Op
 - **Name:** Incrementality Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** INCR
 
 ## 2. Definition

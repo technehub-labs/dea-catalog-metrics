@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Network Velocity (Deep Dive)** (NVD) i
 - **Name:** Network Velocity (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NVD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Contract Test Coverage** (APICC) i
 - **Name:** API Contract Test Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APICC
 
 ## 2. Definition

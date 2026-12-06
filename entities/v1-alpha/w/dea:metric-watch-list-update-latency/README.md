@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Watch List Update Latency** (WLUL) in 
 - **Name:** Watch List Update Latency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WLUL
 
 ## 2. Definition

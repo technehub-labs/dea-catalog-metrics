@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Locker or Pickup Point Utilization** (
 - **Name:** Locker or Pickup Point Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LPPU
 
 ## 2. Definition

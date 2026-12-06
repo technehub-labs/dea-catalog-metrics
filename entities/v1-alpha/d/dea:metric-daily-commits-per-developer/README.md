@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Daily Commits per Developer** (DCPD) i
 - **Name:** Daily Commits per Developer
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCPD
 
 ## 2. Definition

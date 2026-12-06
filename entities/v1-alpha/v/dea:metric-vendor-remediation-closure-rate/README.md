@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Remediation Closure Rate** (VRC
 - **Name:** Vendor Remediation Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VRCR-TP
 
 ## 2. Definition

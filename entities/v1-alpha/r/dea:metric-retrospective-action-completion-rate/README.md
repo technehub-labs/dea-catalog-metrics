@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Retrospective Action Completion Rate**
 - **Name:** Retrospective Action Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RACR-AG
 
 ## 2. Definition

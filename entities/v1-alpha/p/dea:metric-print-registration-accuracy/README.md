@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Print Registration Accuracy** (PRA-P) 
 - **Name:** Print Registration Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRA-P
 
 ## 2. Definition

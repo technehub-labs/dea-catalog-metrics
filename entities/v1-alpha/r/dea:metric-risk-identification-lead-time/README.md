@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk Identification Lead Time** (RILT)
 - **Name:** Risk Identification Lead Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RILT
 
 ## 2. Definition

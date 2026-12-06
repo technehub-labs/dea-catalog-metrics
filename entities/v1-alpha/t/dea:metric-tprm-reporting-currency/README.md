@@ -8,7 +8,7 @@ Candidate Performance Metric record for **TPRM Reporting Currency** (TPRMRC) in 
 - **Name:** TPRM Reporting Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPRMRC
 
 ## 2. Definition

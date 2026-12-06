@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Network Capacity Headroom (Deep Dive)*
 - **Name:** Network Capacity Headroom (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NCH-D
 
 ## 2. Definition

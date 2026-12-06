@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Queue Waiting Time - 85th Percentile**
 - **Name:** Queue Waiting Time - 85th Percentile
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QW85
 
 ## 2. Definition

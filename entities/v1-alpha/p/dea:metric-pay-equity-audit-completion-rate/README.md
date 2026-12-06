@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pay Equity Audit Completion Rate** (PE
 - **Name:** Pay Equity Audit Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PEACR
 
 ## 2. Definition

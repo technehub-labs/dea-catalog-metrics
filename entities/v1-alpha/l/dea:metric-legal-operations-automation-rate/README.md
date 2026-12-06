@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legal Operations Automation Rate** (LO
 - **Name:** Legal Operations Automation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LOAR
 
 ## 2. Definition

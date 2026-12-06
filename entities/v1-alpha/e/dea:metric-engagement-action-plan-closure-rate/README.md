@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Engagement Action Plan Closure Rate** 
 - **Name:** Engagement Action Plan Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EAPCR
 
 ## 2. Definition

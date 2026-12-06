@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Safety Observation Rate** (SOR) in the
 - **Name:** Safety Observation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOR
 
 ## 2. Definition

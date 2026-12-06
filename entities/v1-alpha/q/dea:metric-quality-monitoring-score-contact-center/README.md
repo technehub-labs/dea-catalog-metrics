@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Quality Monitoring Score (Contact Cent
 - **Name:** Quality Monitoring Score (Contact Center)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QMDD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Balance Ratio** (PBR) in the
 - **Name:** Portfolio Balance Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PBR
 
 ## 2. Definition

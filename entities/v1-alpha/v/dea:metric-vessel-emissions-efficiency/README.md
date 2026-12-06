@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vessel Emissions Efficiency** (VEE) in
 - **Name:** Vessel Emissions Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VEE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **BSC Objective Coverage Rate** (BSOC) i
 - **Name:** BSC Objective Coverage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSOC
 
 ## 2. Definition

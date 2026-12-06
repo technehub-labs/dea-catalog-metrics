@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cognitive Complexity** (CGCQ) in the O
 - **Name:** Cognitive Complexity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CGCQ
 
 ## 2. Definition

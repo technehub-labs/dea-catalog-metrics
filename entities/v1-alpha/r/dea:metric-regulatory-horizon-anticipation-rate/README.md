@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Horizon Anticipation Rate**
 - **Name:** Regulatory Horizon Anticipation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RHAR
 
 ## 2. Definition

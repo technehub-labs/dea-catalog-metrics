@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bookings to Target** (B2T) in the Open
 - **Name:** Bookings to Target
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** B2T
 
 ## 2. Definition

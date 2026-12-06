@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Campaign Attribution Turnaround** (CAT
 - **Name:** Campaign Attribution Turnaround
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Adverse Event Reporting Timeliness (De
 - **Name:** Adverse Event Reporting Timeliness (Devices)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AERT-D
 
 ## 2. Definition

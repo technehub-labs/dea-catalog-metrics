@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Scorecard Coverage** (SSC-SS)
 - **Name:** Supplier Scorecard Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSC-SS
 
 ## 2. Definition

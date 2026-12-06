@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Aircraft Turnaround Time** (ATT) in th
 - **Name:** Aircraft Turnaround Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATT
 
 ## 2. Definition

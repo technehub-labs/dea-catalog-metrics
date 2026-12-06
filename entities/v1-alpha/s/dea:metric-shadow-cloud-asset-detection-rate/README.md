@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shadow Cloud Asset Detection Rate** (S
 - **Name:** Shadow Cloud Asset Detection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCADR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tier-1 Escalation Accuracy** (T1EA) in
 - **Name:** Tier-1 Escalation Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** T1EA
 
 ## 2. Definition

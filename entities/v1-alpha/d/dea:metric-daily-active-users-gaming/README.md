@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Daily Active Users (Gaming)** (DAU-G) 
 - **Name:** Daily Active Users (Gaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DAU-G
 
 ## 2. Definition

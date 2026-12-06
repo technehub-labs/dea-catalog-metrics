@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rent Collection Timeliness (Portfolio)
 - **Name:** Rent Collection Timeliness (Portfolio)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCT-P
 
 ## 2. Definition

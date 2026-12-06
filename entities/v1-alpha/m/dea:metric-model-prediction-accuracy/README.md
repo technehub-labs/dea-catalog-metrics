@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Prediction Accuracy** (MPA) in t
 - **Name:** Model Prediction Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MPA
 
 ## 2. Definition

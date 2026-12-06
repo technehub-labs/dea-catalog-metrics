@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Realization Slippage Rate** (RSR-P) in
 - **Name:** Realization Slippage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RSR-P
 
 ## 2. Definition

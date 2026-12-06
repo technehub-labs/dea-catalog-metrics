@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Port State Control Detention Rate (Dee
 - **Name:** Port State Control Detention Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSCDR
 
 ## 2. Definition

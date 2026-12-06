@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Client Relationship Value** (A
 - **Name:** Average Client Relationship Value
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACRV
 
 ## 2. Definition

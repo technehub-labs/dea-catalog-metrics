@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Manufacturing Yield (Devices)** (MYD) 
 - **Name:** Manufacturing Yield (Devices)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MYD
 
 ## 2. Definition

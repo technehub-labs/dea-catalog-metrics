@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Milestone Adherence** (MA) in the Open
 - **Name:** Milestone Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MA
 
 ## 2. Definition

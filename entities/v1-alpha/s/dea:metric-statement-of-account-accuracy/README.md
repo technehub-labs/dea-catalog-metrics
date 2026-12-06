@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Statement of Account Accuracy** (SOAA)
 - **Name:** Statement of Account Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOAA
 
 ## 2. Definition

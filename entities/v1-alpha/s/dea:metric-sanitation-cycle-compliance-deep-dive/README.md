@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sanitation Cycle Compliance (Deep Dive
 - **Name:** Sanitation Cycle Compliance (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCC-D
 
 ## 2. Definition

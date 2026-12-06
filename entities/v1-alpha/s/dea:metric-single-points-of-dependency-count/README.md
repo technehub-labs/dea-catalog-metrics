@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Single Points of Dependency Count** (S
 - **Name:** Single Points of Dependency Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPOD
 
 ## 2. Definition

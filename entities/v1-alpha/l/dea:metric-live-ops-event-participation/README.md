@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Live Ops Event Participation** (LOEP) 
 - **Name:** Live Ops Event Participation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LOEP
 
 ## 2. Definition

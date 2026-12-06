@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Predictive Maintenance Coverage** (PDM
 - **Name:** Predictive Maintenance Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDMC
 
 ## 2. Definition

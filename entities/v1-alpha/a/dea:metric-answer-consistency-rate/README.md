@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Answer Consistency Rate** (ACR-LLM) in
 - **Name:** Answer Consistency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACR-LLM
 
 ## 2. Definition

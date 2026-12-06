@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Staff Leverage Ratio** (SLR-PS) in the
 - **Name:** Staff Leverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLR-PS
 
 ## 2. Definition

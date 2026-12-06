@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Throughput per User** (DTPU) in t
 - **Name:** Data Throughput per User
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DTPU
 
 ## 2. Definition

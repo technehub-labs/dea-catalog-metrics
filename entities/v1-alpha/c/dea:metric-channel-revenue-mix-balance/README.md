@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Channel Revenue Mix Balance** (CRMB) i
 - **Name:** Channel Revenue Mix Balance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRMB
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Benchmark Fit R-Squared** (BFR2) in th
 - **Name:** Benchmark Fit R-Squared
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BFR2
 
 ## 2. Definition

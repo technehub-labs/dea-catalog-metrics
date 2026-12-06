@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Channel Program ROI** (CPROI) in the O
 - **Name:** Channel Program ROI
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPROI
 
 ## 2. Definition

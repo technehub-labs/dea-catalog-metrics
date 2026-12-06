@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Voluntary Attrition Rate (Deep Dive)**
 - **Name:** Voluntary Attrition Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VARRDD
 
 ## 2. Definition

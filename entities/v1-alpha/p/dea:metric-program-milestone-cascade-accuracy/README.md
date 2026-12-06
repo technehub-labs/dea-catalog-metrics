@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Program Milestone Cascade Accuracy** (
 - **Name:** Program Milestone Cascade Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMCA-PPM
 
 ## 2. Definition

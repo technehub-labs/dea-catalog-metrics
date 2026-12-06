@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Accuracy Rate (Deep Dive)** (OAR
 - **Name:** Order Accuracy Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OAR-D
 
 ## 2. Definition

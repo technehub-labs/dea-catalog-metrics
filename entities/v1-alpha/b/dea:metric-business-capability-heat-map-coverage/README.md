@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Business Capability Heat Map Coverage*
 - **Name:** Business Capability Heat Map Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCHMC
 
 ## 2. Definition

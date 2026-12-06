@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tooling Changeover Time** (TCT-A) in t
 - **Name:** Tooling Changeover Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCT-A
 
 ## 2. Definition

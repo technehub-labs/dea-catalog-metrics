@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Weighted Average Lease Term** (WALT) i
 - **Name:** Weighted Average Lease Term
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WALT
 
 ## 2. Definition

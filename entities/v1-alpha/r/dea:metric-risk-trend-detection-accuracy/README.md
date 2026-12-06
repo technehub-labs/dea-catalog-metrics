@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk Trend Detection Accuracy** (RTDA)
 - **Name:** Risk Trend Detection Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTDA
 
 ## 2. Definition

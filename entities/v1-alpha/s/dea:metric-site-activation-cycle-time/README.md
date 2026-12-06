@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Site Activation Cycle Time** (SACT) in
 - **Name:** Site Activation Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SACT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Quality Monitoring Score (Deep Dive)**
 - **Name:** Quality Monitoring Score (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QMS-D
 
 ## 2. Definition

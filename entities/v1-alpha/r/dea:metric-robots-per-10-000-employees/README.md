@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Robots per 10,000 Employees** (RD) in 
 - **Name:** Robots per 10,000 Employees
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RD
 
 ## 2. Definition

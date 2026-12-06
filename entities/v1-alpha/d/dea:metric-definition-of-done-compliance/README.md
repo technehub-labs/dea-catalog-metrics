@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Definition of Done Compliance** (DODC-
 - **Name:** Definition of Done Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DODC-AG
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Catalog Adoption Rate** (CAR-GBS) in t
 - **Name:** Catalog Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAR-GBS
 
 ## 2. Definition

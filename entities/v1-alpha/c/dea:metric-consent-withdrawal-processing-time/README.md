@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Consent Withdrawal Processing Time** (
 - **Name:** Consent Withdrawal Processing Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CWPT
 
 ## 2. Definition

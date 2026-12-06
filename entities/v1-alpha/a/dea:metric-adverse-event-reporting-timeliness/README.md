@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Adverse Event Reporting Timeliness** (
 - **Name:** Adverse Event Reporting Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AERT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Duplicate Record Rate** (DRR) in the O
 - **Name:** Duplicate Record Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRR
 
 ## 2. Definition

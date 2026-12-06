@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Plan Accuracy** (PLAN) in the OpenDEAM
 - **Name:** Plan Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLAN
 
 ## 2. Definition

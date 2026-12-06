@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Loss per Kilometer of Network** 
 - **Name:** Water Loss per Kilometer of Network
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WLK
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Escalation-to-Engineering Rate - Field
 - **Name:** Escalation-to-Engineering Rate - Field
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EEF
 
 ## 2. Definition

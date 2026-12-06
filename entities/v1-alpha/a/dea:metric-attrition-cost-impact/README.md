@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attrition Cost Impact** (ACI-WF) in th
 - **Name:** Attrition Cost Impact
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACI-WF
 
 ## 2. Definition

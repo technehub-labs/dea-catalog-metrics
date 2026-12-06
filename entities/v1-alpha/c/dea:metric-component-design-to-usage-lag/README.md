@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Component Design-to-Usage Lag** (CDUL)
 - **Name:** Component Design-to-Usage Lag
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDUL
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Standard Process Variant Rate** (SPVR)
 - **Name:** Standard Process Variant Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPVR
 
 ## 2. Definition

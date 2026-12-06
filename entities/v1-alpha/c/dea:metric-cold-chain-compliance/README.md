@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cold Chain Compliance** (CCC-F) in the
 - **Name:** Cold Chain Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCC-F
 
 ## 2. Definition

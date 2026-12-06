@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Agent Licensing Compliance Rate** (ALC
 - **Name:** Agent Licensing Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ALCR
 
 ## 2. Definition

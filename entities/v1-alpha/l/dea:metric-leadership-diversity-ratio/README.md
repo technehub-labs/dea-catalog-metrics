@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Leadership Diversity Ratio** (LDR-DEI)
 - **Name:** Leadership Diversity Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LDR-DEI
 
 ## 2. Definition

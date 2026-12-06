@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Event Tracking Schema Compliance** (ET
 - **Name:** Event Tracking Schema Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ETSC
 
 ## 2. Definition

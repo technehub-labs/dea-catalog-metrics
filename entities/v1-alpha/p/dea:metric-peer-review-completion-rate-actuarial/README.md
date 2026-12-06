@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Peer Review Completion Rate (Actuarial
 - **Name:** Peer Review Completion Rate (Actuarial)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRCA
 
 ## 2. Definition

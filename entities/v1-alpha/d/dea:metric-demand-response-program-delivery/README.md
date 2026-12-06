@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Demand Response Program Delivery** (DR
 - **Name:** Demand Response Program Delivery
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRPD
 
 ## 2. Definition

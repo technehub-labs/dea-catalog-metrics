@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partner Onboarding Cycle Time** (POCT)
 - **Name:** Partner Onboarding Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** POCT
 
 ## 2. Definition

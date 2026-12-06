@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Excess & Obsolete Inventory Ratio (Sup
 - **Name:** Excess & Obsolete Inventory Ratio (Supply Chain)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EOIR
 
 ## 2. Definition

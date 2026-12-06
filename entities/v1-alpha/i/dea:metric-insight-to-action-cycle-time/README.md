@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Insight-to-Action Cycle Time** (I2ACT)
 - **Name:** Insight-to-Action Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** I2ACT
 
 ## 2. Definition

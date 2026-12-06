@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rate-Limit Exceeded Events per 1M Call
 - **Name:** Rate-Limit Exceeded Events per 1M Calls
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RLE1M
 
 ## 2. Definition

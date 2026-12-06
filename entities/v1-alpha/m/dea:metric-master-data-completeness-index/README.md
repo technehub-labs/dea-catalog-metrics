@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Master Data Completeness Index** (MDCI
 - **Name:** Master Data Completeness Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDCI
 
 ## 2. Definition

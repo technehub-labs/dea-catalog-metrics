@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lifetime Value to CAC Ratio** (LTV:CAC
 - **Name:** Lifetime Value to CAC Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LTV:CAC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Input Use Efficiency - Nitrogen** (NUE
 - **Name:** Input Use Efficiency - Nitrogen
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NUE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shadow IT Spend Ratio** (SITSR) in the
 - **Name:** Shadow IT Spend Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SITSR
 
 ## 2. Definition

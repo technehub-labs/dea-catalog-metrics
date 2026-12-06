@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Adoption Rate of Change** (ARC) in the
 - **Name:** Adoption Rate of Change
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARC
 
 ## 2. Definition

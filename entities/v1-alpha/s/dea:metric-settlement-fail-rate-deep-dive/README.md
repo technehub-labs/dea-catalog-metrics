@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Settlement Fail Rate (Deep Dive)** (SE
 - **Name:** Settlement Fail Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SEFR-D
 
 ## 2. Definition

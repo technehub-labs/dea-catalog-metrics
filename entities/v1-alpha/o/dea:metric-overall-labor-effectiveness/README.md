@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Overall Labor Effectiveness** (OLE) in
 - **Name:** Overall Labor Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OLE
 
 ## 2. Definition

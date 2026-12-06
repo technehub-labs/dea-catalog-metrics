@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Submittal Approval Cycle Time (Deep Di
 - **Name:** Submittal Approval Cycle Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SACT-C
 
 ## 2. Definition

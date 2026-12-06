@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Dependency Mapping Currency** 
 - **Name:** Service Dependency Mapping Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDMC
 
 ## 2. Definition

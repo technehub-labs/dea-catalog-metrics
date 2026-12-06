@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sulfur Recovery Efficiency** (SRE) in 
 - **Name:** Sulfur Recovery Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trace Sampling Coverage** (TSC) in the
 - **Name:** Trace Sampling Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSC
 
 ## 2. Definition

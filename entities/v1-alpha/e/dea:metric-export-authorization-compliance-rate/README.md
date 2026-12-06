@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Export Authorization Compliance Rate**
 - **Name:** Export Authorization Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EACR
 
 ## 2. Definition

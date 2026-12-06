@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Access Recertification Completion** (A
 - **Name:** Access Recertification Completion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARC-IC
 
 ## 2. Definition

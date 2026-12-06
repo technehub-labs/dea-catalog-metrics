@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Onboard Revenue per Passenger Day** (O
 - **Name:** Onboard Revenue per Passenger Day
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ORPD
 
 ## 2. Definition

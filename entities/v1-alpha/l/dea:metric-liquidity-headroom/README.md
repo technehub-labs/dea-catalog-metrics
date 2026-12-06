@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Liquidity Headroom** (LHR) in the Open
 - **Name:** Liquidity Headroom
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LHR
 
 ## 2. Definition

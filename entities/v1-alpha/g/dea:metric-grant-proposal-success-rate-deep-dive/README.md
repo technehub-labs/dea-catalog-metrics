@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Grant Proposal Success Rate (Deep Dive
 - **Name:** Grant Proposal Success Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GPSR-D
 
 ## 2. Definition

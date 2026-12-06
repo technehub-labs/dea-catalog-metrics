@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Share of Wallet (Deep Dive)**
 - **Name:** Customer Share of Wallet (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSW-D
 
 ## 2. Definition

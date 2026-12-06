@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Accuracy Rate** (DAR) in the Open
 - **Name:** Data Accuracy Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DAR
 
 ## 2. Definition

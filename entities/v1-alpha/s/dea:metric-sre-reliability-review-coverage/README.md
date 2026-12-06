@@ -8,7 +8,7 @@ Candidate Performance Metric record for **SRE Reliability Review Coverage** (SRR
 - **Name:** SRE Reliability Review Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRRC
 
 ## 2. Definition

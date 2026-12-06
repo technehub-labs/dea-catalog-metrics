@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Member Visits per Month (Deep Dive)** 
 - **Name:** Member Visits per Month (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MVM-D
 
 ## 2. Definition

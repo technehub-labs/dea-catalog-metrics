@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cloud Network Segmentation Conformance
 - **Name:** Cloud Network Segmentation Conformance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CNSC
 
 ## 2. Definition

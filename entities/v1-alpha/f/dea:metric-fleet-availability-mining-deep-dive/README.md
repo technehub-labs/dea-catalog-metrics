@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fleet Availability (Mining Deep Dive)*
 - **Name:** Fleet Availability (Mining Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FAM
 
 ## 2. Definition

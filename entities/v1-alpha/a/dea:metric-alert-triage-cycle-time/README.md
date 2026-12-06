@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alert Triage Cycle Time** (ATCT-EF) in
 - **Name:** Alert Triage Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATCT-EF
 
 ## 2. Definition

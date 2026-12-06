@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Retention of Key Talent (Post-Merger)*
 - **Name:** Retention of Key Talent (Post-Merger)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RKTP
 
 ## 2. Definition

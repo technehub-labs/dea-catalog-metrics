@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scrap Cost per Wafer** (SCW) in the Op
 - **Name:** Scrap Cost per Wafer
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCW
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stress Test Scenario Coverage** (STSC)
 - **Name:** Stress Test Scenario Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STSC
 
 ## 2. Definition

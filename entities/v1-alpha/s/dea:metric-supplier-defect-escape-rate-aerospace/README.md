@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Defect Escape Rate (Aerospace
 - **Name:** Supplier Defect Escape Rate (Aerospace)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDER
 
 ## 2. Definition

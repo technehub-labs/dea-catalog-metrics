@@ -8,7 +8,7 @@ Candidate Performance Metric record for **A-B Test Cycle Time** (ABTCT) in the O
 - **Name:** A-B Test Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ABTCT
 
 ## 2. Definition

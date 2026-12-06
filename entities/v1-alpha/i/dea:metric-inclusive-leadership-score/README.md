@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inclusive Leadership Score** (ILS-DEI)
 - **Name:** Inclusive Leadership Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ILS-DEI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Server Utilization** (SVU) in the Open
 - **Name:** Server Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SVU
 
 ## 2. Definition

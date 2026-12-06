@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Program Milestone Slip** (PMS) in the 
 - **Name:** Program Milestone Slip
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMS
 
 ## 2. Definition

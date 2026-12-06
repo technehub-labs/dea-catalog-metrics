@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Burn Rate Alert Precision** (BRA-PREC)
 - **Name:** Burn Rate Alert Precision
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRA-PREC
 
 ## 2. Definition

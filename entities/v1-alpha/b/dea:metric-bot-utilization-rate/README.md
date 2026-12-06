@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bot Utilization Rate** (BUR) in the Op
 - **Name:** Bot Utilization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BUR
 
 ## 2. Definition

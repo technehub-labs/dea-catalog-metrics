@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attendance-to-Capacity Rate (Deep Dive
 - **Name:** Attendance-to-Capacity Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATC-D
 
 ## 2. Definition

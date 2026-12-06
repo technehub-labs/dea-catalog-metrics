@@ -8,7 +8,7 @@ Candidate Performance Metric record for **New Hire Ramp Time (Contact Center)** 
 - **Name:** New Hire Ramp Time (Contact Center)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NHRT-CC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Lead Time - Experiment to Produc
 - **Name:** Model Lead Time - Experiment to Production
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MLTEP
 
 ## 2. Definition

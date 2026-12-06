@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Risk Concentration Index** (
 - **Name:** Portfolio Risk Concentration Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRCI-PPM
 
 ## 2. Definition

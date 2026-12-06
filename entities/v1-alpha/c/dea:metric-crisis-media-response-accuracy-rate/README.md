@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crisis Media Response Accuracy Rate** 
 - **Name:** Crisis Media Response Accuracy Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CMRAR
 
 ## 2. Definition

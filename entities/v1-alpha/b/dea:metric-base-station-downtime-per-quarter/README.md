@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Base Station Downtime per Quarter** (B
 - **Name:** Base Station Downtime per Quarter
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSDT
 
 ## 2. Definition

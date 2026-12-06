@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Independent Model Validation Coverage*
 - **Name:** Independent Model Validation Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IMVC-AI
 
 ## 2. Definition

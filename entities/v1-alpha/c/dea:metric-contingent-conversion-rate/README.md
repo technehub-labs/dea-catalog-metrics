@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contingent Conversion Rate** (CVC) in 
 - **Name:** Contingent Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CVC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Blast Fragmentation Index** (BFI) in t
 - **Name:** Blast Fragmentation Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BFI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Managed Spend Percentage** (MSP) in th
 - **Name:** Managed Spend Percentage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSP
 
 ## 2. Definition

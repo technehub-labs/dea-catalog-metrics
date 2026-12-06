@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Database Lock Cycle Time** (DBLC) in t
 - **Name:** Database Lock Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DBLC
 
 ## 2. Definition

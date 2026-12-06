@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Operating Model Review Cadence Complia
 - **Name:** Operating Model Review Cadence Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OMRCC
 
 ## 2. Definition

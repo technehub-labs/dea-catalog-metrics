@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Franchisee Royalty Collection Rate** (
 - **Name:** Franchisee Royalty Collection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRCR-D
 
 ## 2. Definition

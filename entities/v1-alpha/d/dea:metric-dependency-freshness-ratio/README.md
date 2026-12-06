@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dependency Freshness Ratio** (DFR-CQ) 
 - **Name:** Dependency Freshness Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DFR-CQ
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Delivery Lead Time - Factory to DC (De
 - **Name:** Delivery Lead Time - Factory to DC (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DLT-D
 
 ## 2. Definition

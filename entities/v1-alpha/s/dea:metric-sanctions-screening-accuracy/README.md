@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sanctions Screening Accuracy** (SSA-CM
 - **Name:** Sanctions Screening Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSA-CM
 
 ## 2. Definition

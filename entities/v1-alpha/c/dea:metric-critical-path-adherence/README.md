@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Path Adherence** (CPA-PM) in 
 - **Name:** Critical Path Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPA-PM
 
 ## 2. Definition

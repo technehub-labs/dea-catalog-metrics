@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Backorder Rate** (BOR) in the OpenDEAM
 - **Name:** Backorder Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BOR
 
 ## 2. Definition

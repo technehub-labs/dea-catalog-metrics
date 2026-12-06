@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Equipment Maintenance Uptime (Deep Div
 - **Name:** Equipment Maintenance Uptime (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EMU-D
 
 ## 2. Definition

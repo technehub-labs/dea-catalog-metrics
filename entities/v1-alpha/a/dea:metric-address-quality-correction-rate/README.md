@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Address Quality Correction Rate** (AQC
 - **Name:** Address Quality Correction Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AQC
 
 ## 2. Definition

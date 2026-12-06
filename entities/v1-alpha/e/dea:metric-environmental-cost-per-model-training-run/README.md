@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Environmental Cost per Model Training 
 - **Name:** Environmental Cost per Model Training Run
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ECMTR
 
 ## 2. Definition

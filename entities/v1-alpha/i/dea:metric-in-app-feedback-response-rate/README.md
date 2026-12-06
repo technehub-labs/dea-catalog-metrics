@@ -8,7 +8,7 @@ Candidate Performance Metric record for **In-App Feedback Response Rate** (IFRR-
 - **Name:** In-App Feedback Response Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IFRR-S
 
 ## 2. Definition

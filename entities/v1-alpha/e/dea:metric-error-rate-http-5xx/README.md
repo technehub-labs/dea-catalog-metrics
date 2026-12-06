@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Error Rate (HTTP 5xx)** (ERR5) in the 
 - **Name:** Error Rate (HTTP 5xx)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERR5
 
 ## 2. Definition

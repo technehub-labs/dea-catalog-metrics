@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Success Plan Coverage** (SPC-S) in the
 - **Name:** Success Plan Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPC-S
 
 ## 2. Definition

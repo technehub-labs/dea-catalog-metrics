@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Logistics Delay Time** (LGT) in the Op
 - **Name:** Logistics Delay Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LGT
 
 ## 2. Definition

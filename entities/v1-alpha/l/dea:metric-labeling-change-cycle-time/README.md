@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Labeling Change Cycle Time** (LCCT) in
 - **Name:** Labeling Change Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCCT
 
 ## 2. Definition

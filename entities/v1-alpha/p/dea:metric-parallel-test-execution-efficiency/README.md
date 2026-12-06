@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Parallel Test Execution Efficiency** (
 - **Name:** Parallel Test Execution Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTEE
 
 ## 2. Definition

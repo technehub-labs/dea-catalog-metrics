@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Medication Error Rate** (MER) in the O
 - **Name:** Medication Error Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MER
 
 ## 2. Definition

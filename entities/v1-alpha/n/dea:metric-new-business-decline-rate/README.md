@@ -8,7 +8,7 @@ Candidate Performance Metric record for **New Business Decline Rate** (NBDR) in 
 - **Name:** New Business Decline Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NBDR
 
 ## 2. Definition

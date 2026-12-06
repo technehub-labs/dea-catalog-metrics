@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Visitor Pass Compliance** (VPC) in the
 - **Name:** Visitor Pass Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VPC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Promotion Rate (Deep Dive)** (PRDD) in
 - **Name:** Promotion Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRDD
 
 ## 2. Definition

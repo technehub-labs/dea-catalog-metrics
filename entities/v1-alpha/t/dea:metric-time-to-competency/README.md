@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Competency** (TTC-L) in the Op
 - **Name:** Time to Competency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTC-L
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Innovation Contribution Rate*
 - **Name:** Supplier Innovation Contribution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SICR
 
 ## 2. Definition

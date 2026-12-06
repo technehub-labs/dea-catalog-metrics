@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Usage Effectiveness** (WUE-DC) i
 - **Name:** Water Usage Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WUE-DC
 
 ## 2. Definition

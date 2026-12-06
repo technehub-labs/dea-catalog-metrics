@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Secrets Detected per 1,000 Commits** (
 - **Name:** Secrets Detected per 1,000 Commits
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SD1KC
 
 ## 2. Definition

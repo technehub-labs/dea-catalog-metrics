@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Relative Market Share** (RMS) in the O
 - **Name:** Relative Market Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RMS
 
 ## 2. Definition

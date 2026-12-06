@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Organization Change Fatigue Index** (O
 - **Name:** Organization Change Fatigue Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCFI-OM
 
 ## 2. Definition

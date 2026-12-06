@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Absorption Rate (Market)** (ABSR-RE) i
 - **Name:** Absorption Rate (Market)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ABSR-RE
 
 ## 2. Definition

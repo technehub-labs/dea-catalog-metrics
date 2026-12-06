@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Client Compliance with Prescribed Medi
 - **Name:** Client Compliance with Prescribed Medication
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCPM
 
 ## 2. Definition

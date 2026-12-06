@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Andon Pull Rate** (APR-A) in the OpenD
 - **Name:** Andon Pull Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APR-A
 
 ## 2. Definition

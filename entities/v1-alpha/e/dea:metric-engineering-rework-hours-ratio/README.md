@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Engineering Rework Hours Ratio** (ERHR
 - **Name:** Engineering Rework Hours Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERHR
 
 ## 2. Definition

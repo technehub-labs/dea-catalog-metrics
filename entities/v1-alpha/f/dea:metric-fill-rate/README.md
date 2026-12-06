@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fill Rate** (FR) in the OpenDEAM Metri
 - **Name:** Fill Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FR
 
 ## 2. Definition

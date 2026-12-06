@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Qualification Rate** (SQR) in
 - **Name:** Supplier Qualification Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SQR
 
 ## 2. Definition

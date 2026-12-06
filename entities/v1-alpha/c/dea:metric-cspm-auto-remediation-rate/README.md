@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CSPM Auto-Remediation Rate** (CSPMAR) 
 - **Name:** CSPM Auto-Remediation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSPMAR
 
 ## 2. Definition

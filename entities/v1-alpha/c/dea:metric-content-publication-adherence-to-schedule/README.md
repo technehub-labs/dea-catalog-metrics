@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Content Publication Adherence to Sched
 - **Name:** Content Publication Adherence to Schedule
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPAS
 
 ## 2. Definition

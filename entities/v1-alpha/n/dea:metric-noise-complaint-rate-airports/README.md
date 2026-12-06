@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Noise Complaint Rate (Airports)** (NCR
 - **Name:** Noise Complaint Rate (Airports)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NCR-A
 
 ## 2. Definition

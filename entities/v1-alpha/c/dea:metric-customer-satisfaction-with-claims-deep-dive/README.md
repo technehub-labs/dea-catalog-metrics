@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Satisfaction with Claims (Dee
 - **Name:** Customer Satisfaction with Claims (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSAT-C
 
 ## 2. Definition

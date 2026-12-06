@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Peak Demand Reduction from Programs** 
 - **Name:** Peak Demand Reduction from Programs
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDRP
 
 ## 2. Definition

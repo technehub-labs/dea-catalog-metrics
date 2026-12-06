@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Governance Decision Backlog Age** (GDB
 - **Name:** Governance Decision Backlog Age
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GDBA
 
 ## 2. Definition

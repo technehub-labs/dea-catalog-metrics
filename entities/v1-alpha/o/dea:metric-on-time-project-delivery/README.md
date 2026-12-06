@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Time Project Delivery** (OTPD) in t
 - **Name:** On-Time Project Delivery
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTPD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Assurance Map Coverage** (AMC-GOV) in 
 - **Name:** Assurance Map Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AMC-GOV
 
 ## 2. Definition

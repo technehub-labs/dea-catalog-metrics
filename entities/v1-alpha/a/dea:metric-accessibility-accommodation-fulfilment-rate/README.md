@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Accessibility Accommodation Fulfilment
 - **Name:** Accessibility Accommodation Fulfilment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AAFR
 
 ## 2. Definition

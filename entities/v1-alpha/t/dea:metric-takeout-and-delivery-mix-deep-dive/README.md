@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Takeout and Delivery Mix (Deep Dive)**
 - **Name:** Takeout and Delivery Mix (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDM-D
 
 ## 2. Definition

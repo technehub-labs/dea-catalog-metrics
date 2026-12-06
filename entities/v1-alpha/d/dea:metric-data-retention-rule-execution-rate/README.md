@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Retention Rule Execution Rate** (
 - **Name:** Data Retention Rule Execution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRRER
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passenger Throughput per Gate Hour** (
 - **Name:** Passenger Throughput per Gate Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTGH
 
 ## 2. Definition

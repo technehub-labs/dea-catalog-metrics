@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Residual Risk Acceptance Cycle Time** 
 - **Name:** Residual Risk Acceptance Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRACT
 
 ## 2. Definition

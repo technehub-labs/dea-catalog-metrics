@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Quality of Experience Score (Video Str
 - **Name:** Quality of Experience Score (Video Streaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QoE
 
 ## 2. Definition

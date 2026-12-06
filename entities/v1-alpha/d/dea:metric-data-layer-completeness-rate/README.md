@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Layer Completeness Rate** (DLCR) 
 - **Name:** Data Layer Completeness Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DLCR
 
 ## 2. Definition

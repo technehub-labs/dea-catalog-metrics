@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dividend Payout Consistency** (DPC-BSC
 - **Name:** Dividend Payout Consistency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPC-BSC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Code Churn** (CHN) in the OpenDEAM Met
 - **Name:** Code Churn
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CHN
 
 ## 2. Definition

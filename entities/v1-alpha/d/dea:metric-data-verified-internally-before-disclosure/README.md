@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Verified Internally before Disclo
 - **Name:** Data Verified Internally before Disclosure
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DVID
 
 ## 2. Definition

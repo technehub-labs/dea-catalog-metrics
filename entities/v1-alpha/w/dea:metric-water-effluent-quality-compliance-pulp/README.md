@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Effluent Quality Compliance (Pul
 - **Name:** Water Effluent Quality Compliance (Pulp)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WEQC
 
 ## 2. Definition

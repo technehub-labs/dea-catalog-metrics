@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Offcut Recovery Rate** (ORR) in the Op
 - **Name:** Offcut Recovery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ORR
 
 ## 2. Definition

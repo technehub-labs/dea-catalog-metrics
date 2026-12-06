@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Media Sentiment Score** (MSS-C) in the
 - **Name:** Media Sentiment Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSS-C
 
 ## 2. Definition

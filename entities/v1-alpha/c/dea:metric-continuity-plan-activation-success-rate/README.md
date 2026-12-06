@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Continuity Plan Activation Success Rat
 - **Name:** Continuity Plan Activation Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPASR
 
 ## 2. Definition

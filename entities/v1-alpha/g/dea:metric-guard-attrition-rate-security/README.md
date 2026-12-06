@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Guard Attrition Rate (Security)** (GAR
 - **Name:** Guard Attrition Rate (Security)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GAR
 
 ## 2. Definition

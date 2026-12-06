@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fee Revenue per Deal** (FRPD) in the O
 - **Name:** Fee Revenue per Deal
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRPD
 
 ## 2. Definition

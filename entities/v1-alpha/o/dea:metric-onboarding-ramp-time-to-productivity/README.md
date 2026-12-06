@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Onboarding Ramp Time to Productivity**
 - **Name:** Onboarding Ramp Time to Productivity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ORTP
 
 ## 2. Definition

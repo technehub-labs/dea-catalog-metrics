@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Near Miss Reporting Rate (Construction
 - **Name:** Near Miss Reporting Rate (Construction Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NMRR-D
 
 ## 2. Definition

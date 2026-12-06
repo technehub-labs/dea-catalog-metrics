@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pages per Session** (PPS-WDA) in the O
 - **Name:** Pages per Session
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPS-WDA
 
 ## 2. Definition

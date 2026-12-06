@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Permit Approval Cycle Time (Deep Dive)
 - **Name:** Permit Approval Cycle Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PACTDD
 
 ## 2. Definition

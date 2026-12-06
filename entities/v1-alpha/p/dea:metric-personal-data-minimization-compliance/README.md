@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Personal Data Minimization Compliance*
 - **Name:** Personal Data Minimization Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDMS
 
 ## 2. Definition

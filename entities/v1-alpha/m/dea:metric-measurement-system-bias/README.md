@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Measurement System Bias** (MSB-SS) in 
 - **Name:** Measurement System Bias
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSB-SS
 
 ## 2. Definition

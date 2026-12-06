@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Member Visits per Month** (MVM) in the
 - **Name:** Member Visits per Month
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MVM
 
 ## 2. Definition

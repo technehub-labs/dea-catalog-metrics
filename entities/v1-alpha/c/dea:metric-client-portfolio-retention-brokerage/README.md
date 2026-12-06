@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Client Portfolio Retention (Brokerage)
 - **Name:** Client Portfolio Retention (Brokerage)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPBR
 
 ## 2. Definition

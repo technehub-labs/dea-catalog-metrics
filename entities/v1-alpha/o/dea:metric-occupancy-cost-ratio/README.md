@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Occupancy Cost Ratio** (OCR) in the Op
 - **Name:** Occupancy Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCR
 
 ## 2. Definition

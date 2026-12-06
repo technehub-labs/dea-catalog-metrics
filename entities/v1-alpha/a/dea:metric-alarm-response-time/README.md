@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alarm Response Time** (ALRT) in the Op
 - **Name:** Alarm Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ALRT
 
 ## 2. Definition

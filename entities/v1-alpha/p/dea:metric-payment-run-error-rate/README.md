@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Payment Run Error Rate** (PER) in the 
 - **Name:** Payment Run Error Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PER
 
 ## 2. Definition

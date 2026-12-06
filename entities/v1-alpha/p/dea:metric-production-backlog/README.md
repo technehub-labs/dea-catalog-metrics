@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Production Backlog** (PBL) in the Open
 - **Name:** Production Backlog
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PBL
 
 ## 2. Definition

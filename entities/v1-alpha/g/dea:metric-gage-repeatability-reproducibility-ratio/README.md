@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gage Repeatability & Reproducibility R
 - **Name:** Gage Repeatability & Reproducibility Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GRNR
 
 ## 2. Definition

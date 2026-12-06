@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ground Control Incident Rate** (GCIR) 
 - **Name:** Ground Control Incident Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GCIR
 
 ## 2. Definition

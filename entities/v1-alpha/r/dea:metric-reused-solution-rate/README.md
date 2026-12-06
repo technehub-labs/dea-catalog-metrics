@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reused Solution Rate** (RSR-K) in the 
 - **Name:** Reused Solution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RSR-K
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Overhead Ratio** (OHR) in the OpenDEAM
 - **Name:** Overhead Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OHR
 
 ## 2. Definition

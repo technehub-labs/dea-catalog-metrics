@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Event Budget Variance** (EBV-E) in the
 - **Name:** Event Budget Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EBV-E
 
 ## 2. Definition

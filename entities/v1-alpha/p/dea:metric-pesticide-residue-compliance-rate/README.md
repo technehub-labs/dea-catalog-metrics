@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pesticide Residue Compliance Rate** (P
 - **Name:** Pesticide Residue Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRCR
 
 ## 2. Definition

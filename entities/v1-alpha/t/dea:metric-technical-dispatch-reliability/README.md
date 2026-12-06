@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Technical Dispatch Reliability** (TDR)
 - **Name:** Technical Dispatch Reliability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fraud Ring Detection Yield** (FRDY) in
 - **Name:** Fraud Ring Detection Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRDY
 
 ## 2. Definition

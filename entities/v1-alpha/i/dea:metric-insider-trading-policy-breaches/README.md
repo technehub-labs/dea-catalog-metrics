@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Insider Trading Policy Breaches** (ITP
 - **Name:** Insider Trading Policy Breaches
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITPB
 
 ## 2. Definition

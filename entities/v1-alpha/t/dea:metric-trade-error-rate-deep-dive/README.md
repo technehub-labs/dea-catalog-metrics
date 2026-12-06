@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trade Error Rate (Deep Dive)** (TER-D)
 - **Name:** Trade Error Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TER-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Headcount Plan Attainment** (HPA-FP) i
 - **Name:** Headcount Plan Attainment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HPA-FP
 
 ## 2. Definition

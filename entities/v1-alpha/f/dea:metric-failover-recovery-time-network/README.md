@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Failover Recovery Time (Network)** (FR
 - **Name:** Failover Recovery Time (Network)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRTN
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pharmacist Counsel Rate** (PCR-Ph) in 
 - **Name:** Pharmacist Counsel Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCR-Ph
 
 ## 2. Definition

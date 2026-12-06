@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bid Win Rate** (BWR) in the OpenDEAM M
 - **Name:** Bid Win Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BWR
 
 ## 2. Definition

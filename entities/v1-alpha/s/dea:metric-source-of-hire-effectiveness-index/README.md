@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Source of Hire Effectiveness Index** (
 - **Name:** Source of Hire Effectiveness Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOHEI
 
 ## 2. Definition

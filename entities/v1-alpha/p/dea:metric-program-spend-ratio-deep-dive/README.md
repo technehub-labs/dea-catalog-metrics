@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Program Spend Ratio (Deep Dive)** (PSR
 - **Name:** Program Spend Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSR-D
 
 ## 2. Definition

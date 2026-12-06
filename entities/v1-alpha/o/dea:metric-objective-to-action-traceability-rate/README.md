@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Objective-to-Action Traceability Rate*
 - **Name:** Objective-to-Action Traceability Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTATR
 
 ## 2. Definition

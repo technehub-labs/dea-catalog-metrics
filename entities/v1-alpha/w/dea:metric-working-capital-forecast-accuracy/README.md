@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Working Capital Forecast Accuracy** (W
 - **Name:** Working Capital Forecast Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WCFA
 
 ## 2. Definition

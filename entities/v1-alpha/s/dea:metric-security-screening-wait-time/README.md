@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Screening Wait Time** (SSWT) 
 - **Name:** Security Screening Wait Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSWT
 
 ## 2. Definition

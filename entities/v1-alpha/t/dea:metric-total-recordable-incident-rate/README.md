@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Total Recordable Incident Rate** (TRIR
 - **Name:** Total Recordable Incident Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TRIR
 
 ## 2. Definition

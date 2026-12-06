@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Function Parameter Count Compliance** 
 - **Name:** Function Parameter Count Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPCC
 
 ## 2. Definition

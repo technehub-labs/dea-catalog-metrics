@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Performance Fee at Risk Ratio** (PFARR
 - **Name:** Performance Fee at Risk Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PFARR
 
 ## 2. Definition

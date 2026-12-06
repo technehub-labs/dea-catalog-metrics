@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reviewer Load Balance Index** (RLBI) i
 - **Name:** Reviewer Load Balance Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RLBI
 
 ## 2. Definition

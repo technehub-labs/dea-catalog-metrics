@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Local Market Coverage Rate** (LMCR) in
 - **Name:** Local Market Coverage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LMCR
 
 ## 2. Definition

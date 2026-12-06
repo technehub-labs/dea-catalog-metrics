@@ -8,7 +8,7 @@ Candidate Performance Metric record for **DEI Training Completion Rate** (DEITC)
 - **Name:** DEI Training Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DEITC
 
 ## 2. Definition

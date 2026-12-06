@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Migration Currency Rate** (MCRR) in th
 - **Name:** Migration Currency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCRR
 
 ## 2. Definition

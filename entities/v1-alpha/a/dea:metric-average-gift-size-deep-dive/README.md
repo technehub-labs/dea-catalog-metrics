@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Gift Size (Deep Dive)** (AGS-D
 - **Name:** Average Gift Size (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AGS-D
 
 ## 2. Definition

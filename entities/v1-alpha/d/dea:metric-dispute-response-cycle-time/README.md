@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dispute Response Cycle Time** (DRCT) i
 - **Name:** Dispute Response Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRCT
 
 ## 2. Definition

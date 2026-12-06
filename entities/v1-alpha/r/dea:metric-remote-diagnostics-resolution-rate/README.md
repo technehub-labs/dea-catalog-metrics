@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Remote Diagnostics Resolution Rate** (
 - **Name:** Remote Diagnostics Resolution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDRR-F
 
 ## 2. Definition

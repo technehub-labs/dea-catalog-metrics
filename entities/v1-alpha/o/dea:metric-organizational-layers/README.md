@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Organizational Layers** (ORGL) in the 
 - **Name:** Organizational Layers
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ORGL
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Code Review Coverage (Deep Dive)** (CR
 - **Name:** Code Review Coverage (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRC-PR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Voice of Customer Closed-Loop Rate** (
 - **Name:** Voice of Customer Closed-Loop Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VoCCL
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Site Rework Cost Ratio (Deep Dive)** (
 - **Name:** Site Rework Cost Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRCR-D
 
 ## 2. Definition

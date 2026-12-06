@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Quote-to-Bind Conversion Rate** (QBR) 
 - **Name:** Quote-to-Bind Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QBR
 
 ## 2. Definition

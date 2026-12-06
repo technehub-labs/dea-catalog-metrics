@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Niche Role Search Success Rate** (NRSS
 - **Name:** Niche Role Search Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NRSSR
 
 ## 2. Definition

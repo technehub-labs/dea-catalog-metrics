@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Agent Productivity (Transactions)** (A
 - **Name:** Agent Productivity (Transactions)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APT
 
 ## 2. Definition

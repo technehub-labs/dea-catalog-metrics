@@ -8,7 +8,7 @@ Candidate Performance Metric record for **AI Use Case Approval Cycle Time** (AIA
 - **Name:** AI Use Case Approval Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AIAC
 
 ## 2. Definition

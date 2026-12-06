@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dilution per Funding Round** (DPRF) in
 - **Name:** Dilution per Funding Round
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPRF
 
 ## 2. Definition

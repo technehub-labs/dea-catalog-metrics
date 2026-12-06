@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Channel Coverage of Target Markets** (
 - **Name:** Channel Coverage of Target Markets
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCTM
 
 ## 2. Definition

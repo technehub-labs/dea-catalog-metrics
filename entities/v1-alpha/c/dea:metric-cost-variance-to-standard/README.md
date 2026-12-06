@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost Variance to Standard** (CVS) in t
 - **Name:** Cost Variance to Standard
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CVS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rolling Three-Year Percentile Rank** (
 - **Name:** Rolling Three-Year Percentile Rank
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTYPR
 
 ## 2. Definition

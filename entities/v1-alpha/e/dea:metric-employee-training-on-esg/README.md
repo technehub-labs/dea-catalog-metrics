@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Employee Training on ESG** (ETSG) in t
 - **Name:** Employee Training on ESG
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ETSG
 
 ## 2. Definition

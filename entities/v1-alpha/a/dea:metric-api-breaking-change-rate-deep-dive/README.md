@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Breaking Change Rate (Deep Dive)**
 - **Name:** API Breaking Change Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APIBC
 
 ## 2. Definition

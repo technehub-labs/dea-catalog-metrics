@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk-Adjusted Approval Rate** (RAAR) i
 - **Name:** Risk-Adjusted Approval Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RAAR
 
 ## 2. Definition

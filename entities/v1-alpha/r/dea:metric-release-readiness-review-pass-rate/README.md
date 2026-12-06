@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Release Readiness Review Pass Rate** (
 - **Name:** Release Readiness Review Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRRPR
 
 ## 2. Definition

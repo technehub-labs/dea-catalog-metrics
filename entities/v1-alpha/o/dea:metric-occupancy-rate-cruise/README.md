@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Occupancy Rate (Cruise)** (ORC-S) in t
 - **Name:** Occupancy Rate (Cruise)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ORC-S
 
 ## 2. Definition

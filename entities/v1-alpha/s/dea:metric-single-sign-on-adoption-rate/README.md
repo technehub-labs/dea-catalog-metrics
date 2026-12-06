@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Single Sign-On Adoption Rate** (SSOAR)
 - **Name:** Single Sign-On Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSOAR
 
 ## 2. Definition

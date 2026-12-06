@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Accessibility Compliance Rate (Transit
 - **Name:** Accessibility Compliance Rate (Transit)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACR-T
 
 ## 2. Definition

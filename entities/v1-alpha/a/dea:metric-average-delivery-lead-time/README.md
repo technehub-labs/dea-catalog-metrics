@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Delivery Lead Time** (ADLT) in
 - **Name:** Average Delivery Lead Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADLT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Subject Request Fulfilment Rate**
 - **Name:** Data Subject Request Fulfilment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSRFR
 
 ## 2. Definition

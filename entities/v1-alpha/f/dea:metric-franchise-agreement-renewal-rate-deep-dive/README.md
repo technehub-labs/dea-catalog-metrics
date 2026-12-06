@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Franchise Agreement Renewal Rate (Deep
 - **Name:** Franchise Agreement Renewal Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FARR-D
 
 ## 2. Definition

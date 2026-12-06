@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emergency Evacuation Drill Compliance*
 - **Name:** Emergency Evacuation Drill Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EEDC
 
 ## 2. Definition

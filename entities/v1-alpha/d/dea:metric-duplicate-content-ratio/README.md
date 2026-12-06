@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Duplicate Content Ratio** (DCR-KM) in 
 - **Name:** Duplicate Content Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCR-KM
 
 ## 2. Definition

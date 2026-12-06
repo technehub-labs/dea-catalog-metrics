@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Claim Processing Time** (ACPT)
 - **Name:** Average Claim Processing Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACPT
 
 ## 2. Definition

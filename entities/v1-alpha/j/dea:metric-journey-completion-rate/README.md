@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Journey Completion Rate** (JCR) in the
 - **Name:** Journey Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** JCR
 
 ## 2. Definition

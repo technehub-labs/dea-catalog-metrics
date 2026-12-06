@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scope 1+2 Emissions Reduction** (S12R)
 - **Name:** Scope 1+2 Emissions Reduction
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** S12R
 
 ## 2. Definition

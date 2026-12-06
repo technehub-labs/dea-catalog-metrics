@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Support Cost per Contact** (C
 - **Name:** Customer Support Cost per Contact
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSC
 
 ## 2. Definition

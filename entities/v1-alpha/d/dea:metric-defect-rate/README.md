@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defect Rate** (DR) in the OpenDEAM Met
 - **Name:** Defect Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DR
 
 ## 2. Definition

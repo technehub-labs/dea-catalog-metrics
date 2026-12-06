@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Care Plan Adherence Rate** (CPAR-HC) i
 - **Name:** Care Plan Adherence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPAR-HC
 
 ## 2. Definition

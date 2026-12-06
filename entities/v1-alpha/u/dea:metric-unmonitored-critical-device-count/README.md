@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Unmonitored Critical Device Count** (U
 - **Name:** Unmonitored Critical Device Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UCDC
 
 ## 2. Definition

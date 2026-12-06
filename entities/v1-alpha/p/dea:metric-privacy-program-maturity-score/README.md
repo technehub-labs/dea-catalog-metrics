@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Privacy Program Maturity Score** (PPMS
 - **Name:** Privacy Program Maturity Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPMS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fundraising Efficiency** (FE-N) in the
 - **Name:** Fundraising Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FE-N
 
 ## 2. Definition

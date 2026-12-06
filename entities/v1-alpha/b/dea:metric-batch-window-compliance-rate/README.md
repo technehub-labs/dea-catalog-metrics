@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Batch Window Compliance Rate** (BWCR) 
 - **Name:** Batch Window Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BWCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Engagement Survey Participation Rate**
 - **Name:** Engagement Survey Participation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESPR
 
 ## 2. Definition

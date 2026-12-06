@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Unit Produced** (CPU) in the 
 - **Name:** Cost per Unit Produced
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPU
 
 ## 2. Definition

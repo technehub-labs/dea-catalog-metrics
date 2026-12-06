@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bias Incident Resolution Time** (BIRT)
 - **Name:** Bias Incident Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BIRT
 
 ## 2. Definition

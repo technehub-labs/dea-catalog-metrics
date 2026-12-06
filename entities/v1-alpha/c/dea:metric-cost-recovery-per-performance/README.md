@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost Recovery per Performance** (CRPP)
 - **Name:** Cost Recovery per Performance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRPP
 
 ## 2. Definition

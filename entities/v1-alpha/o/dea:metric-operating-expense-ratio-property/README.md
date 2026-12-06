@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Operating Expense Ratio (Property)** (
 - **Name:** Operating Expense Ratio (Property)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OER-P
 
 ## 2. Definition

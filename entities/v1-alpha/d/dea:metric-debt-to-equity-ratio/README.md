@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Debt-to-Equity Ratio** (D/E) in the Op
 - **Name:** Debt-to-Equity Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** D/E
 
 ## 2. Definition

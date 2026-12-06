@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product Margin per Bundle** (PMPB) in 
 - **Name:** Product Margin per Bundle
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMPB
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Cost per Claim** (VCC) in the O
 - **Name:** Vendor Cost per Claim
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VCC
 
 ## 2. Definition

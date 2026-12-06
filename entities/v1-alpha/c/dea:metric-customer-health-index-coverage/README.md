@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Health Index Coverage** (CHIC
 - **Name:** Customer Health Index Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CHIC
 
 ## 2. Definition

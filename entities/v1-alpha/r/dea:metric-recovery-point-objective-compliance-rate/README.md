@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recovery Point Objective Compliance Ra
 - **Name:** Recovery Point Objective Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPOCR
 
 ## 2. Definition

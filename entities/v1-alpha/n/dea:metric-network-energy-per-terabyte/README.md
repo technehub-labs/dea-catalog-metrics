@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Network Energy per Terabyte** (NET-T) 
 - **Name:** Network Energy per Terabyte
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NET-T
 
 ## 2. Definition

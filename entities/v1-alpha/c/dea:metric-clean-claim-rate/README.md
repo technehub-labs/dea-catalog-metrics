@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Clean Claim Rate** (CCR-H) in the Open
 - **Name:** Clean Claim Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCR-H
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Retail Revenue per Passenger (Deep Div
 - **Name:** Retail Revenue per Passenger (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRPP-D
 
 ## 2. Definition

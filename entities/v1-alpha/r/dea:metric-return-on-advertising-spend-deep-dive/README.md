@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Return on Advertising Spend (Deep Dive
 - **Name:** Return on Advertising Spend (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ROASDD
 
 ## 2. Definition

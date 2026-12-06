@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Network Latency (Site-to-DC)** (M
 - **Name:** Mean Network Latency (Site-to-DC)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MNLS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Integration Count per Application** (I
 - **Name:** Integration Count per Application
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICA
 
 ## 2. Definition

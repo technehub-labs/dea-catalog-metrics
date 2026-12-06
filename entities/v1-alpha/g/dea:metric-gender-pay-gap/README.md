@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gender Pay Gap** (GPG) in the OpenDEAM
 - **Name:** Gender Pay Gap
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GPG
 
 ## 2. Definition

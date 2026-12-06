@@ -8,7 +8,7 @@ Candidate Performance Metric record for **DAU-to-MAU Stickiness (Deep Dive)** (D
 - **Name:** DAU-to-MAU Stickiness (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DMS-D
 
 ## 2. Definition

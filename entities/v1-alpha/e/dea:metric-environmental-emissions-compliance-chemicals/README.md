@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Environmental Emissions Compliance (Ch
 - **Name:** Environmental Emissions Compliance (Chemicals)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EECC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **EV/EBITDA Multiple** (EVEBITDA) in the
 - **Name:** EV/EBITDA Multiple
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EVEBITDA
 
 ## 2. Definition

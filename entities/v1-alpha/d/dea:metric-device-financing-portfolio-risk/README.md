@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Device Financing Portfolio Risk** (DFP
 - **Name:** Device Financing Portfolio Risk
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DFPR
 
 ## 2. Definition

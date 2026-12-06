@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Collections Cost per Dollar Collected*
 - **Name:** Collections Cost per Dollar Collected
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCPDC
 
 ## 2. Definition

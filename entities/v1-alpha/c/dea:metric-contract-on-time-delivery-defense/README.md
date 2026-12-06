@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract On-Time Delivery (Defense)** 
 - **Name:** Contract On-Time Delivery (Defense)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COTD
 
 ## 2. Definition

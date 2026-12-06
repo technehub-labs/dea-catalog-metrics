@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Risk Correlation Mapping Coverag
 - **Name:** Cross-Risk Correlation Mapping Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRCMC
 
 ## 2. Definition

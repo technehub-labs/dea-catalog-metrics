@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Brand Lift (Ad Recall)** (BLAR) in the
 - **Name:** Brand Lift (Ad Recall)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BLAR
 
 ## 2. Definition

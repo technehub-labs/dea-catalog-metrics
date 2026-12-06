@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Purchase Price Variance** (PPV) in the
 - **Name:** Purchase Price Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPV
 
 ## 2. Definition

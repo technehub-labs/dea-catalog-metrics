@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Treatment Plan Compliance Rate (Vet)**
 - **Name:** Treatment Plan Compliance Rate (Vet)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPCR-V
 
 ## 2. Definition

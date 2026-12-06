@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Outcome Review Cadence Compl
 - **Name:** Portfolio Outcome Review Cadence Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PORCC
 
 ## 2. Definition

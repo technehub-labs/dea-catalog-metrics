@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost Performance Index** (CPI) in the 
 - **Name:** Cost Performance Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPI
 
 ## 2. Definition

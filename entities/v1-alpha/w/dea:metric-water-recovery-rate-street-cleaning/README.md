@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Recovery Rate (Street Cleaning)*
 - **Name:** Water Recovery Rate (Street Cleaning)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WRR-S2
 
 ## 2. Definition

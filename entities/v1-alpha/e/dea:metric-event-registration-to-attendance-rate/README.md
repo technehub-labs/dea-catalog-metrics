@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Event Registration-to-Attendance Rate*
 - **Name:** Event Registration-to-Attendance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERAR
 
 ## 2. Definition

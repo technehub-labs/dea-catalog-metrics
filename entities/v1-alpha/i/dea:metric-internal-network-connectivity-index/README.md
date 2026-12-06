@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Internal Network Connectivity Index** 
 - **Name:** Internal Network Connectivity Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** INCI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Priority Escalation Accuracy** (PEA-IT
 - **Name:** Priority Escalation Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PEA-IT
 
 ## 2. Definition

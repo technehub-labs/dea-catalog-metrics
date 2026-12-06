@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Length of Stay (Inpatient)** (
 - **Name:** Average Length of Stay (Inpatient)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ALOSDD
 
 ## 2. Definition

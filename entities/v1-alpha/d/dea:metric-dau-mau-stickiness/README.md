@@ -8,7 +8,7 @@ Candidate Performance Metric record for **DAU/MAU Stickiness** (STICK) in the Op
 - **Name:** DAU/MAU Stickiness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STICK
 
 ## 2. Definition

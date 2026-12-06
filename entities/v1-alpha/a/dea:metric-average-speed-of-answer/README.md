@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Speed of Answer** (ASA) in the
 - **Name:** Average Speed of Answer
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASA
 
 ## 2. Definition

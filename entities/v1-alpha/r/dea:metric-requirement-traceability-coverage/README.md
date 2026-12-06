@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Requirement Traceability Coverage** (R
 - **Name:** Requirement Traceability Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTC-RE
 
 ## 2. Definition

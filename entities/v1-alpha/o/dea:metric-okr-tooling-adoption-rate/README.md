@@ -8,7 +8,7 @@ Candidate Performance Metric record for **OKR Tooling Adoption Rate** (OTAR) in 
 - **Name:** OKR Tooling Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTAR
 
 ## 2. Definition

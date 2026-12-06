@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Self-Service Resolution Rate (Knowledg
 - **Name:** Self-Service Resolution Rate (Knowledge)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSRR-KM
 
 ## 2. Definition

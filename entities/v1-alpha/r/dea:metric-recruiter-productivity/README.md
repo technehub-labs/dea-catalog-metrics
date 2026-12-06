@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recruiter Productivity** (RPR-S) in th
 - **Name:** Recruiter Productivity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPR-S
 
 ## 2. Definition

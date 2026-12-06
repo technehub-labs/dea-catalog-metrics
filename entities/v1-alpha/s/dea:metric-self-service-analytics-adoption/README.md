@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Self-Service Analytics Adoption** (SSA
 - **Name:** Self-Service Analytics Adoption
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSAA
 
 ## 2. Definition

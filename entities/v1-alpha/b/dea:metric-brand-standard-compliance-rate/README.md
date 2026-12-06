@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Brand Standard Compliance Rate** (BSCR
 - **Name:** Brand Standard Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSCR
 
 ## 2. Definition

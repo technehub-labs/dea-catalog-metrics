@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sponsorship Revenue Fulfilment Rate** 
 - **Name:** Sponsorship Revenue Fulfilment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRFR
 
 ## 2. Definition

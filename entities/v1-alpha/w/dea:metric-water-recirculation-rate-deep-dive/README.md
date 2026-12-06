@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Recirculation Rate (Deep Dive)**
 - **Name:** Water Recirculation Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WRR-M
 
 ## 2. Definition

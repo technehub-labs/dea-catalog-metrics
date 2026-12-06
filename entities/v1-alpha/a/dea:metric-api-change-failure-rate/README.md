@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Change Failure Rate** (APICFR) in 
 - **Name:** API Change Failure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APICFR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partner-Initiated Pipeline Ratio** (PI
 - **Name:** Partner-Initiated Pipeline Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIPR
 
 ## 2. Definition

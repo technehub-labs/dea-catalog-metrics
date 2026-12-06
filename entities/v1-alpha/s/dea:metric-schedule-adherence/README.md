@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Schedule Adherence** (SA) in the OpenD
 - **Name:** Schedule Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SA
 
 ## 2. Definition

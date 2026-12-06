@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Spares Fill Rate (Defense)** (SFR-D) i
 - **Name:** Spares Fill Rate (Defense)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SFR-D
 
 ## 2. Definition

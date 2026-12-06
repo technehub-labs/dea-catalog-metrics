@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Containment Actions Automation Rate** 
 - **Name:** Containment Actions Automation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAAR-SOC
 
 ## 2. Definition

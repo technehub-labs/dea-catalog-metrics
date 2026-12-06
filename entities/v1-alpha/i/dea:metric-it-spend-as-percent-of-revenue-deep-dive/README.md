@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IT Spend as Percent of Revenue (Deep D
 - **Name:** IT Spend as Percent of Revenue (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITSPR-D
 
 ## 2. Definition

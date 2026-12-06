@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Capability Index (Cp)** (CPSIX
 - **Name:** Process Capability Index (Cp)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPSIX
 
 ## 2. Definition

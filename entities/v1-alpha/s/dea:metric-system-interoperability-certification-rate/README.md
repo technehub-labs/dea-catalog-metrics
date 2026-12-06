@@ -8,7 +8,7 @@ Candidate Performance Metric record for **System Interoperability Certification 
 - **Name:** System Interoperability Certification Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SICR
 
 ## 2. Definition

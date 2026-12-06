@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Time Delivery Rate** (ODR) in the O
 - **Name:** On-Time Delivery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ODR
 
 ## 2. Definition

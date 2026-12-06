@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defect Density** (DD) in the OpenDEAM 
 - **Name:** Defect Density
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DD
 
 ## 2. Definition

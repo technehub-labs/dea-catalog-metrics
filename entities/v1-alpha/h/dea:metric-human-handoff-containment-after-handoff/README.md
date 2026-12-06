@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Human Handoff Containment after Handof
 - **Name:** Human Handoff Containment after Handoff
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HCHH
 
 ## 2. Definition

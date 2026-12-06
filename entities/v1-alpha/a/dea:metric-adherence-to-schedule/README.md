@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Adherence to Schedule** (SCH-AD) in th
 - **Name:** Adherence to Schedule
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCH-AD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Invoice Touchless Processing Rate** (I
 - **Name:** Invoice Touchless Processing Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITPR
 
 ## 2. Definition

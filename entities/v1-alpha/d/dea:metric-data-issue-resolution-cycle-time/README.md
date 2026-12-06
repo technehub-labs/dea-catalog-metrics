@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Issue Resolution Cycle Time** (DI
 - **Name:** Data Issue Resolution Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DIRC
 
 ## 2. Definition

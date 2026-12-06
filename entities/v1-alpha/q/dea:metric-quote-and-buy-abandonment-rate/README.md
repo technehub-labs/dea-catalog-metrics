@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Quote and Buy Abandonment Rate** (QBAR
 - **Name:** Quote and Buy Abandonment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QBAR
 
 ## 2. Definition

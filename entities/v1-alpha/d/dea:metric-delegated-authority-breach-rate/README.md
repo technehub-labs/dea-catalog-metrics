@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Delegated Authority Breach Rate** (DAB
 - **Name:** Delegated Authority Breach Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DABR
 
 ## 2. Definition

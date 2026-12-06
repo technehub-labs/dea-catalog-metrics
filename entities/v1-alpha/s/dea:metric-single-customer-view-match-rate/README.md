@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Single Customer View Match Rate** (SCV
 - **Name:** Single Customer View Match Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCVM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reference Data Currency** (REFDC) in t
 - **Name:** Reference Data Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** REFDC
 
 ## 2. Definition

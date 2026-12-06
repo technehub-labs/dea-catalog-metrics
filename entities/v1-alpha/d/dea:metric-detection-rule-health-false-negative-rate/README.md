@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Detection Rule Health - False Negative
 - **Name:** Detection Rule Health - False Negative Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRHFN
 
 ## 2. Definition

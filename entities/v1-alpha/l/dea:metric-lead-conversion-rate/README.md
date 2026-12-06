@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lead Conversion Rate** (LCR) in the Op
 - **Name:** Lead Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCR
 
 ## 2. Definition

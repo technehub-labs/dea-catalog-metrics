@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Intel-to-Rule Cycle Time** (ITRCT) in 
 - **Name:** Intel-to-Rule Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITRCT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Discrimination Complaint Resolution Ti
 - **Name:** Discrimination Complaint Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCRT
 
 ## 2. Definition

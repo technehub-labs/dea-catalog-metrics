@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Budget Overrun Rate** (BOR) in the Ope
 - **Name:** Budget Overrun Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BOR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alert Triage Accuracy** (ATA-SOC) in t
 - **Name:** Alert Triage Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATA-SOC
 
 ## 2. Definition

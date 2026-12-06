@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Awareness Training Completion
 - **Name:** Security Awareness Training Completion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SATC
 
 ## 2. Definition

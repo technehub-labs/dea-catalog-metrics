@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Picks per Labor Hour** (PPH) in the Op
 - **Name:** Picks per Labor Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPH
 
 ## 2. Definition

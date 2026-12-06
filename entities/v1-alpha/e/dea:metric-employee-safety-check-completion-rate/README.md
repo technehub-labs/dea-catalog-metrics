@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Employee Safety Check Completion Rate*
 - **Name:** Employee Safety Check Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESCCR
 
 ## 2. Definition

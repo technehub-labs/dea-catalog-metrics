@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Detect - Security** (MTTD
 - **Name:** Mean Time to Detect - Security
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTTD-S
 
 ## 2. Definition

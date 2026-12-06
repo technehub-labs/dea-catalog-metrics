@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Post-Mortem Completion Rate**
 - **Name:** Incident Post-Mortem Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IPMCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Interdependency Visibility Rate** (IVR
 - **Name:** Interdependency Visibility Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IVR-P
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Streaming Churn Rate (Deep Dive)** (SC
 - **Name:** Streaming Churn Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCR-S
 
 ## 2. Definition

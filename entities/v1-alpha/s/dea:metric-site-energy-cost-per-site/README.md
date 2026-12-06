@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Site Energy Cost per Site** (SECS) in 
 - **Name:** Site Energy Cost per Site
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SECS
 
 ## 2. Definition

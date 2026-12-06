@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Total Value to Paid-In Ratio (Private)
 - **Name:** Total Value to Paid-In Ratio (Private)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TVPI
 
 ## 2. Definition

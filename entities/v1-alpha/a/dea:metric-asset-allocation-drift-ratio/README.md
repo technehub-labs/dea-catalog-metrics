@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Allocation Drift Ratio** (AADR-I
 - **Name:** Asset Allocation Drift Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AADR-IM
 
 ## 2. Definition

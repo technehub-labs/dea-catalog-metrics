@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cloud Misconfiguration Density** (CMDE
 - **Name:** Cloud Misconfiguration Density
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CMDEN
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Breaking Change Density** (APBCD) 
 - **Name:** API Breaking Change Density
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APBCD
 
 ## 2. Definition

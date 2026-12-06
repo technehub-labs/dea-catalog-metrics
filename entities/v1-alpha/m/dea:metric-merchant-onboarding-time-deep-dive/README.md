@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Merchant Onboarding Time (Deep Dive)**
 - **Name:** Merchant Onboarding Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MOT-D
 
 ## 2. Definition

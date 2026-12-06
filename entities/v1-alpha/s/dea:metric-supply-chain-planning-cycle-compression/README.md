@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supply Chain Planning Cycle Compressio
 - **Name:** Supply Chain Planning Cycle Compression
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCPC
 
 ## 2. Definition

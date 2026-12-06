@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Exposure Window of Vulnerabilitie
 - **Name:** Mean Exposure Window of Vulnerabilities
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MEV
 
 ## 2. Definition

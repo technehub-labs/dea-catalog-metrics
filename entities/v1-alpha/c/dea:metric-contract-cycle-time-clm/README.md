@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract Cycle Time (CLM)** (CCT-CL) i
 - **Name:** Contract Cycle Time (CLM)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCT-CL
 
 ## 2. Definition

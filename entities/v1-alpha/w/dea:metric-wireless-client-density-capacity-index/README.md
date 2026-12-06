@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Wireless Client Density Capacity Index
 - **Name:** Wireless Client Density Capacity Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WCDI
 
 ## 2. Definition

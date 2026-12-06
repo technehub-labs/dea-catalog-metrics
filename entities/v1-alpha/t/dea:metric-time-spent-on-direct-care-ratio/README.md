@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time Spent on Direct Care Ratio** (TSD
 - **Name:** Time Spent on Direct Care Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSDC
 
 ## 2. Definition

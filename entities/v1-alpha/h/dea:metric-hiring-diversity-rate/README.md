@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hiring Diversity Rate** (HDR-D) in the
 - **Name:** Hiring Diversity Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HDR-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hit Rate (Winning Positions)** (HRWP) 
 - **Name:** Hit Rate (Winning Positions)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HRWP
 
 ## 2. Definition

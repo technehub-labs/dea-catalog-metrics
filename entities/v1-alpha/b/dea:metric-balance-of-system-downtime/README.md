@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Balance of System Downtime** (BOSD) in
 - **Name:** Balance of System Downtime
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BOSD
 
 ## 2. Definition

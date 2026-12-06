@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vessel On-Time Arrival Rate (Deep Dive
 - **Name:** Vessel On-Time Arrival Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VOTA-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Return Book Rate (Publishing)** (RBR-P
 - **Name:** Return Book Rate (Publishing)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RBR-P
 
 ## 2. Definition

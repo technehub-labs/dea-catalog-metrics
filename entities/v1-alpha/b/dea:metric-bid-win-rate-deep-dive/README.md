@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bid Win Rate (Deep Dive)** (BWRDD) in 
 - **Name:** Bid Win Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BWRDD
 
 ## 2. Definition

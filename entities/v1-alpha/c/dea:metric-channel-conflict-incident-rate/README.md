@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Channel Conflict Incident Rate** (CCIR
 - **Name:** Channel Conflict Incident Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCIR
 
 ## 2. Definition

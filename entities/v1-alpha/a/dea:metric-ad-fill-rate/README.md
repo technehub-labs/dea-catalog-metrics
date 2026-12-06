@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ad Fill Rate** (AFR) in the OpenDEAM M
 - **Name:** Ad Fill Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AFR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Cycle Time (Deep Dive)** (OCTDD)
 - **Name:** Order Cycle Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCTDD
 
 ## 2. Definition

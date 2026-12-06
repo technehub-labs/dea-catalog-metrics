@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Misanswer Rate (Chatbot)** (MAR-CB) in
 - **Name:** Misanswer Rate (Chatbot)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MAR-CB
 
 ## 2. Definition

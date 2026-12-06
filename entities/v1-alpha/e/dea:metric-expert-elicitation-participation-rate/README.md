@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Expert Elicitation Participation Rate*
 - **Name:** Expert Elicitation Participation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EEPR
 
 ## 2. Definition

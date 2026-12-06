@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Enrolled Learner** (CPEL) in 
 - **Name:** Cost per Enrolled Learner
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPEL
 
 ## 2. Definition

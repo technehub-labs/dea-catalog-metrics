@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Flaky Test Rate** (FTR-CI) in the Open
 - **Name:** Flaky Test Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTR-CI
 
 ## 2. Definition

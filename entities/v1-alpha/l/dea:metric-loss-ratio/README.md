@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loss Ratio** (LR) in the OpenDEAM Metr
 - **Name:** Loss Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LR
 
 ## 2. Definition

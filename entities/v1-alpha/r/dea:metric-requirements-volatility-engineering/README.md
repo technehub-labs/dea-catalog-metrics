@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Requirements Volatility (Engineering)*
 - **Name:** Requirements Volatility (Engineering)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RV-E
 
 ## 2. Definition

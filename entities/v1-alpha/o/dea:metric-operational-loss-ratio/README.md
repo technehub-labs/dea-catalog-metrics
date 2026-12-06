@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Operational Loss Ratio** (OLR) in the 
 - **Name:** Operational Loss Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OLR
 
 ## 2. Definition

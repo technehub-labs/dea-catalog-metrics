@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Procurement Cycle Time (Government)** 
 - **Name:** Procurement Cycle Time (Government)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCT-G
 
 ## 2. Definition

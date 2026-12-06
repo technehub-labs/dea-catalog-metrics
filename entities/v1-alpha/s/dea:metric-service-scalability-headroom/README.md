@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Scalability Headroom** (SSH-SA
 - **Name:** Service Scalability Headroom
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSH-SA
 
 ## 2. Definition

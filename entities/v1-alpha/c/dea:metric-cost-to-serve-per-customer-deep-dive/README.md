@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost to Serve per Customer (Deep Dive)
 - **Name:** Cost to Serve per Customer (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTSCD
 
 ## 2. Definition

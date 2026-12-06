@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Schema Migration Failure Rate** (SMFR)
 - **Name:** Schema Migration Failure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SMFR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Information Ratio** (IR) in the OpenDE
 - **Name:** Information Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IR
 
 ## 2. Definition

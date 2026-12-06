@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Blocked Time Ratio** (BTR-AG) in the O
 - **Name:** Blocked Time Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BTR-AG
 
 ## 2. Definition

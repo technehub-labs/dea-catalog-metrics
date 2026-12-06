@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Price Protection Payout Ratio** (PPPR)
 - **Name:** Price Protection Payout Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPPR
 
 ## 2. Definition

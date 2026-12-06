@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Earnings Loss from Absence** (ELA) in 
 - **Name:** Earnings Loss from Absence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ELA
 
 ## 2. Definition

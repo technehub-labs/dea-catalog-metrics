@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Facility SLA Attainment (Deep Dive)** 
 - **Name:** Facility SLA Attainment (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSLA-D
 
 ## 2. Definition

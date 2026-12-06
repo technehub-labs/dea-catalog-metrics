@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Security Test Coverage** (APSTC) i
 - **Name:** API Security Test Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APSTC
 
 ## 2. Definition

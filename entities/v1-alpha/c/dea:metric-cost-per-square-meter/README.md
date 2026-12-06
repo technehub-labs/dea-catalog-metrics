@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Square Meter** (CPSM) in the 
 - **Name:** Cost per Square Meter
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPSM
 
 ## 2. Definition

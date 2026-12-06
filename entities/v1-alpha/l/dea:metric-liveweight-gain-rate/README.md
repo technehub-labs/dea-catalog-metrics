@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Liveweight Gain Rate** (LWG) in the Op
 - **Name:** Liveweight Gain Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LWG
 
 ## 2. Definition

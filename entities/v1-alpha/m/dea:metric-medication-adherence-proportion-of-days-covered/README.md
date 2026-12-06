@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Medication Adherence - Proportion of D
 - **Name:** Medication Adherence - Proportion of Days Covered
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Feature Parity Time to Competitor** (F
 - **Name:** Feature Parity Time to Competitor
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPTC
 
 ## 2. Definition

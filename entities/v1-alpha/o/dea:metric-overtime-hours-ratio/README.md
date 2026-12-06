@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Overtime Hours Ratio** (OHR-WF) in the
 - **Name:** Overtime Hours Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OHR-WF
 
 ## 2. Definition

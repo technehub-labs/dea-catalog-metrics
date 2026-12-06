@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hospital-Acquired Pressure Injury Rate
 - **Name:** Hospital-Acquired Pressure Injury Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HAPIR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **SAST Pipeline Coverage** (SASTPC) in t
 - **Name:** SAST Pipeline Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SASTPC
 
 ## 2. Definition

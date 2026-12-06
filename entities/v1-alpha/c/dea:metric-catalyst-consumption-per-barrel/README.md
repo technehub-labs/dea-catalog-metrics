@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Catalyst Consumption per Barrel** (CCP
 - **Name:** Catalyst Consumption per Barrel
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCPB
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Technical Debt Ratio (Deep Dive)** (TD
 - **Name:** Technical Debt Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDR-SA
 
 ## 2. Definition

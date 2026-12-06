@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Takt Time** (TAKT) in the OpenDEAM Met
 - **Name:** Takt Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TAKT
 
 ## 2. Definition

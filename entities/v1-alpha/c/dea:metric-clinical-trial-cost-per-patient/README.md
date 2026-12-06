@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Clinical Trial Cost per Patient** (CTC
 - **Name:** Clinical Trial Cost per Patient
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTCP
 
 ## 2. Definition

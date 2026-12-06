@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Accessibility Accommodation Fulfilment
 - **Name:** Accessibility Accommodation Fulfilment Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AAFT-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Account** (CPA) in the OpenDE
 - **Name:** Cost per Account
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPA
 
 ## 2. Definition

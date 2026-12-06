@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Losses and Gains Variance (Refining)**
 - **Name:** Losses and Gains Variance (Refining)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LGV
 
 ## 2. Definition

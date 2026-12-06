@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Spares Availability (Defense)** (SAD) 
 - **Name:** Spares Availability (Defense)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAD
 
 ## 2. Definition

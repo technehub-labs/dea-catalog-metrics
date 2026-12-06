@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Level Objective Attainment** (
 - **Name:** Service Level Objective Attainment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLOA
 
 ## 2. Definition

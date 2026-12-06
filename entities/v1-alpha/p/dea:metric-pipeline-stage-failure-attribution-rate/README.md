@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pipeline Stage Failure Attribution Rat
 - **Name:** Pipeline Stage Failure Attribution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSFAR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Source-to-Target Conformance Rate** (S
 - **Name:** Source-to-Target Conformance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STCR
 
 ## 2. Definition

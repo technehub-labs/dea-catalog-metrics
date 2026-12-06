@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Refinery Utilization Rate** (RUR) in t
 - **Name:** Refinery Utilization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RUR
 
 ## 2. Definition

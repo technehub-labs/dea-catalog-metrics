@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cyclomatic Complexity Threshold Compli
 - **Name:** Cyclomatic Complexity Threshold Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCTC-SA
 
 ## 2. Definition

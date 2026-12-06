@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fixed Asset Turnover** (FAT) in the Op
 - **Name:** Fixed Asset Turnover
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FAT
 
 ## 2. Definition

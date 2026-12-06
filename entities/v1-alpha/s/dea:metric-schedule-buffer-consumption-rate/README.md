@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Schedule Buffer Consumption Rate** (SB
 - **Name:** Schedule Buffer Consumption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SBCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deliveries per Route** (DPR) in the Op
 - **Name:** Deliveries per Route
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPR
 
 ## 2. Definition

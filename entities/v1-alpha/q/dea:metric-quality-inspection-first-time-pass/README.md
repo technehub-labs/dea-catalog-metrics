@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Quality Inspection First-Time Pass** (
 - **Name:** Quality Inspection First-Time Pass
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QIFP
 
 ## 2. Definition

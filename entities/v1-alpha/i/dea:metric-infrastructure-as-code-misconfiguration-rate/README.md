@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Infrastructure-as-Code Misconfiguratio
 - **Name:** Infrastructure-as-Code Misconfiguration Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IaCMR
 
 ## 2. Definition

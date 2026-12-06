@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue Growth Rate (Deep Dive)** (RGR
 - **Name:** Revenue Growth Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RGR-D
 
 ## 2. Definition

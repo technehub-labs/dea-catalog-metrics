@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defect Escape Rate** (DER) in the Open
 - **Name:** Defect Escape Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DER
 
 ## 2. Definition

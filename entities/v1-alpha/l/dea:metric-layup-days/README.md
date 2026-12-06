@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Layup Days** (LUD) in the OpenDEAM Met
 - **Name:** Layup Days
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LUD
 
 ## 2. Definition

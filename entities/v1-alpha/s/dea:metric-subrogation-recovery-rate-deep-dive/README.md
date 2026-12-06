@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Subrogation Recovery Rate (Deep Dive)*
 - **Name:** Subrogation Recovery Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRR-D
 
 ## 2. Definition

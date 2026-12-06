@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Renewal Notice Compliance Rate** (RNCR
 - **Name:** Renewal Notice Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RNCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cart Abandonment Rate** (CAR) in the O
 - **Name:** Cart Abandonment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAR
 
 ## 2. Definition

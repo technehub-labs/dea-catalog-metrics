@@ -8,7 +8,7 @@ Candidate Performance Metric record for **LTV-to-CAC Ratio (Deep Dive)** (LTVCRD
 - **Name:** LTV-to-CAC Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LTVCRD
 
 ## 2. Definition

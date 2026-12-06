@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Exception Approval Rate at Governance*
 - **Name:** Exception Approval Rate at Governance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EARG
 
 ## 2. Definition

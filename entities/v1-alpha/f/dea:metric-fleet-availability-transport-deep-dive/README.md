@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fleet Availability (Transport) (Deep D
 - **Name:** Fleet Availability (Transport) (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FADD
 
 ## 2. Definition

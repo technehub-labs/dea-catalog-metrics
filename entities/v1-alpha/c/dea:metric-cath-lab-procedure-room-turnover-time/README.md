@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cath Lab / Procedure Room Turnover Tim
 - **Name:** Cath Lab / Procedure Room Turnover Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLRT
 
 ## 2. Definition

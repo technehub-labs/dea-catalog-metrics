@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Payment Terms Advantage Ratio** (PTAR-
 - **Name:** Payment Terms Advantage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTAR-SS
 
 ## 2. Definition

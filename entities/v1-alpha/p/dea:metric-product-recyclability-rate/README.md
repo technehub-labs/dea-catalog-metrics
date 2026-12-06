@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product Recyclability Rate** (PRR2) in
 - **Name:** Product Recyclability Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRR2
 
 ## 2. Definition

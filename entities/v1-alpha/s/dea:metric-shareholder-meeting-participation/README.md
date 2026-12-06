@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shareholder Meeting Participation** (S
 - **Name:** Shareholder Meeting Participation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SMP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Complaints per 1,000 Passengers** (CPP
 - **Name:** Complaints per 1,000 Passengers
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Space Cost per Workstation** (SCPW) in
 - **Name:** Space Cost per Workstation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCPW
 
 ## 2. Definition

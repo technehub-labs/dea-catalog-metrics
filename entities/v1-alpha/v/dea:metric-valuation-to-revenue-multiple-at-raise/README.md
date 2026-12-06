@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Valuation-to-Revenue Multiple at Raise
 - **Name:** Valuation-to-Revenue Multiple at Raise
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VRMR
 
 ## 2. Definition

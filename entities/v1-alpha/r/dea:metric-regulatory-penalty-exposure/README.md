@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Penalty Exposure** (RPE) in
 - **Name:** Regulatory Penalty Exposure
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategic Resilience Buffer Index** (S
 - **Name:** Strategic Resilience Buffer Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRBI
 
 ## 2. Definition

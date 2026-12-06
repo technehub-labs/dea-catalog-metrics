@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Drift Alert Response Time** (MDA
 - **Name:** Model Drift Alert Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDART
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Payment Processing Uptime** (PPU) in t
 - **Name:** Payment Processing Uptime
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPU
 
 ## 2. Definition

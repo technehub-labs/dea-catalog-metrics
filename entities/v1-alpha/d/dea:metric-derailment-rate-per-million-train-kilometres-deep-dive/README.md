@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Derailment Rate per Million Train Kilo
 - **Name:** Derailment Rate per Million Train Kilometres (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRMTK
 
 ## 2. Definition

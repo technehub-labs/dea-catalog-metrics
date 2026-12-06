@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Device Survival Rate** (DSR) in the Op
 - **Name:** Device Survival Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSR
 
 ## 2. Definition

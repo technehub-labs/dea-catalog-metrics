@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Forecast Accuracy (Revenue)** (FAR) in
 - **Name:** Forecast Accuracy (Revenue)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FAR
 
 ## 2. Definition

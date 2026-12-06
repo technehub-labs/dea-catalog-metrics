@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emergency Release Ratio** (ERR-RM) in 
 - **Name:** Emergency Release Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERR-RM
 
 ## 2. Definition

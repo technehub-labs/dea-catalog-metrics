@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Billable Utilization Rate** (BUR) in t
 - **Name:** Billable Utilization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BUR
 
 ## 2. Definition

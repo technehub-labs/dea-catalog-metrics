@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Campaign Launch On-Time Rate (Ads)** (
 - **Name:** Campaign Launch On-Time Rate (Ads)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLOT
 
 ## 2. Definition

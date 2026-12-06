@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Aircraft on Ground Recovery Time** (AO
 - **Name:** Aircraft on Ground Recovery Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AOGRT
 
 ## 2. Definition

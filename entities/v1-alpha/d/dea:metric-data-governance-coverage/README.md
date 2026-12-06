@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Governance Coverage** (DGC) in th
 - **Name:** Data Governance Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DGC
 
 ## 2. Definition

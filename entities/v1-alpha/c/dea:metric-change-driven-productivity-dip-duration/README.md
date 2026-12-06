@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Change-Driven Productivity Dip Duratio
 - **Name:** Change-Driven Productivity Dip Duration
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPDD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Community Investment Ratio** (CIR2) in
 - **Name:** Community Investment Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIR2
 
 ## 2. Definition

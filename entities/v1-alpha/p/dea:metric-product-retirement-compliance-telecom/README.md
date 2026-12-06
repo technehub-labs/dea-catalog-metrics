@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product Retirement Compliance (Telecom
 - **Name:** Product Retirement Compliance (Telecom)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRCT
 
 ## 2. Definition

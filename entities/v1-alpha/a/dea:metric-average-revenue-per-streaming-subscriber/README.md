@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Revenue per Streaming Subscrib
 - **Name:** Average Revenue per Streaming Subscriber
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARPS
 
 ## 2. Definition

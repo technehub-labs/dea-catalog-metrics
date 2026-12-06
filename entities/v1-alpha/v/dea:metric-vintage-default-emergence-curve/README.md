@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vintage Default Emergence Curve** (VDE
 - **Name:** Vintage Default Emergence Curve
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VDEC
 
 ## 2. Definition

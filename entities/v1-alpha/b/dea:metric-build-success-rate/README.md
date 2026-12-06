@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Build Success Rate** (BSR) in the Open
 - **Name:** Build Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSR
 
 ## 2. Definition

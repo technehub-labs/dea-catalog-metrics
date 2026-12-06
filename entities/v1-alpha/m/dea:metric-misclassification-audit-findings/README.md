@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Misclassification Audit Findings** (MA
 - **Name:** Misclassification Audit Findings
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MAF
 
 ## 2. Definition

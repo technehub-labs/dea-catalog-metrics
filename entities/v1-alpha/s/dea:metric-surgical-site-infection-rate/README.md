@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Surgical Site Infection Rate** (SSIR-H
 - **Name:** Surgical Site Infection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSIR-HC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Failure Recurrence Rate** (AFR) 
 - **Name:** Asset Failure Recurrence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AFR
 
 ## 2. Definition

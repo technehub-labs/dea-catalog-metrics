@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Peer Review Turnaround Time** (PRTT-SD
 - **Name:** Peer Review Turnaround Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRTT-SD
 
 ## 2. Definition

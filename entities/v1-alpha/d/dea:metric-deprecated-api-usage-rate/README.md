@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deprecated API Usage Rate** (DAUR) in 
 - **Name:** Deprecated API Usage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DAUR
 
 ## 2. Definition

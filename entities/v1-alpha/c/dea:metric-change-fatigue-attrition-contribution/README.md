@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Change Fatigue Attrition Contribution*
 - **Name:** Change Fatigue Attrition Contribution
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFAC
 
 ## 2. Definition

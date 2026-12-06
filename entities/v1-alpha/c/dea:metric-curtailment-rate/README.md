@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Curtailment Rate** (CR-E) in the OpenD
 - **Name:** Curtailment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CR-E
 
 ## 2. Definition

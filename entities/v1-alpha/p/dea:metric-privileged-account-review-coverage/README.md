@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Privileged Account Review Coverage** (
 - **Name:** Privileged Account Review Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PARC
 
 ## 2. Definition

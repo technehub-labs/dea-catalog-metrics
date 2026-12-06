@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Weighted Average Cost of Capital** (WA
 - **Name:** Weighted Average Cost of Capital
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WACC
 
 ## 2. Definition

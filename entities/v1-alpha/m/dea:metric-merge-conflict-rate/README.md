@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Merge Conflict Rate** (MCR-SD) in the 
 - **Name:** Merge Conflict Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCR-SD
 
 ## 2. Definition

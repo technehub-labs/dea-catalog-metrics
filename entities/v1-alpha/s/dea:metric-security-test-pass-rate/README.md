@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Test Pass Rate** (STPR) in th
 - **Name:** Security Test Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STPR
 
 ## 2. Definition

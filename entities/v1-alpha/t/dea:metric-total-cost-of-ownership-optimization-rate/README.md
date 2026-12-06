@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Total Cost of Ownership Optimization R
 - **Name:** Total Cost of Ownership Optimization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCOOR
 
 ## 2. Definition

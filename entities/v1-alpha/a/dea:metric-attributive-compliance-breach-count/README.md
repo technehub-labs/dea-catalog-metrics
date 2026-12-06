@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attributive Compliance Breach Count** 
 - **Name:** Attributive Compliance Breach Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACBC
 
 ## 2. Definition

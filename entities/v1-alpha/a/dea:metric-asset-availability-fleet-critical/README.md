@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Availability (Fleet Critical)** 
 - **Name:** Asset Availability (Fleet Critical)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AAFC
 
 ## 2. Definition

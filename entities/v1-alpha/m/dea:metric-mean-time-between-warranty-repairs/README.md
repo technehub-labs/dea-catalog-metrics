@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time between Warranty Repairs** (
 - **Name:** Mean Time between Warranty Repairs
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTBWR
 
 ## 2. Definition

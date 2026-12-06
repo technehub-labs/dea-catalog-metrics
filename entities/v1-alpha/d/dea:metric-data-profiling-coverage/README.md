@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Profiling Coverage** (DPROFC) in 
 - **Name:** Data Profiling Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPROFC
 
 ## 2. Definition

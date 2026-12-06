@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Excessive Entitlement Revocation Rate*
 - **Name:** Excessive Entitlement Revocation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EERR-IAM
 
 ## 2. Definition

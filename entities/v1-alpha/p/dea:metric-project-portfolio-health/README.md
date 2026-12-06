@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Project Portfolio Health** (PPH) in th
 - **Name:** Project Portfolio Health
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPH
 
 ## 2. Definition

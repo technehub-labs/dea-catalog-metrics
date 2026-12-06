@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Earnings Guidance Hit Rate** (EGHR) in
 - **Name:** Earnings Guidance Hit Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EGHR
 
 ## 2. Definition

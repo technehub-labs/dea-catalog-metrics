@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Staff-to-Guest Ratio (Deep Dive)** (SG
 - **Name:** Staff-to-Guest Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGR-D
 
 ## 2. Definition

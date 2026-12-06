@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capacity Forecast Accuracy - Services*
 - **Name:** Capacity Forecast Accuracy - Services
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFAS
 
 ## 2. Definition

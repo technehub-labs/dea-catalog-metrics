@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Preferred Supplier Share (Travel)** (P
 - **Name:** Preferred Supplier Share (Travel)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSS
 
 ## 2. Definition

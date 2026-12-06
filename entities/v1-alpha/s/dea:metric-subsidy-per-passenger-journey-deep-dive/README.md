@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Subsidy per Passenger Journey (Deep Di
 - **Name:** Subsidy per Passenger Journey (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPR-D
 
 ## 2. Definition

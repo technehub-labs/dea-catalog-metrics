@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Toil-to-Work Ratio** (T2WR) in the Ope
 - **Name:** Toil-to-Work Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** T2WR
 
 ## 2. Definition

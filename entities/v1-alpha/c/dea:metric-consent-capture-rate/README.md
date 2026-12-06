@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Consent Capture Rate** (CCR-DP) in the
 - **Name:** Consent Capture Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCR-DP
 
 ## 2. Definition

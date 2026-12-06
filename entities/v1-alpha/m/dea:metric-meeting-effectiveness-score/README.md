@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Meeting Effectiveness Score** (MES) in
 - **Name:** Meeting Effectiveness Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MES
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dispute Resolution Time** (DRT-P) in t
 - **Name:** Dispute Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRT-P
 
 ## 2. Definition

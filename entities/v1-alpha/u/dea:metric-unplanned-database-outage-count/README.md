@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Unplanned Database Outage Count** (UDO
 - **Name:** Unplanned Database Outage Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UDO-CT
 
 ## 2. Definition

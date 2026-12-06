@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alpha (Jensen) (Deep Dive)** (AJDD) in
 - **Name:** Alpha (Jensen) (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AJDD
 
 ## 2. Definition

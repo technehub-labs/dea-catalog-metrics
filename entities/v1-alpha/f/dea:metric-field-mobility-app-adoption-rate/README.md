@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Field Mobility App Adoption Rate** (FM
 - **Name:** Field Mobility App Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FMAAR
 
 ## 2. Definition

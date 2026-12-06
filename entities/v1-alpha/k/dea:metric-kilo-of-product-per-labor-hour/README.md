@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Kilo of Product per Labor Hour** (KPPL
 - **Name:** Kilo of Product per Labor Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KPPLH
 
 ## 2. Definition

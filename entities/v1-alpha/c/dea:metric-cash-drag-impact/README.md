@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cash Drag Impact** (CDI-IP) in the Ope
 - **Name:** Cash Drag Impact
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDI-IP
 
 ## 2. Definition

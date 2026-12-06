@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tenant Retention Rate (Real Estate)** 
 - **Name:** Tenant Retention Rate (Real Estate)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TRR-RE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patient Fall Rate** (PFR) in the OpenD
 - **Name:** Patient Fall Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PFR
 
 ## 2. Definition

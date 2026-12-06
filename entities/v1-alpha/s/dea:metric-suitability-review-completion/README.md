@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Suitability Review Completion** (SRC-W
 - **Name:** Suitability Review Completion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRC-W
 
 ## 2. Definition

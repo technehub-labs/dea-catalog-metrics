@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Market** (TTM) in the OpenDEAM
 - **Name:** Time to Market
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTM
 
 ## 2. Definition

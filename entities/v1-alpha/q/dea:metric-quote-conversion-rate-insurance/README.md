@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Quote Conversion Rate (Insurance)** (Q
 - **Name:** Quote Conversion Rate (Insurance)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QCR-I
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Plan-to-Actual Bridge Granularity Scor
 - **Name:** Plan-to-Actual Bridge Granularity Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PBGRS
 
 ## 2. Definition

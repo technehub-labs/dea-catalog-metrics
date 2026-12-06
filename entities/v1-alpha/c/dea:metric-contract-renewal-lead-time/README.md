@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract Renewal Lead Time** (CRLT) in
 - **Name:** Contract Renewal Lead Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRLT
 
 ## 2. Definition

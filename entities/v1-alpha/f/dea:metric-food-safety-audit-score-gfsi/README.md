@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Food Safety Audit Score (GFSI)** (FSAS
 - **Name:** Food Safety Audit Score (GFSI)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSAS
 
 ## 2. Definition

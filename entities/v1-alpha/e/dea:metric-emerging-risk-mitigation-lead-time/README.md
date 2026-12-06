@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emerging Risk Mitigation Lead Time** (
 - **Name:** Emerging Risk Mitigation Lead Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERMLT
 
 ## 2. Definition

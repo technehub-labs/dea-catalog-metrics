@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Index Efficiency Score** (IES-DB) in t
 - **Name:** Index Efficiency Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IES-DB
 
 ## 2. Definition

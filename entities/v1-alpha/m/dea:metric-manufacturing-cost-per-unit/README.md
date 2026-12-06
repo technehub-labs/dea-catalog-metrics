@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Manufacturing Cost per Unit** (MCU) in
 - **Name:** Manufacturing Cost per Unit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCU
 
 ## 2. Definition

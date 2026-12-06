@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Accessibility Test Compliance Rate** (
 - **Name:** Accessibility Test Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATCR-QA
 
 ## 2. Definition

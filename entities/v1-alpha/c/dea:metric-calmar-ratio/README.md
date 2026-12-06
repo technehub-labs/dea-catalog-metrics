@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Calmar Ratio** (CALR) in the OpenDEAM 
 - **Name:** Calmar Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CALR
 
 ## 2. Definition

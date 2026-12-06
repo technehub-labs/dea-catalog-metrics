@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Velocity Stability Index** (VSI-AG) in
 - **Name:** Velocity Stability Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VSI-AG
 
 ## 2. Definition

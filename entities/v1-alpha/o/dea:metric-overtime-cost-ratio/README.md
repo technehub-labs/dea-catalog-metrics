@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Overtime Cost Ratio** (OCR-PAY) in the
 - **Name:** Overtime Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCR-PAY
 
 ## 2. Definition

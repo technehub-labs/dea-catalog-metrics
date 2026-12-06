@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Infrastructure-as-Code Coverage** (IaC
 - **Name:** Infrastructure-as-Code Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IaCC
 
 ## 2. Definition

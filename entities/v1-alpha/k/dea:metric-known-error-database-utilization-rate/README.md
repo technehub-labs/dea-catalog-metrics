@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Known Error Database Utilization Rate*
 - **Name:** Known Error Database Utilization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KEDBR
 
 ## 2. Definition

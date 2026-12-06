@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net New Assets Growth** (NNAG) in the 
 - **Name:** Net New Assets Growth
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NNAG
 
 ## 2. Definition

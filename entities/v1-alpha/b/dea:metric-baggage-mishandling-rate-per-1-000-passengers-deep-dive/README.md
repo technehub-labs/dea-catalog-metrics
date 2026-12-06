@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Baggage Mishandling Rate per 1,000 Pas
 - **Name:** Baggage Mishandling Rate per 1,000 Passengers (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BMR-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Invoice Processed** (CPIP) in
 - **Name:** Cost per Invoice Processed
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPIP
 
 ## 2. Definition

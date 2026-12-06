@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Design Change Frequency** (DCF) in the
 - **Name:** Design Change Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCF
 
 ## 2. Definition

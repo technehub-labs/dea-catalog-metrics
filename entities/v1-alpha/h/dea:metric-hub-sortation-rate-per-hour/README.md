@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hub Sortation Rate per Hour** (HSRH) i
 - **Name:** Hub Sortation Rate per Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HSRH
 
 ## 2. Definition

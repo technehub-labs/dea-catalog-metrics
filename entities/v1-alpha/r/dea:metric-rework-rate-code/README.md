@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rework Rate - Code** (RRC-SD) in the O
 - **Name:** Rework Rate - Code
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRC-SD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partner Enablement Certification Rate*
 - **Name:** Partner Enablement Certification Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PECR
 
 ## 2. Definition

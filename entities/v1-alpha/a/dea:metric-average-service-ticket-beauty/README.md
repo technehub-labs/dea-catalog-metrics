@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Service Ticket (Beauty)** (AST
 - **Name:** Average Service Ticket (Beauty)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AST-B
 
 ## 2. Definition

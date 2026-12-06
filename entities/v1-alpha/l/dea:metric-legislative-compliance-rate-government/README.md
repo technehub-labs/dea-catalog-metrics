@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legislative Compliance Rate (Governmen
 - **Name:** Legislative Compliance Rate (Government)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCR-G
 
 ## 2. Definition

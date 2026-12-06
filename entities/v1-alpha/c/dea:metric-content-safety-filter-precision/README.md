@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Content Safety Filter Precision** (CSF
 - **Name:** Content Safety Filter Precision
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSFP
 
 ## 2. Definition

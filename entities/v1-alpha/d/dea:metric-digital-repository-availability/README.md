@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Repository Availability** (DRA
 - **Name:** Digital Repository Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRA-RM
 
 ## 2. Definition

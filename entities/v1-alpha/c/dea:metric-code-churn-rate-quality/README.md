@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Code Churn Rate (Quality)** (CHURNQ) i
 - **Name:** Code Churn Rate (Quality)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CHURNQ
 
 ## 2. Definition

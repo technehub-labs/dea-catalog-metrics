@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Prescription Fill Rate (Deep Dive)** (
 - **Name:** Prescription Fill Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PFR-D
 
 ## 2. Definition

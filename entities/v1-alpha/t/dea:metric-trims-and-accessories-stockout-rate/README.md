@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trims and Accessories Stockout Rate** 
 - **Name:** Trims and Accessories Stockout Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TAS
 
 ## 2. Definition

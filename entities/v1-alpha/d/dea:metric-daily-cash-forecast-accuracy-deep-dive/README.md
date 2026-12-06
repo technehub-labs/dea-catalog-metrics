@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Daily Cash Forecast Accuracy (Deep Div
 - **Name:** Daily Cash Forecast Accuracy (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCFA-D
 
 ## 2. Definition

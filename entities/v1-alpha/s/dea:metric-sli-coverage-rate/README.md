@@ -8,7 +8,7 @@ Candidate Performance Metric record for **SLI Coverage Rate** (SLIC) in the Open
 - **Name:** SLI Coverage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLIC
 
 ## 2. Definition

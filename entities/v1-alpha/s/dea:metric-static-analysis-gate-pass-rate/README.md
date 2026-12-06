@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Static Analysis Gate Pass Rate** (SAGP
 - **Name:** Static Analysis Gate Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAGPR
 
 ## 2. Definition

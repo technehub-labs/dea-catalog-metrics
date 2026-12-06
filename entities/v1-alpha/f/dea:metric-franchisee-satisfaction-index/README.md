@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Franchisee Satisfaction Index** (FSI) 
 - **Name:** Franchisee Satisfaction Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSI
 
 ## 2. Definition

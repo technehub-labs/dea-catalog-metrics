@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Metadata Capture Completeness** (MDCC)
 - **Name:** Metadata Capture Completeness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDCC
 
 ## 2. Definition

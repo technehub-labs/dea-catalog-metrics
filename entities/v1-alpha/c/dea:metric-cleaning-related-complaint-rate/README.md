@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cleaning-Related Complaint Rate** (CRC
 - **Name:** Cleaning-Related Complaint Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRCR-C
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Interest Margin** (NIM) in the Ope
 - **Name:** Net Interest Margin
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NIM
 
 ## 2. Definition

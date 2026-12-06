@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Unplanned Machine Downtime** (UMD) in 
 - **Name:** Unplanned Machine Downtime
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UMD
 
 ## 2. Definition

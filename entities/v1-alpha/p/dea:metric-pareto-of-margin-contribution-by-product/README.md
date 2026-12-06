@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pareto of Margin Contribution by Produ
 - **Name:** Pareto of Margin Contribution by Product
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMCP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Guard Tour Completion** (GTC) in the O
 - **Name:** Guard Tour Completion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GTC
 
 ## 2. Definition

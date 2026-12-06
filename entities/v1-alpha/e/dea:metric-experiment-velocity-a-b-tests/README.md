@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Experiment Velocity (A/B Tests)** (EXV
 - **Name:** Experiment Velocity (A/B Tests)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EXV
 
 ## 2. Definition

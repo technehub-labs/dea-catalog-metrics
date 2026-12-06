@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cure Rate (Delinquent Loans)** (CRDL) 
 - **Name:** Cure Rate (Delinquent Loans)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRDL
 
 ## 2. Definition

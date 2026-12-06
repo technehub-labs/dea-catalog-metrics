@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Platform SLA Compliance** (DPSLA)
 - **Name:** Data Platform SLA Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPSLA
 
 ## 2. Definition

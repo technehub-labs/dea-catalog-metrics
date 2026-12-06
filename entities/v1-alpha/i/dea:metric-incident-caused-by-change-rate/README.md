@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Caused by Change Rate** (ICBC
 - **Name:** Incident Caused by Change Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICBCR
 
 ## 2. Definition

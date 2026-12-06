@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Self-Service Analytics Adoption Rate**
 - **Name:** Self-Service Analytics Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSAAR
 
 ## 2. Definition

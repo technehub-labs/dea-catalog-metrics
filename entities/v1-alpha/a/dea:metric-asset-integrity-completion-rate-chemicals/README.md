@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Integrity Completion Rate (Chemi
 - **Name:** Asset Integrity Completion Rate (Chemicals)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AICR-C
 
 ## 2. Definition

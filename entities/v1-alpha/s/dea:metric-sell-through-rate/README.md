@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sell-Through Rate** (STR) in the OpenD
 - **Name:** Sell-Through Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STR
 
 ## 2. Definition

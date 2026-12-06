@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Days Away, Restricted, or Transferred*
 - **Name:** Days Away, Restricted, or Transferred
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DART
 
 ## 2. Definition

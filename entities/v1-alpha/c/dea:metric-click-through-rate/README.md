@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Click-Through Rate** (CTR) in the Open
 - **Name:** Click-Through Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTR
 
 ## 2. Definition

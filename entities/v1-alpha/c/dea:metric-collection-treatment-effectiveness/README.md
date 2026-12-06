@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Collection Treatment Effectiveness** (
 - **Name:** Collection Treatment Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTE-CC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Equipment Effective Uptime - SEMI E10*
 - **Name:** Equipment Effective Uptime - SEMI E10
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EEU
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Feedback Conversation Frequency** (FCF
 - **Name:** Feedback Conversation Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCF
 
 ## 2. Definition

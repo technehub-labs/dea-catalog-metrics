@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fairness Metric - Demographic Parity G
 - **Name:** Fairness Metric - Demographic Parity Gap
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FMDPG
 
 ## 2. Definition

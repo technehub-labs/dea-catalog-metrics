@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Personal Training Attach Rate** (PTAR)
 - **Name:** Personal Training Attach Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTAR
 
 ## 2. Definition

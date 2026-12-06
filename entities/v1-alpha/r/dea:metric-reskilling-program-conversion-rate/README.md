@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reskilling Program Conversion Rate** (
 - **Name:** Reskilling Program Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPCR-LD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk Appetite Relevance Rate** (RAR-ER
 - **Name:** Risk Appetite Relevance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RAR-ER
 
 ## 2. Definition

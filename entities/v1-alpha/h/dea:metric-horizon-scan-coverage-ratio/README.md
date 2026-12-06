@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Horizon Scan Coverage Ratio** (HSCR) i
 - **Name:** Horizon Scan Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HSCR
 
 ## 2. Definition

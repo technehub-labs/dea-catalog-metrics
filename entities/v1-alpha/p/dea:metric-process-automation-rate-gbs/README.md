@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Automation Rate (GBS)** (PAR-G
 - **Name:** Process Automation Rate (GBS)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PAR-G
 
 ## 2. Definition

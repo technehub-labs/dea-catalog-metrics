@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Findings in Review Rate** (CF
 - **Name:** Critical Findings in Review Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFRR
 
 ## 2. Definition

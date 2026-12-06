@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stress-Related Absence Rate** (SAR-E) 
 - **Name:** Stress-Related Absence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAR-E
 
 ## 2. Definition

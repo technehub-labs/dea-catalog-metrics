@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NOC First-Level Resolution Rate** (NOC
 - **Name:** NOC First-Level Resolution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NOCFLR
 
 ## 2. Definition

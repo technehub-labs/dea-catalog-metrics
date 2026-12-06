@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Resource Allocation Accuracy** (RAA-PM
 - **Name:** Resource Allocation Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RAA-PM
 
 ## 2. Definition

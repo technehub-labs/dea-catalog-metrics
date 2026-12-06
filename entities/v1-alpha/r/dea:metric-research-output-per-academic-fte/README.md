@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Research Output per Academic FTE** (RO
 - **Name:** Research Output per Academic FTE
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ROAF
 
 ## 2. Definition

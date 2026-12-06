@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IP Enforcement Action Success Rate** (
 - **Name:** IP Enforcement Action Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IEASR
 
 ## 2. Definition

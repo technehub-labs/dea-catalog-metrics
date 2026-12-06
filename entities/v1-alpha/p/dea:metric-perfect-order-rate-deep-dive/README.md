@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Perfect Order Rate (Deep Dive)** (PORD
 - **Name:** Perfect Order Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PORD
 
 ## 2. Definition

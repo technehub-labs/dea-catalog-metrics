@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Savings Realization Rate** (SRR) in th
 - **Name:** Savings Realization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRR
 
 ## 2. Definition

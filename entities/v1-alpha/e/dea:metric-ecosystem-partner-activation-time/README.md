@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ecosystem Partner Activation Time** (E
 - **Name:** Ecosystem Partner Activation Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EPAT
 
 ## 2. Definition

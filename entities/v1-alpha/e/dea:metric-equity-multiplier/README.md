@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Equity Multiplier** (EQMUL) in the Ope
 - **Name:** Equity Multiplier
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EQMUL
 
 ## 2. Definition

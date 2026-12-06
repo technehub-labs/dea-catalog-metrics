@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Left Without Being Seen Rate** (LWBS) 
 - **Name:** Left Without Being Seen Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LWBS
 
 ## 2. Definition

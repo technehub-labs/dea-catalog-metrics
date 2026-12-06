@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rule of 40** (R40) in the OpenDEAM Met
 - **Name:** Rule of 40
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** R40
 
 ## 2. Definition

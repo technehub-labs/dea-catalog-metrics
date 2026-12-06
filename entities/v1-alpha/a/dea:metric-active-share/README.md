@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Active Share** (ACTSH) in the OpenDEAM
 - **Name:** Active Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACTSH
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Wafer Fab Cycle Time (Deep Dive)** (WF
 - **Name:** Wafer Fab Cycle Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WFCT-D
 
 ## 2. Definition

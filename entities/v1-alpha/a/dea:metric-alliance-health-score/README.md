@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alliance Health Score** (AHS-AP) in th
 - **Name:** Alliance Health Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AHS-AP
 
 ## 2. Definition

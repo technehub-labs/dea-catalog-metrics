@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Marketing Fund Spend Compliance** (MFS
 - **Name:** Marketing Fund Spend Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MFSC
 
 ## 2. Definition

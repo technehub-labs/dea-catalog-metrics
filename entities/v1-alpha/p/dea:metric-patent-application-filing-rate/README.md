@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patent Application Filing Rate** (PAFR
 - **Name:** Patent Application Filing Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PAFR
 
 ## 2. Definition

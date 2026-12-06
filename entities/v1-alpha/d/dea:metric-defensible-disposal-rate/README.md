@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defensible Disposal Rate** (DDR) in th
 - **Name:** Defensible Disposal Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Risk Trigger Rate** (VRTR) in t
 - **Name:** Vendor Risk Trigger Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VRTR
 
 ## 2. Definition

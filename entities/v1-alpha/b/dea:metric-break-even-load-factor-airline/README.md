@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Break-Even Load Factor (Airline)** (BE
 - **Name:** Break-Even Load Factor (Airline)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BELF
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Knowledge Sharing Review Ratio** (KSR)
 - **Name:** Knowledge Sharing Review Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KSR
 
 ## 2. Definition

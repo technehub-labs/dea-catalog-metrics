@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Milling Throughput** (MTH) in the Open
 - **Name:** Milling Throughput
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTH
 
 ## 2. Definition

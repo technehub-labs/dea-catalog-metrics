@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Golden Config Compliance** (GCC-NW) in
 - **Name:** Golden Config Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GCC-NW
 
 ## 2. Definition

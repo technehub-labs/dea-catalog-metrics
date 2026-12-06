@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Slow Query Ratio** (SQR-DB) in the Ope
 - **Name:** Slow Query Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SQR-DB
 
 ## 2. Definition

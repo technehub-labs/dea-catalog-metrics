@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Biodiversity Impact Index** (BII) in t
 - **Name:** Biodiversity Impact Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BII
 
 ## 2. Definition

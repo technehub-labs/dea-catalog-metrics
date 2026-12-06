@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Security Standard Coverage** (APIS
 - **Name:** API Security Standard Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APISSC
 
 ## 2. Definition

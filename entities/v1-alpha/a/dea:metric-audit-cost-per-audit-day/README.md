@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Audit Cost per Audit Day** (ACPAD) in 
 - **Name:** Audit Cost per Audit Day
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACPAD
 
 ## 2. Definition

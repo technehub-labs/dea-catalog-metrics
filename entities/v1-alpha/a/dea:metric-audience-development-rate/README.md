@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Audience Development Rate** (ADR-A) in
 - **Name:** Audience Development Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADR-A
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per Salesperson** (RPS) in the
 - **Name:** Revenue per Salesperson
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPS
 
 ## 2. Definition

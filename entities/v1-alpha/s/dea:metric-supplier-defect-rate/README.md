@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Defect Rate** (SDR) in the Op
 - **Name:** Supplier Defect Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDR
 
 ## 2. Definition

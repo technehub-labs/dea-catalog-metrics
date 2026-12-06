@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Observability Cost per Service** (OCS-
 - **Name:** Observability Cost per Service
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCS-SRE
 
 ## 2. Definition

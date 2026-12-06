@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crisis Simulation Cadence Compliance**
 - **Name:** Crisis Simulation Cadence Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSCC
 
 ## 2. Definition

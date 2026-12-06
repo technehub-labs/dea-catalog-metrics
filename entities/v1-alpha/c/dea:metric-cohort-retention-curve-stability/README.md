@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cohort Retention Curve Stability** (CR
 - **Name:** Cohort Retention Curve Stability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRCS
 
 ## 2. Definition

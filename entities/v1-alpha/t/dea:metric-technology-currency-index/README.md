@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Technology Currency Index** (TCI-SA) i
 - **Name:** Technology Currency Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCI-SA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sprint Goal Success Rate** (SGSR) in t
 - **Name:** Sprint Goal Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGSR
 
 ## 2. Definition

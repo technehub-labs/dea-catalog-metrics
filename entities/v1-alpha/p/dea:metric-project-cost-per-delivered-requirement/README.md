@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Project Cost per Delivered Requirement
 - **Name:** Project Cost per Delivered Requirement
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCPDR
 
 ## 2. Definition

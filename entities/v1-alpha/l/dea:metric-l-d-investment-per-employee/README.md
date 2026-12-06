@@ -8,7 +8,7 @@ Candidate Performance Metric record for **L&D Investment per Employee** (LDIPE) 
 - **Name:** L&D Investment per Employee
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LDIPE
 
 ## 2. Definition

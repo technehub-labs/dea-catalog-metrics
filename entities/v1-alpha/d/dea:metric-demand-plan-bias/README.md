@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Demand Plan Bias** (DPB-S) in the Open
 - **Name:** Demand Plan Bias
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPB-S
 
 ## 2. Definition

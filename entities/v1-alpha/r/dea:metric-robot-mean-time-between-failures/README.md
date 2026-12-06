@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Robot Mean Time between Failures** (RM
 - **Name:** Robot Mean Time between Failures
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RMTBF
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Training Hours per Employee** (THPE) i
 - **Name:** Training Hours per Employee
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** THPE
 
 ## 2. Definition

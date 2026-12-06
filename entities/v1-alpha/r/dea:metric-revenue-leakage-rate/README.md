@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue Leakage Rate** (RVL) in the Op
 - **Name:** Revenue Leakage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RVL
 
 ## 2. Definition

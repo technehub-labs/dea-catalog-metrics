@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Smart Meter Deployment Penetration** (
 - **Name:** Smart Meter Deployment Penetration
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SMDP
 
 ## 2. Definition

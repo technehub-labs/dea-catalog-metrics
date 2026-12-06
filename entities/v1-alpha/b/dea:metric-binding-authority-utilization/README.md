@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Binding Authority Utilization** (BAU) 
 - **Name:** Binding Authority Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BAU
 
 ## 2. Definition

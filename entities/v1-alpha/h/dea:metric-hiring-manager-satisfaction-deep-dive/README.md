@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hiring Manager Satisfaction (Deep Dive
 - **Name:** Hiring Manager Satisfaction (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HMSATD
 
 ## 2. Definition

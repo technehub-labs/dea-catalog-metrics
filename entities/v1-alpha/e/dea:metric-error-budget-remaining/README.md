@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Error Budget Remaining** (EBREM) in th
 - **Name:** Error Budget Remaining
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EBREM
 
 ## 2. Definition

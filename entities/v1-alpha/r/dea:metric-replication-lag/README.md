@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Replication Lag** (REPLAG) in the Open
 - **Name:** Replication Lag
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** REPLAG
 
 ## 2. Definition

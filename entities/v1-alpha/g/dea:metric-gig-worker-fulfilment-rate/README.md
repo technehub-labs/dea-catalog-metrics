@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gig Worker Fulfilment Rate** (GWFR) in
 - **Name:** Gig Worker Fulfilment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GWFR
 
 ## 2. Definition

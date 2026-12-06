@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Preferred Supplier Clause Use Rate** (
 - **Name:** Preferred Supplier Clause Use Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSCUR
 
 ## 2. Definition

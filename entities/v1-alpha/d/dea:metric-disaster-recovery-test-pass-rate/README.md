@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Disaster Recovery Test Pass Rate** (DR
 - **Name:** Disaster Recovery Test Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRTPR
 
 ## 2. Definition

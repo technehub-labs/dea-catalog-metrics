@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Three Lines Model Compliance Score** (
 - **Name:** Three Lines Model Compliance Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TLMCS
 
 ## 2. Definition

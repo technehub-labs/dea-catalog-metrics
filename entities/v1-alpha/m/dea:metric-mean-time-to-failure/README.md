@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Failure** (MTTF) in the O
 - **Name:** Mean Time to Failure
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTTF
 
 ## 2. Definition

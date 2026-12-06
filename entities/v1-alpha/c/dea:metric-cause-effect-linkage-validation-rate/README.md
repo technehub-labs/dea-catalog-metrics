@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cause-Effect Linkage Validation Rate**
 - **Name:** Cause-Effect Linkage Validation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CELV
 
 ## 2. Definition

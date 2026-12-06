@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defective Parts per Hundred - Audit (D
 - **Name:** Defective Parts per Hundred - Audit (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPH-D
 
 ## 2. Definition

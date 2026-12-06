@@ -1,17 +1,17 @@
 id: dea:metric-outcome-disparity-ratio
 name: Outcome Disparity Ratio
 type: Metric
-description: Outcome Disparity Ratio (ODR) expresses how evenly a chosen outcome rate is distributed
-  across documented affected groups - the highest group rate divided by the lowest group rate for
-  that outcome, reported as a ratio where 1.0 indicates parity. It makes distributional effects
-  visible so aggregate averages cannot hide which groups bear adverse outcomes; group definitions,
-  attribute provenance, and small-cell suppression rules are part of any reported value. Lower
-  values are better; gains are read as improvement and losses as deterioration. Its use is not
-  sector-specific; it supports fairness, risk, and scope-expansion reviews.
+description: Outcome Disparity Ratio (ODR) expresses how evenly a chosen outcome rate is distributed across
+  documented affected groups - the highest group rate divided by the lowest group rate for that outcome,
+  reported as a ratio where 1.0 indicates parity. It makes distributional effects visible so aggregate
+  averages cannot hide which groups bear adverse outcomes; group definitions, attribute provenance, and
+  small-cell suppression rules are part of any reported value. Lower values are better; gains are read
+  as improvement and losses as deterioration. Its use is not sector-specific; it supports fairness, risk,
+  and scope-expansion reviews.
 abbreviation: ODR
 unit: ratio
 version: 1.0.0
-lifecycle_status: candidate
+lifecycle_status: admitted
 subject_classification:
 - governance
 purpose_classification:
@@ -55,25 +55,36 @@ external_references:
   source_id: mama-metrics:card/distributional-effects
   url: https://github.com/Measuring-Automation-Managing-Autonomy/mama-metrics/blob/main/cards/distributional-effects.yaml
   relationship: broadens
-  note: The MAMA card is the full distributional protocol (per-measure between-group reporting,
-    uncertainty-labelled indeterminate gaps, suppression discipline, attribute-provenance rules);
-    this record is the headline disparity construct stated as a single ratio. Meaning boundaries
-    are managed in mama-metrics external/dea-mapping.yaml (version-pinned).
+  note: The MAMA card is the full distributional protocol (per-measure between-group reporting, uncertainty-labelled
+    indeterminate gaps, suppression discipline, attribute-provenance rules); this record is the headline
+    disparity construct stated as a single ratio. Meaning boundaries are managed in mama-metrics external/dea-mapping.yaml
+    (version-pinned).
   recorded_by: CR-MET-022
 metadata:
-  established_by: CR-MET-022
+  established_by: CR-MET-025
   established_at: '2026-11-04'
   change_history:
   - cr: CR-MET-022
     date: '2026-11-04'
     change: Initial record, contributed from the MAMA distributional-effects card (proposed in CR-MET-021)
+  - cr: CR-MET-025
+    date: '2026-12-06'
+    change: Admitted to canonical (orientation + measurement-nature detail per the CR-MET-025 rule tables)
+  orientation_basis: fallback/realized-conditions
 subject_concept: dea:subject-outcome_disparity_ratio
 measurement_nature: numeric
 quality:
   validation_rules:
-  - The outcome measure, its orientation, and the group definitions (with attribute provenance) MUST be recorded with every reported value.
-  - Groups below the documented minimum cell volume MUST be suppressed from the ratio and the suppression stated.
+  - The outcome measure, its orientation, and the group definitions (with attribute provenance) MUST be
+    recorded with every reported value.
+  - Groups below the documented minimum cell volume MUST be suppressed from the ratio and the suppression
+    stated.
   known_limitations:
-  - A ratio of 1.0 can mask uniformly poor outcomes (parity at a low level); read alongside the underlying outcome rates.
+  - A ratio of 1.0 can mask uniformly poor outcomes (parity at a low level); read alongside the underlying
+    outcome rates.
   - Unchosen segment axes are invisible; the affected-party analysis governs which axes are reported.
   - Legal constraints on collecting group attributes vary by jurisdiction; record the legal basis.
+  measurement_evidence:
+  - MAMA (Measuring Automation & Measuring Autonomy) mama-metrics metric library v0.1.1 (CC-BY-4.0)
+orientation_classification: lagging
+measurement_nature_detail: Numeric measurement expressed in ratio.

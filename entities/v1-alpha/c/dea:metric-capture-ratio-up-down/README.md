@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capture Ratio (Up/Down)** (CRUD) in th
 - **Name:** Capture Ratio (Up/Down)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRUD
 
 ## 2. Definition

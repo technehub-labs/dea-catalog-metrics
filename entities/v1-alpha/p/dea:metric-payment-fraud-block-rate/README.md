@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Payment Fraud Block Rate** (PFBR) in t
 - **Name:** Payment Fraud Block Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PFBR
 
 ## 2. Definition

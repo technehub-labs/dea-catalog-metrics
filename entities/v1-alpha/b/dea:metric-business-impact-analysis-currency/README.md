@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Business Impact Analysis Currency** (B
 - **Name:** Business Impact Analysis Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BIAC
 
 ## 2. Definition

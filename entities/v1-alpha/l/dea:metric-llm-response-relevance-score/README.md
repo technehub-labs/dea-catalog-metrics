@@ -8,7 +8,7 @@ Candidate Performance Metric record for **LLM Response Relevance Score** (LLMRRS
 - **Name:** LLM Response Relevance Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LLMRRS
 
 ## 2. Definition

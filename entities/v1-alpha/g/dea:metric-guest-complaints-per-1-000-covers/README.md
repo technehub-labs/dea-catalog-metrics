@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Guest Complaints per 1,000 Covers** (G
 - **Name:** Guest Complaints per 1,000 Covers
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GCPC
 
 ## 2. Definition

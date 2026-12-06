@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Funding Cost Variance (Deep Dive)** (F
 - **Name:** Funding Cost Variance (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCV-D
 
 ## 2. Definition

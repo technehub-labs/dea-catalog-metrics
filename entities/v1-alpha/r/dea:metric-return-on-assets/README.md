@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Return on Assets** (ROA) in the OpenDE
 - **Name:** Return on Assets
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ROA
 
 ## 2. Definition

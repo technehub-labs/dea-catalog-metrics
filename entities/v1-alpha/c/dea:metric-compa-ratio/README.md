@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compa-Ratio** (COMPA) in the OpenDEAM 
 - **Name:** Compa-Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COMPA
 
 ## 2. Definition

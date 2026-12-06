@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost to Raise a Dollar** (CTR) in the 
 - **Name:** Cost to Raise a Dollar
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTR
 
 ## 2. Definition

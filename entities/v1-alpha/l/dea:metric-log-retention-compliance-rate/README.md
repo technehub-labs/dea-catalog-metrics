@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Log Retention Compliance Rate** (LRCR-
 - **Name:** Log Retention Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LRCR-SOC
 
 ## 2. Definition

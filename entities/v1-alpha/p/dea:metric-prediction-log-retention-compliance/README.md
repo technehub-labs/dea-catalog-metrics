@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Prediction Log Retention Compliance** 
 - **Name:** Prediction Log Retention Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLRC-M
 
 ## 2. Definition

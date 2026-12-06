@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legacy Cost Run-Rate Reduction** (LCRR
 - **Name:** Legacy Cost Run-Rate Reduction
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCRR
 
 ## 2. Definition

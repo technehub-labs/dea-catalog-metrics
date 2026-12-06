@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Media Response Time (Deep Dive)** (MRT
 - **Name:** Media Response Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRT-D
 
 ## 2. Definition

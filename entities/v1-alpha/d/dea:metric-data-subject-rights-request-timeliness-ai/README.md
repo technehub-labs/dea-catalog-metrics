@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Subject Rights Request Timeliness
 - **Name:** Data Subject Rights Request Timeliness - AI
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSRTA
 
 ## 2. Definition

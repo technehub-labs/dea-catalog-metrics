@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Marketing Qualified Lead Volume** (MQL
 - **Name:** Marketing Qualified Lead Volume
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MQL
 
 ## 2. Definition

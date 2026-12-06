@@ -8,7 +8,7 @@ Candidate Performance Metric record for **OTA Commission Ratio (Deep Dive)** (OT
 - **Name:** OTA Commission Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTAC-D
 
 ## 2. Definition

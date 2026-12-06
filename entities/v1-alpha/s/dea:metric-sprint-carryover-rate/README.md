@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sprint Carryover Rate** (SCR-AG) in th
 - **Name:** Sprint Carryover Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCR-AG
 
 ## 2. Definition

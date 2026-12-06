@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gross Dollar Retention (Deep Dive)** (
 - **Name:** Gross Dollar Retention (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GDRD
 
 ## 2. Definition

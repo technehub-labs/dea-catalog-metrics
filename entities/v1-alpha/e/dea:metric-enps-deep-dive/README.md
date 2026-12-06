@@ -8,7 +8,7 @@ Candidate Performance Metric record for **eNPS (Deep Dive)** (ENPSDD) in the Ope
 - **Name:** eNPS (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ENPSDD
 
 ## 2. Definition

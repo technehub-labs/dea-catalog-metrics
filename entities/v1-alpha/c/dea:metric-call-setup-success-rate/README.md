@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Call Setup Success Rate** (CSSR) in th
 - **Name:** Call Setup Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSSR
 
 ## 2. Definition

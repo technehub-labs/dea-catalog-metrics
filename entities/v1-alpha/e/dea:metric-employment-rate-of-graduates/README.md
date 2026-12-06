@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Employment Rate of Graduates** (ERG) i
 - **Name:** Employment Rate of Graduates
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERG
 
 ## 2. Definition

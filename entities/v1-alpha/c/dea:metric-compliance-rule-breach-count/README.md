@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance Rule Breach Count** (CRBC-I
 - **Name:** Compliance Rule Breach Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRBC-IR
 
 ## 2. Definition

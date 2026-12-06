@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Report Error Rate** (RRER) 
 - **Name:** Regulatory Report Error Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRER
 
 ## 2. Definition

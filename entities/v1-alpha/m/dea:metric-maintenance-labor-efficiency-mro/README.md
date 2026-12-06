@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maintenance Labor Efficiency (MRO)** (
 - **Name:** Maintenance Labor Efficiency (MRO)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MLE
 
 ## 2. Definition

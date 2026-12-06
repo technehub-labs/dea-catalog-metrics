@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ancillary Revenue per Passenger (Deep 
 - **Name:** Ancillary Revenue per Passenger (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARPP-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Profit Margin (Deep Dive)** (NPMDD
 - **Name:** Net Profit Margin (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NPMDD
 
 ## 2. Definition

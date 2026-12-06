@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Patch Compliance** (CPC) in t
 - **Name:** Critical Patch Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPC
 
 ## 2. Definition

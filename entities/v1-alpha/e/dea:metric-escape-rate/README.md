@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Escape Rate** (ER) in the OpenDEAM Met
 - **Name:** Escape Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ER
 
 ## 2. Definition

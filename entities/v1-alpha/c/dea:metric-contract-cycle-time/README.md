@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contract Cycle Time** (CnCT) in the Op
 - **Name:** Contract Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CnCT
 
 ## 2. Definition

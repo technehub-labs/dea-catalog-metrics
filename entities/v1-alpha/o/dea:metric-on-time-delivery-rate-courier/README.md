@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Time Delivery Rate (Courier)** (ODR
 - **Name:** On-Time Delivery Rate (Courier)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ODR-C
 
 ## 2. Definition

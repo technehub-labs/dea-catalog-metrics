@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Threat Modeling Coverage for New Servi
 - **Name:** Threat Modeling Coverage for New Services
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TMCFNS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Expertise Location Coverage** (ELC) in
 - **Name:** Expertise Location Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ELC
 
 ## 2. Definition

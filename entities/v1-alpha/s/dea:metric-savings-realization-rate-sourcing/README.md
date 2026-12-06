@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Savings Realization Rate (Sourcing)** 
 - **Name:** Savings Realization Rate (Sourcing)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRR-SS
 
 ## 2. Definition

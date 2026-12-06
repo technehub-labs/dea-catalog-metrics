@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Demurrage and Detention Cost Ratio** (
 - **Name:** Demurrage and Detention Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDCR
 
 ## 2. Definition

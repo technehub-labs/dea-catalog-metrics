@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Marketing Campaign ROI** (MROI) in the
 - **Name:** Marketing Campaign ROI
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MROI
 
 ## 2. Definition

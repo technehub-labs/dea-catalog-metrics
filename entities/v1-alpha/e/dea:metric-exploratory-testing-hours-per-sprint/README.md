@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Exploratory Testing Hours per Sprint**
 - **Name:** Exploratory Testing Hours per Sprint
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ETHPS
 
 ## 2. Definition

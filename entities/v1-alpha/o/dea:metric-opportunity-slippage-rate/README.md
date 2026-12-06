@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Opportunity Slippage Rate** (OSR) in t
 - **Name:** Opportunity Slippage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OSR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Pass Die Sort Yield** (FPDY) in 
 - **Name:** First Pass Die Sort Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPDY
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Claims Reopen Rate (Deep Dive)** (COR)
 - **Name:** Claims Reopen Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COR
 
 ## 2. Definition

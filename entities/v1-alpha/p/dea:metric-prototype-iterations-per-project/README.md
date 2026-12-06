@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Prototype Iterations per Project** (PI
 - **Name:** Prototype Iterations per Project
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Concentrate Quality Penalty Rate** (CQ
 - **Name:** Concentrate Quality Penalty Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CQPR
 
 ## 2. Definition

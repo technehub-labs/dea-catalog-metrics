@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Use per Tonne of Product** (WUTP
 - **Name:** Water Use per Tonne of Product
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WUTP
 
 ## 2. Definition

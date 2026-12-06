@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mortality within 30 Days of Procedure*
 - **Name:** Mortality within 30 Days of Procedure
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MP30
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Discount Erosion Rate** (DER-UE) in th
 - **Name:** Discount Erosion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DER-UE
 
 ## 2. Definition

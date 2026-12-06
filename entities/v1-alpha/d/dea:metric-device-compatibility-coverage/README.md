@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Device Compatibility Coverage** (DCC-M
 - **Name:** Device Compatibility Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCC-MOB
 
 ## 2. Definition

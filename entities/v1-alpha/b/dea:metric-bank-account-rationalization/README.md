@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bank Account Rationalization** (BAR) i
 - **Name:** Bank Account Rationalization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BAR
 
 ## 2. Definition

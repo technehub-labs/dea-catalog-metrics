@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Farebox Recovery Ratio (Deep Dive)** (
 - **Name:** Farebox Recovery Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRR-D
 
 ## 2. Definition

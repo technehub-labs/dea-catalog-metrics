@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Voice of Customer Coverage** (VOCC) in
 - **Name:** Voice of Customer Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VOCC
 
 ## 2. Definition

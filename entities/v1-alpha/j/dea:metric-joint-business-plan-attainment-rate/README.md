@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Joint Business Plan Attainment Rate** 
 - **Name:** Joint Business Plan Attainment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** JBPAR
 
 ## 2. Definition

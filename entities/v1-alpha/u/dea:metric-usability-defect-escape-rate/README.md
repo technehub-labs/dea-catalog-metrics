@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Usability Defect Escape Rate** (UDER-U
 - **Name:** Usability Defect Escape Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UDER-UX
 
 ## 2. Definition

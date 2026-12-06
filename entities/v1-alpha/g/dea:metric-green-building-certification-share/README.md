@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Green Building Certification Share** (
 - **Name:** Green Building Certification Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GBCS
 
 ## 2. Definition

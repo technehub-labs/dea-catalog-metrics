@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Aircraft Utilization** (ACU) in the Op
 - **Name:** Aircraft Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACU
 
 ## 2. Definition

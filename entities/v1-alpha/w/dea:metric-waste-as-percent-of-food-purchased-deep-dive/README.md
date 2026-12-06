@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Waste as Percent of Food Purchased (De
 - **Name:** Waste as Percent of Food Purchased (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WPF-D
 
 ## 2. Definition

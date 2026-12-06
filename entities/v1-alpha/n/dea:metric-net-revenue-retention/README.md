@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Revenue Retention** (NRR) in the O
 - **Name:** Net Revenue Retention
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NRR
 
 ## 2. Definition

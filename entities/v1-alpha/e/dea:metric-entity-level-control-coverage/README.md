@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Entity-Level Control Coverage** (ELCC)
 - **Name:** Entity-Level Control Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ELCC
 
 ## 2. Definition

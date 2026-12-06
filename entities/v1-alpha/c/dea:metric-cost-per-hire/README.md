@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Hire** (CPH) in the OpenDEAM 
 - **Name:** Cost per Hire
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPH
 
 ## 2. Definition

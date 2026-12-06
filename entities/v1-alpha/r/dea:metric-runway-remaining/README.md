@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Runway Remaining** (RWR-S) in the Open
 - **Name:** Runway Remaining
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RWR-S
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Track Maintenance Compliance** (TMC) i
 - **Name:** Track Maintenance Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TMC
 
 ## 2. Definition

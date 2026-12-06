@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Estimation Bias Calibration Index** (E
 - **Name:** Estimation Bias Calibration Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EBCI-PM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Digital Preference Share** (C
 - **Name:** Customer Digital Preference Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDPS
 
 ## 2. Definition

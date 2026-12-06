@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Weekly Retention Cohort Curve** (WRCC)
 - **Name:** Weekly Retention Cohort Curve
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WRCC
 
 ## 2. Definition

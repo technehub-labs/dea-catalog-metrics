@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Herfindahl-Hirschman Index (Market)** 
 - **Name:** Herfindahl-Hirschman Index (Market)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HHI
 
 ## 2. Definition

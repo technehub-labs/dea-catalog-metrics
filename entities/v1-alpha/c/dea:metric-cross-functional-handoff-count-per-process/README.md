@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Functional Handoff Count per Pro
 - **Name:** Cross-Functional Handoff Count per Process
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFHCP
 
 ## 2. Definition

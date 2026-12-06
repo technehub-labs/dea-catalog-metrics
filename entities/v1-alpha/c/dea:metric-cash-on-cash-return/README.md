@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cash-on-Cash Return** (COCR-RE) in the
 - **Name:** Cash-on-Cash Return
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COCR-RE
 
 ## 2. Definition

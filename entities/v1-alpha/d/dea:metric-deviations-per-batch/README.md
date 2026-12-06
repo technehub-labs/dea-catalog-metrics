@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deviations per Batch** (DPB) in the Op
 - **Name:** Deviations per Batch
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPB
 
 ## 2. Definition

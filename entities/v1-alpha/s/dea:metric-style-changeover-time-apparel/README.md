@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Style Changeover Time (Apparel)** (SCT
 - **Name:** Style Changeover Time (Apparel)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCT-A
 
 ## 2. Definition

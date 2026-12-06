@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Output Copyright Risk Screen Rat
 - **Name:** Model Output Copyright Risk Screen Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MOCRS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Session Check-in Accuracy** (SCIA) in 
 - **Name:** Session Check-in Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCIA
 
 ## 2. Definition

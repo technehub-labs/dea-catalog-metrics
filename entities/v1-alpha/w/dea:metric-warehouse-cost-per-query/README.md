@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Warehouse Cost per Query** (WCQ-DS) in
 - **Name:** Warehouse Cost per Query
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WCQ-DS
 
 ## 2. Definition

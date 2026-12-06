@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Physician Productivity** (PP) in the O
 - **Name:** Physician Productivity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PP
 
 ## 2. Definition

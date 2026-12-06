@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scenario Impact Confidence Interval** 
 - **Name:** Scenario Impact Confidence Interval
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SICI
 
 ## 2. Definition

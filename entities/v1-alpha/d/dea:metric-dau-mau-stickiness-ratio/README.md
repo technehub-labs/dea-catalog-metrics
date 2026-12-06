@@ -8,7 +8,7 @@ Candidate Performance Metric record for **DAU/MAU Stickiness Ratio** (DAUMAU) in
 - **Name:** DAU/MAU Stickiness Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DAUMAU
 
 ## 2. Definition

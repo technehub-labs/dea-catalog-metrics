@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier PPM (Automotive)** (SPPM) in 
 - **Name:** Supplier PPM (Automotive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPPM
 
 ## 2. Definition

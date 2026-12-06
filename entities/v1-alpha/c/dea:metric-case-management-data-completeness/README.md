@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Case Management Data Completeness** (C
 - **Name:** Case Management Data Completeness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CMDC-SOC
 
 ## 2. Definition

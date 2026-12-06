@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Alert Queue Time - 95th Perce
 - **Name:** Critical Alert Queue Time - 95th Percentile
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAQT95
 
 ## 2. Definition

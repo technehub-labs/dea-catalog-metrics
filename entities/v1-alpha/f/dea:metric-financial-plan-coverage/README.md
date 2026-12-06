@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Financial Plan Coverage** (FPC) in the
 - **Name:** Financial Plan Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPC
 
 ## 2. Definition

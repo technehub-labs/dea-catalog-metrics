@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to First Value (SaaS)** (TTFV-S) 
 - **Name:** Time to First Value (SaaS)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTFV-S
 
 ## 2. Definition

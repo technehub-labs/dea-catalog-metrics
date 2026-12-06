@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Front Running or Insider Watch Alerts 
 - **Name:** Front Running or Insider Watch Alerts Cleared Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRWACT
 
 ## 2. Definition

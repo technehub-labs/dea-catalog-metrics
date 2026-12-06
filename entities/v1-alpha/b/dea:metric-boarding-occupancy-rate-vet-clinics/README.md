@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Boarding Occupancy Rate (Vet Clinics)*
 - **Name:** Boarding Occupancy Rate (Vet Clinics)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BOR-V
 
 ## 2. Definition

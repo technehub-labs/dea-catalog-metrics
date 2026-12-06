@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Concentration by Counterparty (Deep Di
 - **Name:** Concentration by Counterparty (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CBCDD
 
 ## 2. Definition

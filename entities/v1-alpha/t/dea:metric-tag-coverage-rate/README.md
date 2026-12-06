@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tag Coverage Rate** (TAGCR) in the Ope
 - **Name:** Tag Coverage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TAGCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Energy Intensity of Extraction** (EIE)
 - **Name:** Energy Intensity of Extraction
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EIE
 
 ## 2. Definition

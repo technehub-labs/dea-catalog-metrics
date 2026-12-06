@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Project Handover On-Time Rate** (PHOT)
 - **Name:** Project Handover On-Time Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PHOT
 
 ## 2. Definition

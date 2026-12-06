@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost Avoidance Realization Rate** (CAR
 - **Name:** Cost Avoidance Realization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CARR-ITFM
 
 ## 2. Definition

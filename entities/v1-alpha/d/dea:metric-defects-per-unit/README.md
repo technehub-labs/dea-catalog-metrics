@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defects per Unit** (DPU) in the OpenDE
 - **Name:** Defects per Unit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPU
 
 ## 2. Definition

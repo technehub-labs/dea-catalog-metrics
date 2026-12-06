@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Expert Location Rate** (ELR-KM) in the
 - **Name:** Expert Location Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ELR-KM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Support Escalation Rate** (SER-S) in t
 - **Name:** Support Escalation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SER-S
 
 ## 2. Definition

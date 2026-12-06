@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Interactive** (TTI) in the Ope
 - **Name:** Time to Interactive
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTI
 
 ## 2. Definition

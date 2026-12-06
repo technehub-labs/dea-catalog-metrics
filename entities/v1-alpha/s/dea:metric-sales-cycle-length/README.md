@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sales Cycle Length** (SCL) in the Open
 - **Name:** Sales Cycle Length
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCL
 
 ## 2. Definition

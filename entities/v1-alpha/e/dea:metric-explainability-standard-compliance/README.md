@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Explainability Standard Compliance** (
 - **Name:** Explainability Standard Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EXSC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Remediate - Critical Vuln
 - **Name:** Mean Time to Remediate - Critical Vulnerabilities
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTTRCV2
 
 ## 2. Definition

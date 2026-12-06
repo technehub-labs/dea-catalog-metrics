@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Credit Card Utilization Rate** (CCUR) 
 - **Name:** Credit Card Utilization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCUR
 
 ## 2. Definition

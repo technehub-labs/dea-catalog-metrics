@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Instructor Class Coverage** (ICC) in t
 - **Name:** Instructor Class Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICC
 
 ## 2. Definition

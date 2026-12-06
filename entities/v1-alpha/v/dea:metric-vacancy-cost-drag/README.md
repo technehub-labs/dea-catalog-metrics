@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vacancy Cost Drag** (VCD-RE) in the Op
 - **Name:** Vacancy Cost Drag
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VCD-RE
 
 ## 2. Definition

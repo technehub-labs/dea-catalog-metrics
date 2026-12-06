@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Architecture Runway Adequacy** (ARA-SA
 - **Name:** Architecture Runway Adequacy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARA-SA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vehicle Defects per Unit** (VDPU) in t
 - **Name:** Vehicle Defects per Unit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VDPU
 
 ## 2. Definition

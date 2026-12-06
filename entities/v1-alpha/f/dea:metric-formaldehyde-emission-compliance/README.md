@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Formaldehyde Emission Compliance** (FE
 - **Name:** Formaldehyde Emission Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FEC
 
 ## 2. Definition

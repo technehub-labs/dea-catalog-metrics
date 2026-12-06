@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Early Payment Default - 3 Month** (EPD
 - **Name:** Early Payment Default - 3 Month
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EPD3
 
 ## 2. Definition

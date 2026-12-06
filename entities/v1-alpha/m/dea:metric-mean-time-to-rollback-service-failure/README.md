@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Rollback - Service Failur
 - **Name:** Mean Time to Rollback - Service Failure
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTRS-SF
 
 ## 2. Definition

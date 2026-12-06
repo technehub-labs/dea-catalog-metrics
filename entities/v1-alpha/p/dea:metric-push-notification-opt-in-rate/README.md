@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Push Notification Opt-In Rate** (PNOR)
 - **Name:** Push Notification Opt-In Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PNOR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mobile App Cold Start Time** (MACST) i
 - **Name:** Mobile App Cold Start Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MACST
 
 ## 2. Definition

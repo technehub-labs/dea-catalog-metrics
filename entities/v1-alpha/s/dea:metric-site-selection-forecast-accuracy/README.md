@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Site Selection Forecast Accuracy** (SS
 - **Name:** Site Selection Forecast Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSFA
 
 ## 2. Definition

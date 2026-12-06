@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Distribution-to-Paid-In Ratio (Private
 - **Name:** Distribution-to-Paid-In Ratio (Private)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPI-IM
 
 ## 2. Definition

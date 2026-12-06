@@ -8,7 +8,7 @@ Candidate Performance Metric record for **E&O Error Rate (Underwriting)** (EOR-U
 - **Name:** E&O Error Rate (Underwriting)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EOR-U
 
 ## 2. Definition

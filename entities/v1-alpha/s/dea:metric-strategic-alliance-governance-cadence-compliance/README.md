@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategic Alliance Governance Cadence 
 - **Name:** Strategic Alliance Governance Cadence Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAGCC
 
 ## 2. Definition

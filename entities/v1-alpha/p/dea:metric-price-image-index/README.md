@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Price Image Index** (PII-RT) in the Op
 - **Name:** Price Image Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PII-RT
 
 ## 2. Definition

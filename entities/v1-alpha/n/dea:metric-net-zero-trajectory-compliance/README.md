@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Zero Trajectory Compliance** (NZTC
 - **Name:** Net Zero Trajectory Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NZTC
 
 ## 2. Definition

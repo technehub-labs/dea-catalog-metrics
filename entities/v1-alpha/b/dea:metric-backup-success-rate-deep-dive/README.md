@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Backup Success Rate (Deep Dive)** (BKP
 - **Name:** Backup Success Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BKPSR
 
 ## 2. Definition

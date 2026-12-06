@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Audit Trail Completeness for AI Decisi
 - **Name:** Audit Trail Completeness for AI Decisions
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATCAD
 
 ## 2. Definition

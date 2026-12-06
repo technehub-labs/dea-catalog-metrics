@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Headway Adherence Coefficient (Deep Di
 - **Name:** Headway Adherence Coefficient (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HAC-D
 
 ## 2. Definition

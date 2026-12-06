@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Branch Footfall to Digital Migration R
 - **Name:** Branch Footfall to Digital Migration Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BFDM
 
 ## 2. Definition

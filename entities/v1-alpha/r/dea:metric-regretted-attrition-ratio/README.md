@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regretted Attrition Ratio** (RAR-EE) i
 - **Name:** Regretted Attrition Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RAR-EE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Disaster Recovery Test Frequency Compl
 - **Name:** Disaster Recovery Test Frequency Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRTF
 
 ## 2. Definition

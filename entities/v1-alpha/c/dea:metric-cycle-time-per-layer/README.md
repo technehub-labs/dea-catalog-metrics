@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cycle Time per Layer** (CTPL) in the O
 - **Name:** Cycle Time per Layer
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTPL
 
 ## 2. Definition

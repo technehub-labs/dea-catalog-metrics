@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Circuit Provisioning Cycle Time** (CPC
 - **Name:** Circuit Provisioning Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPCT
 
 ## 2. Definition

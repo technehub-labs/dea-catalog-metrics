@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Client Referral Rate** (CRR-RE) in the
 - **Name:** Client Referral Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRR-RE
 
 ## 2. Definition

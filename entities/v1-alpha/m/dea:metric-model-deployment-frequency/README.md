@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Deployment Frequency** (MDF-M) i
 - **Name:** Model Deployment Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDF-M
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trade Secret Protection Coverage** (TS
 - **Name:** Trade Secret Protection Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSPC
 
 ## 2. Definition

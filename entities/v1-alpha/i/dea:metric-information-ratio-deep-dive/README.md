@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Information Ratio (Deep Dive)** (IR-D)
 - **Name:** Information Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IR-D
 
 ## 2. Definition

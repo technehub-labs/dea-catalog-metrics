@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Material Utilization Rate (Packaging)*
 - **Name:** Material Utilization Rate (Packaging)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MUR-P
 
 ## 2. Definition

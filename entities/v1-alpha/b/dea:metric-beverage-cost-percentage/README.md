@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Beverage Cost Percentage** (BCP) in th
 - **Name:** Beverage Cost Percentage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCP
 
 ## 2. Definition

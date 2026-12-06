@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Content Readability Score** (CRS-UX) i
 - **Name:** Content Readability Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRS-UX
 
 ## 2. Definition

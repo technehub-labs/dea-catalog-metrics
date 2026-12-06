@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Channel Training Coverage** (CTC-CD) i
 - **Name:** Channel Training Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTC-CD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Partnership Revenue Contribution** (PR
 - **Name:** Partnership Revenue Contribution
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRC-AP
 
 ## 2. Definition

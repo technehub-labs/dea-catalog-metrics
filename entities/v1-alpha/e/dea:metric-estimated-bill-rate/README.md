@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Estimated Bill Rate** (EBR-U) in the O
 - **Name:** Estimated Bill Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EBR-U
 
 ## 2. Definition

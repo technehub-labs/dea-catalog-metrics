@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crisis Communication Activation Time**
 - **Name:** Crisis Communication Activation Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCAT
 
 ## 2. Definition

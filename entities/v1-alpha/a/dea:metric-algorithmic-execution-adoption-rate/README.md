@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Algorithmic Execution Adoption Rate** 
 - **Name:** Algorithmic Execution Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AEAR-T
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Psychological Safety Score - Delivery 
 - **Name:** Psychological Safety Score - Delivery Teams
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSS-DT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Safety Training Completion** (STC) in 
 - **Name:** Safety Training Completion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STC
 
 ## 2. Definition

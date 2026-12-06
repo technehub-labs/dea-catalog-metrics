@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pre-Delinquency Treatment Uptake** (PD
 - **Name:** Pre-Delinquency Treatment Uptake
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDTU
 
 ## 2. Definition

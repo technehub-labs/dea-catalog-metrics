@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategic Initiative Alignment Score**
 - **Name:** Strategic Initiative Alignment Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIAS
 
 ## 2. Definition

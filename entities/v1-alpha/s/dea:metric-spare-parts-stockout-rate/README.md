@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Spare Parts Stockout Rate** (SPS) in t
 - **Name:** Spare Parts Stockout Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPS
 
 ## 2. Definition

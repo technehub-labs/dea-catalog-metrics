@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Quick Ratio (Deep Dive)** (QRDD) in th
 - **Name:** Quick Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QRDD
 
 ## 2. Definition

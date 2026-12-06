@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shelf Life Attainment Rate** (SLAR) in
 - **Name:** Shelf Life Attainment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLAR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reach Growth Rate** (RGR-M) in the Ope
 - **Name:** Reach Growth Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RGR-M
 
 ## 2. Definition

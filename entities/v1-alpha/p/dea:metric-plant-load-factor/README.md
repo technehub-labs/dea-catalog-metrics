@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Plant Load Factor** (PLF) in the OpenD
 - **Name:** Plant Load Factor
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLF
 
 ## 2. Definition

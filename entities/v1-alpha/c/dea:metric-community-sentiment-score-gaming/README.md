@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Community Sentiment Score (Gaming)** (
 - **Name:** Community Sentiment Score (Gaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSS-G
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **MQL to SQL Conversion** (MQL2SQL) in t
 - **Name:** MQL to SQL Conversion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MQL2SQL
 
 ## 2. Definition

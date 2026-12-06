@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Provision Loading Accuracy (Cruise)** 
 - **Name:** Provision Loading Accuracy (Cruise)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLAC
 
 ## 2. Definition

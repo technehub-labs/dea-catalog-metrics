@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rebooking Rate at Checkout (Salon)** (
 - **Name:** Rebooking Rate at Checkout (Salon)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRC-S
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Schedule Performance Index (Programs)*
 - **Name:** Schedule Performance Index (Programs)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPI-P
 
 ## 2. Definition

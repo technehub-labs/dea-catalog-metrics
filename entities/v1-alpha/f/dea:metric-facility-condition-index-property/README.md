@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Facility Condition Index (Property)** 
 - **Name:** Facility Condition Index (Property)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCI-P
 
 ## 2. Definition

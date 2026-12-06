@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cloud Cost per Workload Unit** (CCPW) 
 - **Name:** Cloud Cost per Workload Unit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCPW
 
 ## 2. Definition

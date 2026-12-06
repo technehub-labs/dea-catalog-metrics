@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Documentation Coverage** (APIDC) i
 - **Name:** API Documentation Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APIDC
 
 ## 2. Definition

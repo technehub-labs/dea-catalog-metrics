@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Onboard Gig Worker** (TOGW) in
 - **Name:** Time to Onboard Gig Worker
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TOGW
 
 ## 2. Definition

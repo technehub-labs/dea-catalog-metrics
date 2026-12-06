@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tabletop Exercise Completion Rate** (T
 - **Name:** Tabletop Exercise Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TECR-SOC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reference Master Governance Coverage**
 - **Name:** Reference Master Governance Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RMGC
 
 ## 2. Definition

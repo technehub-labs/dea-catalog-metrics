@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Complaint Rate (Distribution)** (CORD)
 - **Name:** Complaint Rate (Distribution)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CORD
 
 ## 2. Definition

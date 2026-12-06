@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emergency Department Wait Time** (EDWT
 - **Name:** Emergency Department Wait Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EDWT
 
 ## 2. Definition

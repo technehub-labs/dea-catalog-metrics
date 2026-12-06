@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Warranty Recovery Rate (Field)** (WRR-
 - **Name:** Warranty Recovery Rate (Field)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WRR-F
 
 ## 2. Definition

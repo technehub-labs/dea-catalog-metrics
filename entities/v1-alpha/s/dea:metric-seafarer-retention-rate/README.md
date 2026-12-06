@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Seafarer Retention Rate** (SFR-M) in t
 - **Name:** Seafarer Retention Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SFR-M
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Champion-Challenger Evaluation Cycle T
 - **Name:** Champion-Challenger Evaluation Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCECT
 
 ## 2. Definition

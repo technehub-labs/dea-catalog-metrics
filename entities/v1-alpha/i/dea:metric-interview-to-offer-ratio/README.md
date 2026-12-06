@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Interview-to-Offer Ratio** (ITOR) in t
 - **Name:** Interview-to-Offer Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITOR
 
 ## 2. Definition

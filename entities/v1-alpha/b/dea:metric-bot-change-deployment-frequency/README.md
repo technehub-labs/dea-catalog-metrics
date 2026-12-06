@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bot Change Deployment Frequency** (BCD
 - **Name:** Bot Change Deployment Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCDF
 
 ## 2. Definition

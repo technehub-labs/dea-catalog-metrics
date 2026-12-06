@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fare Evasion Rate (Deep Dive)** (FER-D
 - **Name:** Fare Evasion Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FER-D
 
 ## 2. Definition

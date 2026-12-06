@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Workforce Scheduling Efficiency - Fiel
 - **Name:** Workforce Scheduling Efficiency - Field
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WSEF
 
 ## 2. Definition

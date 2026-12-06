@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Knowledge Freshness Index** (KFI) in t
 - **Name:** Knowledge Freshness Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KFI
 
 ## 2. Definition

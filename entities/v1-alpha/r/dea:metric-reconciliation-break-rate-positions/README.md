@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reconciliation Break Rate (Positions)*
 - **Name:** Reconciliation Break Rate (Positions)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RBRP
 
 ## 2. Definition

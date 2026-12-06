@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Abandonment Rate (Deep Dive)** (ABR-D)
 - **Name:** Abandonment Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ABR-D
 
 ## 2. Definition

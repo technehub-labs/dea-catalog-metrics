@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Flight Completion Factor** (FCF-AT) in
 - **Name:** Flight Completion Factor
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCF-AT
 
 ## 2. Definition

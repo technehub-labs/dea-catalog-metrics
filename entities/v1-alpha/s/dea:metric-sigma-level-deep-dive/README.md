@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sigma Level (Deep Dive)** (SIGDD) in t
 - **Name:** Sigma Level (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIGDD
 
 ## 2. Definition

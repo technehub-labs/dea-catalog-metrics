@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Distribution Cost Ratio (Airlines)** (
 - **Name:** Distribution Cost Ratio (Airlines)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCR-A
 
 ## 2. Definition

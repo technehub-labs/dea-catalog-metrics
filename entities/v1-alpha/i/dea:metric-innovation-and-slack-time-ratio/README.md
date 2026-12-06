@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Innovation and Slack Time Ratio** (IST
 - **Name:** Innovation and Slack Time Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ISTR-AG
 
 ## 2. Definition

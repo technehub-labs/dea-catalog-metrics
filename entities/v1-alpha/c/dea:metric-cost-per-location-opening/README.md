@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Location Opening** (CLO) in t
 - **Name:** Cost per Location Opening
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLO
 
 ## 2. Definition

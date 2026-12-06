@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Whiplash / Soft Tissue Claim Share** (
 - **Name:** Whiplash / Soft Tissue Claim Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WSTS
 
 ## 2. Definition

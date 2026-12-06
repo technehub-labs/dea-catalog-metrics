@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Interest Coverage Ratio** (ICR) in the
 - **Name:** Interest Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICR
 
 ## 2. Definition

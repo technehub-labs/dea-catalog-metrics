@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Audit Trail Integrity Rate (Records)**
 - **Name:** Audit Trail Integrity Rate (Records)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATIRR
 
 ## 2. Definition

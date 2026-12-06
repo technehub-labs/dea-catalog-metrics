@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Contact Resolution Rate (Deep Di
 - **Name:** First Contact Resolution Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCRDD
 
 ## 2. Definition

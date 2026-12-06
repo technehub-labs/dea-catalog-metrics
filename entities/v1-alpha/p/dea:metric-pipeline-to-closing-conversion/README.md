@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pipeline-to-Closing Conversion** (P2CC
 - **Name:** Pipeline-to-Closing Conversion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** P2CC
 
 ## 2. Definition

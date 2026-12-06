@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Packaging Reduction Rate** (PKR) in th
 - **Name:** Packaging Reduction Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PKR
 
 ## 2. Definition

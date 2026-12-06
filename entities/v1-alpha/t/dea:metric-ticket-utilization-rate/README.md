@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ticket Utilization Rate** (TUR-A) in t
 - **Name:** Ticket Utilization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TUR-A
 
 ## 2. Definition

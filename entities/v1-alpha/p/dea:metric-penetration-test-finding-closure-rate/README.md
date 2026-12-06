@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Penetration Test Finding Closure Rate*
 - **Name:** Penetration Test Finding Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTFCR
 
 ## 2. Definition

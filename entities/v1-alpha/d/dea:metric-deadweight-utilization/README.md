@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deadweight Utilization** (DWU) in the 
 - **Name:** Deadweight Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DWU
 
 ## 2. Definition

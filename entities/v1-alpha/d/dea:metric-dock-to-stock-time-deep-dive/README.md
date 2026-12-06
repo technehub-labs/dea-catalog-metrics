@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dock-to-Stock Time (Deep Dive)** (D2ST
 - **Name:** Dock-to-Stock Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** D2ST
 
 ## 2. Definition

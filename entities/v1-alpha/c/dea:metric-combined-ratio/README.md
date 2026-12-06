@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Combined Ratio** (CoR) in the OpenDEAM
 - **Name:** Combined Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CoR
 
 ## 2. Definition

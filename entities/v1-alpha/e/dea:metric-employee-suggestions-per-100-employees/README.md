@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Employee Suggestions per 100 Employees
 - **Name:** Employee Suggestions per 100 Employees
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESP100
 
 ## 2. Definition

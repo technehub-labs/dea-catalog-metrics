@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Referral Loop Closure Rate** (RLCR) in
 - **Name:** Referral Loop Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RLCR
 
 ## 2. Definition

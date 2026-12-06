@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Market Share in Underwriting** (MSU) i
 - **Name:** Market Share in Underwriting
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSU
 
 ## 2. Definition

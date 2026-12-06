@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contribution Margin per Unit** (CMU) i
 - **Name:** Contribution Margin per Unit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CMU
 
 ## 2. Definition

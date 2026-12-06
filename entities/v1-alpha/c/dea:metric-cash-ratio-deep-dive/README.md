@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cash Ratio (Deep Dive)** (CashRD) in t
 - **Name:** Cash Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CashRD
 
 ## 2. Definition

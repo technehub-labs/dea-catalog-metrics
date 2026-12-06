@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Skill Inventory Coverage** (SIC-W) in 
 - **Name:** Skill Inventory Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIC-W
 
 ## 2. Definition

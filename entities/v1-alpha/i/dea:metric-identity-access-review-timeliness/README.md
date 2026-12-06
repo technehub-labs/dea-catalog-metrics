@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Identity Access Review Timeliness** (I
 - **Name:** Identity Access Review Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IART
 
 ## 2. Definition

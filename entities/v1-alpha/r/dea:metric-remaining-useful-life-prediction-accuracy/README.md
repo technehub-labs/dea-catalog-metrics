@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Remaining Useful Life Prediction Accur
 - **Name:** Remaining Useful Life Prediction Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RULPA
 
 ## 2. Definition

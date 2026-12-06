@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Standard Contract Clause Adoption Rate
 - **Name:** Standard Contract Clause Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCCA
 
 ## 2. Definition

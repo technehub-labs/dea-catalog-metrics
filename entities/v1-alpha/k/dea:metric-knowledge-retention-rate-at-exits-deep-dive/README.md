@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Knowledge Retention Rate at Exits (Dee
 - **Name:** Knowledge Retention Rate at Exits (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** KRE-D
 
 ## 2. Definition

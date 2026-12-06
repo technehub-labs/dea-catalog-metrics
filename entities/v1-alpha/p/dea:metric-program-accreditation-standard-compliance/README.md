@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Program Accreditation Standard Complia
 - **Name:** Program Accreditation Standard Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PASC
 
 ## 2. Definition

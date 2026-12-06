@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Log Loss (Cross-Entropy)** (LOGL) in t
 - **Name:** Log Loss (Cross-Entropy)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LOGL
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **At-Risk Learner Intervention Rate** (A
 - **Name:** At-Risk Learner Intervention Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ALIR
 
 ## 2. Definition

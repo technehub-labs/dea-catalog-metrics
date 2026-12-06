@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulator Inquiry Response Time** (RIR
 - **Name:** Regulator Inquiry Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RIRT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **GOPPAR - Gross Operating Profit per Av
 - **Name:** GOPPAR - Gross Operating Profit per Available Room
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GOPPAR
 
 ## 2. Definition

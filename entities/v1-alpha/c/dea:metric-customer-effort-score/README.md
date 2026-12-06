@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Effort Score** (CES) in the O
 - **Name:** Customer Effort Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CES
 
 ## 2. Definition

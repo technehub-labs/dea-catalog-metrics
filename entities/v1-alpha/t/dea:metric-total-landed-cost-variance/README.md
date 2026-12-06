@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Total Landed Cost Variance** (TLCV) in
 - **Name:** Total Landed Cost Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TLCV
 
 ## 2. Definition

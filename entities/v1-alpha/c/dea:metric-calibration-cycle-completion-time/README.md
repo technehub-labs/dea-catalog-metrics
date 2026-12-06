@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Calibration Cycle Completion Time** (B
 - **Name:** Calibration Cycle Completion Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCCT-OKR
 
 ## 2. Definition

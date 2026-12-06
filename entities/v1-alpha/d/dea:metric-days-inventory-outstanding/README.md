@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Days Inventory Outstanding** (DIO) in 
 - **Name:** Days Inventory Outstanding
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DIO
 
 ## 2. Definition

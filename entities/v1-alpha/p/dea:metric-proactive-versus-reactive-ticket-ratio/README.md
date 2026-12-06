@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Proactive versus Reactive Ticket Ratio
 - **Name:** Proactive versus Reactive Ticket Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PVRTR
 
 ## 2. Definition

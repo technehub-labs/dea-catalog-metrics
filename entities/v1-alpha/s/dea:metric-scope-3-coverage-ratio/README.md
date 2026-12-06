@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scope 3 Coverage Ratio** (S3CR) in the
 - **Name:** Scope 3 Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** S3CR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk Network Density Index** (RNDI) in
 - **Name:** Risk Network Density Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RNDI
 
 ## 2. Definition

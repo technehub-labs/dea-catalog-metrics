@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Test Execution Time Trend** (TETT-CI) 
 - **Name:** Test Execution Time Trend
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TETT-CI
 
 ## 2. Definition

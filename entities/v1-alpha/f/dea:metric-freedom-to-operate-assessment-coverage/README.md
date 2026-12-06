@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Freedom-to-Operate Assessment Coverage
 - **Name:** Freedom-to-Operate Assessment Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTOC
 
 ## 2. Definition

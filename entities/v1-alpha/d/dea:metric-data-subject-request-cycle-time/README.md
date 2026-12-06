@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Subject Request Cycle Time** (DSR
 - **Name:** Data Subject Request Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSRCT
 
 ## 2. Definition

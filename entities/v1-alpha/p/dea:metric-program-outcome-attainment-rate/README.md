@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Program Outcome Attainment Rate** (POA
 - **Name:** Program Outcome Attainment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** POAR
 
 ## 2. Definition

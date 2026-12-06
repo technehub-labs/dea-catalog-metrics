@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sponsorship Activation Delivery Rate**
 - **Name:** Sponsorship Activation Delivery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SADR-S
 
 ## 2. Definition

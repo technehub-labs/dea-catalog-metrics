@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Finding Closure Time** (RFC
 - **Name:** Regulatory Finding Closure Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFCT
 
 ## 2. Definition

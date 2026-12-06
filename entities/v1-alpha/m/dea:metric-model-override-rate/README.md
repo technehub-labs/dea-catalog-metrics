@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Override Rate** (MOR-AI) in the 
 - **Name:** Model Override Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MOR-AI
 
 ## 2. Definition

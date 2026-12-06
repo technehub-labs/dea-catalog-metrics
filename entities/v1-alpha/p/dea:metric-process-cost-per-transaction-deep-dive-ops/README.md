@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Cost per Transaction (Deep Div
 - **Name:** Process Cost per Transaction (Deep Dive - Ops)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCPTD
 
 ## 2. Definition

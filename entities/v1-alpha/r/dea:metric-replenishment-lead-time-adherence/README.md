@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Replenishment Lead Time Adherence** (R
 - **Name:** Replenishment Lead Time Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RLTA
 
 ## 2. Definition

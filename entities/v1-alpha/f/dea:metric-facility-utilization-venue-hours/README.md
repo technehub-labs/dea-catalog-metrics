@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Facility Utilization (Venue Hours)** (
 - **Name:** Facility Utilization (Venue Hours)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FUH
 
 ## 2. Definition

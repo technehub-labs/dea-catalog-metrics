@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Drift Detection Coverage** (DDDC)
 - **Name:** Data Drift Detection Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDDC
 
 ## 2. Definition

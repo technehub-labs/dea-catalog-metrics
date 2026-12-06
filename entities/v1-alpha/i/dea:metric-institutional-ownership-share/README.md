@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Institutional Ownership Share** (IOS) 
 - **Name:** Institutional Ownership Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IOS
 
 ## 2. Definition

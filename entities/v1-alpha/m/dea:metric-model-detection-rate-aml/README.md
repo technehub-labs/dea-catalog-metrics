@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Detection Rate - AML** (MDRA) in
 - **Name:** Model Detection Rate - AML
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDRA
 
 ## 2. Definition

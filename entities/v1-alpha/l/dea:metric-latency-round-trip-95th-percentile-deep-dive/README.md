@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Latency - Round Trip 95th Percentile (
 - **Name:** Latency - Round Trip 95th Percentile (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTT95
 
 ## 2. Definition

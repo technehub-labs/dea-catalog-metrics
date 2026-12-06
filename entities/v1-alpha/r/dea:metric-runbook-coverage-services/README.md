@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Runbook Coverage (Services)** (RBCS) i
 - **Name:** Runbook Coverage (Services)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RBCS
 
 ## 2. Definition

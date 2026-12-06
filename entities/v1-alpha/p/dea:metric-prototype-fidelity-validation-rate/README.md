@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Prototype Fidelity Validation Rate** (
 - **Name:** Prototype Fidelity Validation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PFVR
 
 ## 2. Definition

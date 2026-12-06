@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Run versus Change Spend Ratio (Deep Di
 - **Name:** Run versus Change Spend Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RVCS-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Door-to-Doctor Time** (D2D) in the Ope
 - **Name:** Door-to-Doctor Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** D2D
 
 ## 2. Definition

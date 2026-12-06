@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Insurance Rejection Rate (Pharmacy)** 
 - **Name:** Insurance Rejection Rate (Pharmacy)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRR-Ph
 
 ## 2. Definition

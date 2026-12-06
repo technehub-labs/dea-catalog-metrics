@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Idle Time Ratio (Contact Center)** (IT
 - **Name:** Idle Time Ratio (Contact Center)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITR-CC
 
 ## 2. Definition

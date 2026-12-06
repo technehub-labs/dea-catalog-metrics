@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crash-Free Session Rate** (CFSR) in th
 - **Name:** Crash-Free Session Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFSR
 
 ## 2. Definition

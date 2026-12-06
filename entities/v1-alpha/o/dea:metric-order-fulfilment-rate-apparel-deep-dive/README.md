@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Fulfilment Rate - Apparel (Deep 
 - **Name:** Order Fulfilment Rate - Apparel (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OFR-D2
 
 ## 2. Definition

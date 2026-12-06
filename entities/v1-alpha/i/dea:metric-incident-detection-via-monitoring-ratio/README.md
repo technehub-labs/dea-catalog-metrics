@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Detection via Monitoring Rati
 - **Name:** Incident Detection via Monitoring Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IDVMR
 
 ## 2. Definition

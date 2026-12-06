@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attention Metric Score (Ads)** (AMS) i
 - **Name:** Attention Metric Score (Ads)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AMS
 
 ## 2. Definition

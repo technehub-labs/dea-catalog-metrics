@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Thermal Comfort Compliance** (TCC-E) i
 - **Name:** Thermal Comfort Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCC-E
 
 ## 2. Definition

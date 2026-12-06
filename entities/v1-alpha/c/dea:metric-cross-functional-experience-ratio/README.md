@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cross-Functional Experience Ratio** (C
 - **Name:** Cross-Functional Experience Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFER-BSC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Audience Match Rate (Deep Dive)** (AMR
 - **Name:** Audience Match Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AMR-D
 
 ## 2. Definition

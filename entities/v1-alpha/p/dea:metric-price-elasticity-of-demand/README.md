@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Price Elasticity of Demand** (PED) in 
 - **Name:** Price Elasticity of Demand
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PED
 
 ## 2. Definition

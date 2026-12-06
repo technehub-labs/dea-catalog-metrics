@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Decision Cycle Time** (DCT) in the Ope
 - **Name:** Decision Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recovery Time Objective Compliance Rat
 - **Name:** Recovery Time Objective Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTOCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Materials Waste Ratio (Construction De
 - **Name:** Materials Waste Ratio (Construction Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MWR-D
 
 ## 2. Definition

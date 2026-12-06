@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Amendment Tracking Completeness** (ATC
 - **Name:** Amendment Tracking Completeness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATC-CL
 
 ## 2. Definition

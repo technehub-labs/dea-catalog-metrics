@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Community Grievance Resolution Time** 
 - **Name:** Community Grievance Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CGRT
 
 ## 2. Definition

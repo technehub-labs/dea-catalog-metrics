@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Churn Rate** (CCR) in the Ope
 - **Name:** Customer Churn Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCR
 
 ## 2. Definition

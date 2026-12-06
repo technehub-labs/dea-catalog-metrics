@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tariff Classification Accuracy** (TCA)
 - **Name:** Tariff Classification Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCA
 
 ## 2. Definition

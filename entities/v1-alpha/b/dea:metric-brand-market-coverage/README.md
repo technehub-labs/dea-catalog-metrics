@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Brand Market Coverage** (BMC) in the O
 - **Name:** Brand Market Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BMC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Missing Signature Rate** (MSR-CL) in t
 - **Name:** Missing Signature Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSR-CL
 
 ## 2. Definition

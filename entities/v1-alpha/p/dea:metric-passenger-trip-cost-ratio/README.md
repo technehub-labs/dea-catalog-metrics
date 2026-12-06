@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passenger Trip Cost Ratio** (PTCR-AT) 
 - **Name:** Passenger Trip Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTCR-AT
 
 ## 2. Definition

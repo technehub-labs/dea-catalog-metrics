@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Global Process Standardization Rate** 
 - **Name:** Global Process Standardization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GPSR
 
 ## 2. Definition

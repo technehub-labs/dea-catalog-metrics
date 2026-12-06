@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Material Waste Rate (Construction)** (
 - **Name:** Material Waste Rate (Construction)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MWR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Freight Cost per Unit** (FCPU) in the 
 - **Name:** Freight Cost per Unit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCPU
 
 ## 2. Definition

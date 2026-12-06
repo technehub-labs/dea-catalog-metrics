@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defect Density per KLOC** (DDKLOC) in 
 - **Name:** Defect Density per KLOC
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDKLOC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Energy Intensity of Refining** (EIR) i
 - **Name:** Energy Intensity of Refining
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EIR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cash Flow Return on Investment** (CFRO
 - **Name:** Cash Flow Return on Investment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFROI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capability Maturity Assessment Currenc
 - **Name:** Capability Maturity Assessment Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CMAC-OM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Line Efficiency (Apparel)** (LEA) in t
 - **Name:** Line Efficiency (Apparel)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LEA
 
 ## 2. Definition

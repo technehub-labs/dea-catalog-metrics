@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fare Yield** (FY) in the OpenDEAM Metr
 - **Name:** Fare Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FY
 
 ## 2. Definition

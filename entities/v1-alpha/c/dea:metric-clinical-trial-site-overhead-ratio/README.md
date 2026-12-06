@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Clinical Trial Site Overhead Ratio** (
 - **Name:** Clinical Trial Site Overhead Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTSO
 
 ## 2. Definition

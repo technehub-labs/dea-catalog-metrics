@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Milestone Achievement Confidence** (MA
 - **Name:** Milestone Achievement Confidence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MAC
 
 ## 2. Definition

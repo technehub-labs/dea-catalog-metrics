@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Quality Index** (DQI) in the Open
 - **Name:** Data Quality Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DQI
 
 ## 2. Definition

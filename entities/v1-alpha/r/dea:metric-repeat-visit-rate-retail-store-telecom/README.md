@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Repeat Visit Rate (Retail Store Teleco
 - **Name:** Repeat Visit Rate (Retail Store Telecom)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RVR
 
 ## 2. Definition

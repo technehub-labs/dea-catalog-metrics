@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Punch List Closure Rate (Deep Dive)** 
 - **Name:** Punch List Closure Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLCR-D
 
 ## 2. Definition

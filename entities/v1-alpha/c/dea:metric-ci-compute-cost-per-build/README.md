@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CI Compute Cost per Build** (CICPB) in
 - **Name:** CI Compute Cost per Build
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CICPB
 
 ## 2. Definition

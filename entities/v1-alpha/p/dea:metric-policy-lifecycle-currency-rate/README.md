@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Policy Lifecycle Currency Rate** (PLCR
 - **Name:** Policy Lifecycle Currency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLCR-GOV
 
 ## 2. Definition

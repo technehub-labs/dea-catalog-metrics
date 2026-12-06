@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Management Action Closure Rate** (MACR
 - **Name:** Management Action Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MACR
 
 ## 2. Definition

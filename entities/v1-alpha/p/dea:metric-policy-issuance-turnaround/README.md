@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Policy Issuance Turnaround** (PIT) in 
 - **Name:** Policy Issuance Turnaround
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIT
 
 ## 2. Definition

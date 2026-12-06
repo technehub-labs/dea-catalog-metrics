@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Third-Party Model Bias Attestation Rat
 - **Name:** Third-Party Model Bias Attestation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TMBAR
 
 ## 2. Definition

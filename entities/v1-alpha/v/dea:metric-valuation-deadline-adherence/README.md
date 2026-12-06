@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Valuation Deadline Adherence** (VDA) i
 - **Name:** Valuation Deadline Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VDA
 
 ## 2. Definition

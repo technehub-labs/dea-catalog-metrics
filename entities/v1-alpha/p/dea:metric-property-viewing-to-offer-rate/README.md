@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Property Viewing to Offer Rate** (V2O)
 - **Name:** Property Viewing to Offer Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** V2O
 
 ## 2. Definition

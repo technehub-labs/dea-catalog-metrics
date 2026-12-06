@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Infrastructure Cost per Prediction** (
 - **Name:** Infrastructure Cost per Prediction
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICPP-M
 
 ## 2. Definition

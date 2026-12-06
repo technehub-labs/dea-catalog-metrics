@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Farm-to-Shelf Traceability Coverage** 
 - **Name:** Farm-to-Shelf Traceability Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSTC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategy Risk Indicator Integration Ra
 - **Name:** Strategy Risk Indicator Integration Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRII
 
 ## 2. Definition

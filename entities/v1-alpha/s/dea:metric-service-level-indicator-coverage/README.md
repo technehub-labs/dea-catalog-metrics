@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Level Indicator Coverage** (SL
 - **Name:** Service Level Indicator Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLIC
 
 ## 2. Definition

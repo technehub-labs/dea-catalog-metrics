@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lot Hold Aging** (LHA-S) in the OpenDE
 - **Name:** Lot Hold Aging
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LHA-S
 
 ## 2. Definition

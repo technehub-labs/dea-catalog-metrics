@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Source System Registration Compliance*
 - **Name:** Source System Registration Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSRC-MD
 
 ## 2. Definition

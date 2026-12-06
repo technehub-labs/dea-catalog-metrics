@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deployment Frequency** (DF) in the Ope
 - **Name:** Deployment Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DF
 
 ## 2. Definition

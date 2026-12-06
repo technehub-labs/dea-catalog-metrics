@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Estimate Accuracy - Schedule** (EAS-PM
 - **Name:** Estimate Accuracy - Schedule
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EAS-PM
 
 ## 2. Definition

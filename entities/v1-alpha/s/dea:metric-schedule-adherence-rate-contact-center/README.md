@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Schedule Adherence Rate (Contact Cente
 - **Name:** Schedule Adherence Rate (Contact Center)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAR-CC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Human Review Coverage of Automated Dec
 - **Name:** Human Review Coverage of Automated Decisions
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HRCAD
 
 ## 2. Definition

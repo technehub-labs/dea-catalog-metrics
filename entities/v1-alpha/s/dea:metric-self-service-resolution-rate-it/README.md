@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Self-Service Resolution Rate - IT** (S
 - **Name:** Self-Service Resolution Rate - IT
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSRR-IT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Article Defect Rate** (ADR-KM) in the 
 - **Name:** Article Defect Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADR-KM
 
 ## 2. Definition

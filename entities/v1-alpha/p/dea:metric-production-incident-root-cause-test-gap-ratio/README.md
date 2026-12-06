@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Production Incident Root Cause - Test 
 - **Name:** Production Incident Root Cause - Test Gap Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIRC-TG
 
 ## 2. Definition

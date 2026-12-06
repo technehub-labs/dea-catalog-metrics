@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net New ARR per Sales Rep** (NNAR) in 
 - **Name:** Net New ARR per Sales Rep
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NNAR
 
 ## 2. Definition

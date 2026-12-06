@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Settlement Window Compliance Rate** (S
 - **Name:** Settlement Window Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SWCR
 
 ## 2. Definition

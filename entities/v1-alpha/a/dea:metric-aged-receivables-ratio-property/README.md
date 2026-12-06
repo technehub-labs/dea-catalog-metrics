@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Aged Receivables Ratio (Property)** (A
 - **Name:** Aged Receivables Ratio (Property)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARR-P
 
 ## 2. Definition

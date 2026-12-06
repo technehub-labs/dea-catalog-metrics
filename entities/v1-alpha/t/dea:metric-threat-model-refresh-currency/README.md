@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Threat Model Refresh Currency** (TMFC)
 - **Name:** Threat Model Refresh Currency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TMFC
 
 ## 2. Definition

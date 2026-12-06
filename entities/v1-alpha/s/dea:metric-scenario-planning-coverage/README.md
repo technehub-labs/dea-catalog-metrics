@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scenario Planning Coverage** (SPC-S) i
 - **Name:** Scenario Planning Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPC-S
 
 ## 2. Definition

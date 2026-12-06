@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bandwidth Utilization** (BU-T) in the 
 - **Name:** Bandwidth Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BU-T
 
 ## 2. Definition

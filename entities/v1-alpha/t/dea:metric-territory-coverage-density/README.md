@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Territory Coverage Density** (TCD) in 
 - **Name:** Territory Coverage Density
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCD
 
 ## 2. Definition

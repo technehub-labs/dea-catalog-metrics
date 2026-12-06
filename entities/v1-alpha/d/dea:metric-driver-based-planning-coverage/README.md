@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Driver-Based Planning Coverage** (DBPC
 - **Name:** Driver-Based Planning Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DBPC
 
 ## 2. Definition

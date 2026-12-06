@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Health Index (Deep Dive)** (AHID
 - **Name:** Asset Health Index (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AHID
 
 ## 2. Definition

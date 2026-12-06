@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Local Resident Discount Uptake** (LRDU
 - **Name:** Local Resident Discount Uptake
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LRDU
 
 ## 2. Definition

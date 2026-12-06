@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emergency Network Change Ratio** (ENCR
 - **Name:** Emergency Network Change Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ENCR
 
 ## 2. Definition

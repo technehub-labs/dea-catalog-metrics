@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Risk Owner Assignment Rate** (ROAR-P) 
 - **Name:** Risk Owner Assignment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ROAR-P
 
 ## 2. Definition

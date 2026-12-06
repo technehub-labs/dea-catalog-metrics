@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Manager 1:1 Cadence Compliance (Deep D
 - **Name:** Manager 1:1 Cadence Compliance (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MO1CC
 
 ## 2. Definition

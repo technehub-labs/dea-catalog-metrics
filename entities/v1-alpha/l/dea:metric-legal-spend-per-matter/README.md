@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legal Spend per Matter** (LSPM) in the
 - **Name:** Legal Spend per Matter
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LSPM
 
 ## 2. Definition

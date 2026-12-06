@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sales per Labor Hour** (SPLH) in the O
 - **Name:** Sales per Labor Hour
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPLH
 
 ## 2. Definition

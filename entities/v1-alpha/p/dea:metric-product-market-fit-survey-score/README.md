@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product-Market Fit Survey Score** (PMF
 - **Name:** Product-Market Fit Survey Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMFS
 
 ## 2. Definition

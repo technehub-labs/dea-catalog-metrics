@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Batch Scoring Window Compliance** (BSW
 - **Name:** Batch Scoring Window Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSWC-M
 
 ## 2. Definition

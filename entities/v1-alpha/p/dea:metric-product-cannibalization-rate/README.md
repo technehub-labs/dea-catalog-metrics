@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product Cannibalization Rate** (PCR-T)
 - **Name:** Product Cannibalization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCR-T
 
 ## 2. Definition

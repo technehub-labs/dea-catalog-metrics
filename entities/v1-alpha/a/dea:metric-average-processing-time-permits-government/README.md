@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Processing Time - Permits (Gov
 - **Name:** Average Processing Time - Permits (Government)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APTP
 
 ## 2. Definition

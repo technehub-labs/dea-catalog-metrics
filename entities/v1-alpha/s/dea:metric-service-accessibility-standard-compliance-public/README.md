@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Accessibility Standard Complia
 - **Name:** Service Accessibility Standard Compliance (Public)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SASCP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Break-even Load Factor** (BELF) in the
 - **Name:** Break-even Load Factor
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BELF
 
 ## 2. Definition

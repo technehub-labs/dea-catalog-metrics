@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vital Records Duplicate Rate** (VRDR) 
 - **Name:** Vital Records Duplicate Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VRDR
 
 ## 2. Definition

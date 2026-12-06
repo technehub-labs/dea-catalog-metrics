@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gini Coefficient (Model Discrimination
 - **Name:** Gini Coefficient (Model Discrimination)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GINIM
 
 ## 2. Definition

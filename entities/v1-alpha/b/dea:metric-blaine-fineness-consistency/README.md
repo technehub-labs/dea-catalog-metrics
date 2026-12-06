@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Blaine Fineness Consistency** (BFC) in
 - **Name:** Blaine Fineness Consistency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BFC
 
 ## 2. Definition

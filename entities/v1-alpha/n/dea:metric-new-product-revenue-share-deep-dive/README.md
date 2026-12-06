@@ -8,7 +8,7 @@ Candidate Performance Metric record for **New Product Revenue Share (Deep Dive)*
 - **Name:** New Product Revenue Share (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NPRS-D
 
 ## 2. Definition

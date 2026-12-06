@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Records Management Training Coverage**
 - **Name:** Records Management Training Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RMTC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legal Hold Application Timeliness** (L
 - **Name:** Legal Hold Application Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LHAT
 
 ## 2. Definition

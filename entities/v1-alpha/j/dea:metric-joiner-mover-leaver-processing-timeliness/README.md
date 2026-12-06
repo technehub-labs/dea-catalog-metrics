@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Joiner-Mover-Leaver Processing Timelin
 - **Name:** Joiner-Mover-Leaver Processing Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** JMLPT
 
 ## 2. Definition

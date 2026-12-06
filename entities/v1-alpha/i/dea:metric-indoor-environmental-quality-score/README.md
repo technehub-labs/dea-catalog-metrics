@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Indoor Environmental Quality Score** (
 - **Name:** Indoor Environmental Quality Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IEQS
 
 ## 2. Definition

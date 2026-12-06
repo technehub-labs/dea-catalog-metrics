@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Baggage Handling System Availability (
 - **Name:** Baggage Handling System Availability (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BHSA
 
 ## 2. Definition

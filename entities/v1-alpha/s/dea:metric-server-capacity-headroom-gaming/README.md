@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Server Capacity Headroom (Gaming)** (S
 - **Name:** Server Capacity Headroom (Gaming)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCH-G
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crop Yield per Hectare** (CYH) in the 
 - **Name:** Crop Yield per Hectare
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CYH
 
 ## 2. Definition

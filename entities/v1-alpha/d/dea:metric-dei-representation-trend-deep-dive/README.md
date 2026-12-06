@@ -8,7 +8,7 @@ Candidate Performance Metric record for **DEI Representation Trend (Deep Dive)**
 - **Name:** DEI Representation Trend (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DEIRT-D
 
 ## 2. Definition

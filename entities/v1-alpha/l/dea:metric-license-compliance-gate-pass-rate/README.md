@@ -8,7 +8,7 @@ Candidate Performance Metric record for **License Compliance Gate Pass Rate** (L
 - **Name:** License Compliance Gate Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCGPR
 
 ## 2. Definition

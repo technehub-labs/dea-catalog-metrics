@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost of Quality Ratio** (COQR) in the 
 - **Name:** Cost of Quality Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COQR
 
 ## 2. Definition

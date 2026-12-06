@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Negotiation Round Count** (NRC-CL) in 
 - **Name:** Negotiation Round Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NRC-CL
 
 ## 2. Definition

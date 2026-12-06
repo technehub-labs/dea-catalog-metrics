@@ -8,7 +8,7 @@ Candidate Performance Metric record for **AI Governance Committee Cadence Compli
 - **Name:** AI Governance Committee Cadence Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AIGCC
 
 ## 2. Definition

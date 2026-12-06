@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Store Staffing Ratio** (SSR2) in the O
 - **Name:** Store Staffing Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSR2
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Matter Intake Standardization Rate** (
 - **Name:** Matter Intake Standardization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MISR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Solar Performance Ratio** (SPR) in the
 - **Name:** Solar Performance Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPR
 
 ## 2. Definition

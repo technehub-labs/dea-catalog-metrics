@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Revenue per Available Berth Day** 
 - **Name:** Net Revenue per Available Berth Day
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NRABD
 
 ## 2. Definition

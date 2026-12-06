@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stale Review Abandonment Rate** (SRAR)
 - **Name:** Stale Review Abandonment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRAR
 
 ## 2. Definition

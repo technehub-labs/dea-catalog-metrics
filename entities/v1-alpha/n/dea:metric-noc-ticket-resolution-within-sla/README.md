@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NOC Ticket Resolution within SLA** (NC
 - **Name:** NOC Ticket Resolution within SLA
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NCTRS
 
 ## 2. Definition

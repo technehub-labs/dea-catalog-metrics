@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Submission Data Completeness** (SDC) i
 - **Name:** Submission Data Completeness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDC
 
 ## 2. Definition

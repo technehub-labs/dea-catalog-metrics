@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maintenance Work Order Backlog (Hotels
 - **Name:** Maintenance Work Order Backlog (Hotels)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MWOB
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Equipment Idle Time** (EIT) in the Ope
 - **Name:** Equipment Idle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EIT
 
 ## 2. Definition

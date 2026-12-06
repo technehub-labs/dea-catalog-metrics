@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost Avoidance from Automation** (CAA)
 - **Name:** Cost Avoidance from Automation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAA
 
 ## 2. Definition

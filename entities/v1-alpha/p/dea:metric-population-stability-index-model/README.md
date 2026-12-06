@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Population Stability Index (Model)** (
 - **Name:** Population Stability Index (Model)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSIM
 
 ## 2. Definition

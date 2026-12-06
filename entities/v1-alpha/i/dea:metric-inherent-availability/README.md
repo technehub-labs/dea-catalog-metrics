@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inherent Availability** (IAVL) in the 
 - **Name:** Inherent Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IAVL
 
 ## 2. Definition

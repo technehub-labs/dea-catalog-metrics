@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Show Cancellation Rate** (SCR-V) in th
 - **Name:** Show Cancellation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCR-V
 
 ## 2. Definition

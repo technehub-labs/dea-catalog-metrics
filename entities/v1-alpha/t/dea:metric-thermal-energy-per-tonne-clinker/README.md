@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Thermal Energy per Tonne Clinker** (TE
 - **Name:** Thermal Energy per Tonne Clinker
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TETC
 
 ## 2. Definition

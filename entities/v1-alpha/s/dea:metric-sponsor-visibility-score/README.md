@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sponsor Visibility Score** (SVS) in th
 - **Name:** Sponsor Visibility Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SVS
 
 ## 2. Definition

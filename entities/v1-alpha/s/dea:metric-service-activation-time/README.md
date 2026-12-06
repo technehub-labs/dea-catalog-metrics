@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Activation Time** (SAT) in the
 - **Name:** Service Activation Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAT
 
 ## 2. Definition

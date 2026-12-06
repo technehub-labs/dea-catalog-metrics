@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Non-Standard Clause Exception Rate** (
 - **Name:** Non-Standard Clause Exception Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NSCER
 
 ## 2. Definition

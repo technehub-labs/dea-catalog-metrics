@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Onboarding Completion Rate** (OCR) in 
 - **Name:** Onboarding Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCR
 
 ## 2. Definition

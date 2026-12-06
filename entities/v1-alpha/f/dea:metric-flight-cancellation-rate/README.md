@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Flight Cancellation Rate** (FCR) in th
 - **Name:** Flight Cancellation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Condition Index (Public Infrastr
 - **Name:** Asset Condition Index (Public Infrastructure)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACI-P
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Corrective Action Effectiveness** (CAE
 - **Name:** Corrective Action Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Continuity Training Participation** (C
 - **Name:** Continuity Training Participation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTP-B
 
 ## 2. Definition

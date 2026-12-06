@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Investment Yield vs Benchmark (Treasur
 - **Name:** Investment Yield vs Benchmark (Treasury)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IYBT
 
 ## 2. Definition

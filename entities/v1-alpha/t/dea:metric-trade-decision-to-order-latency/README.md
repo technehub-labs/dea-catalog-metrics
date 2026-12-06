@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trade Decision-to-Order Latency** (TDO
 - **Name:** Trade Decision-to-Order Latency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDOL-T
 
 ## 2. Definition

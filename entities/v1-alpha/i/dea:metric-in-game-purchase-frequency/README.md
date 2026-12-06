@@ -8,7 +8,7 @@ Candidate Performance Metric record for **In-Game Purchase Frequency** (IGPF) in
 - **Name:** In-Game Purchase Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IGPF
 
 ## 2. Definition

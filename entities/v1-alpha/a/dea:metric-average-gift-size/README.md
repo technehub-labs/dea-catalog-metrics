@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Gift Size** (AGS) in the OpenD
 - **Name:** Average Gift Size
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AGS
 
 ## 2. Definition

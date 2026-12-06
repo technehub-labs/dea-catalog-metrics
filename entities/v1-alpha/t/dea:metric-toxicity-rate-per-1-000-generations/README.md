@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Toxicity Rate per 1,000 Generations** 
 - **Name:** Toxicity Rate per 1,000 Generations
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TOXR
 
 ## 2. Definition

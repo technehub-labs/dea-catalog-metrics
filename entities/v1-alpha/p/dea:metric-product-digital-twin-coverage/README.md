@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product Digital Twin Coverage** (PDTC)
 - **Name:** Product Digital Twin Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDTC
 
 ## 2. Definition

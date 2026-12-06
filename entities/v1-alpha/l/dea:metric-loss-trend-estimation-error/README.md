@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loss Trend Estimation Error** (LTE) in
 - **Name:** Loss Trend Estimation Error
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LTE
 
 ## 2. Definition

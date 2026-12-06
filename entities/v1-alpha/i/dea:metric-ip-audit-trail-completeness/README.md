@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IP Audit Trail Completeness** (IATC) i
 - **Name:** IP Audit Trail Completeness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IATC
 
 ## 2. Definition

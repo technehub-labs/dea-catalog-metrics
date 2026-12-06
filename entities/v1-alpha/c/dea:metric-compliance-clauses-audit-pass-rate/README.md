@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance Clauses Audit Pass Rate** (
 - **Name:** Compliance Clauses Audit Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCAP
 
 ## 2. Definition

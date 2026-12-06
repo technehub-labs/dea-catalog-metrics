@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mission Success Rate** (MSR-D) in the 
 - **Name:** Mission Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSR-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vulnerable Population Service Uptake**
 - **Name:** Vulnerable Population Service Uptake
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VPSU
 
 ## 2. Definition

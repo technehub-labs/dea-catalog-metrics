@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Initial Denial Rate** (IDR) in the Ope
 - **Name:** Initial Denial Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IDR
 
 ## 2. Definition

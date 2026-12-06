@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Monthly Member Churn** (MMC-F) in the 
 - **Name:** Monthly Member Churn
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MMC-F
 
 ## 2. Definition

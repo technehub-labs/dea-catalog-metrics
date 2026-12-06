@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shared Service Adoption Ratio (Deep Di
 - **Name:** Shared Service Adoption Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSAR-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First-Time Resolution Rate (Citizen Se
 - **Name:** First-Time Resolution Rate (Citizen Services)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTRCS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hit Rate by Pipeline Stage** (HRS) in 
 - **Name:** Hit Rate by Pipeline Stage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HRS
 
 ## 2. Definition

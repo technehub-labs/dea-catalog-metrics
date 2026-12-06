@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Norovirus or GI Outbreak Rate (Cruise)
 - **Name:** Norovirus or GI Outbreak Rate (Cruise)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GIOR
 
 ## 2. Definition

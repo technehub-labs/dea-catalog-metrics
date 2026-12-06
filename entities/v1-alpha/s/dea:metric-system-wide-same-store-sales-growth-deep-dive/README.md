@@ -8,7 +8,7 @@ Candidate Performance Metric record for **System-wide Same-Store Sales Growth (D
 - **Name:** System-wide Same-Store Sales Growth (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSSG-D
 
 ## 2. Definition

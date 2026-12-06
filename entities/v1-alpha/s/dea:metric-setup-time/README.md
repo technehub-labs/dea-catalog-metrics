@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Setup Time** (SET) in the OpenDEAM Met
 - **Name:** Setup Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SET
 
 ## 2. Definition

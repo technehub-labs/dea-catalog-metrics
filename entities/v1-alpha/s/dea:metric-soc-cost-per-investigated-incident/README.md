@@ -8,7 +8,7 @@ Candidate Performance Metric record for **SOC Cost per Investigated Incident** (
 - **Name:** SOC Cost per Investigated Incident
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOCPII
 
 ## 2. Definition

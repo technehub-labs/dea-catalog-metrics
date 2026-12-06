@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tailings Dam Inspection Compliance** (
 - **Name:** Tailings Dam Inspection Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDIC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Single Source of Truth Metric Adoption
 - **Name:** Single Source of Truth Metric Adoption
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSTMA
 
 ## 2. Definition

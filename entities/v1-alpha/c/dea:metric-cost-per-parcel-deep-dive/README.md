@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Parcel (Deep Dive)** (CPP-D) 
 - **Name:** Cost per Parcel (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPP-D
 
 ## 2. Definition

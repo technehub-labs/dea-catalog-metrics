@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Best Execution Compliance Rate** (BECR
 - **Name:** Best Execution Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BECR-IM
 
 ## 2. Definition

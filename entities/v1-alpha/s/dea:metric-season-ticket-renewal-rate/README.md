@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Season Ticket Renewal Rate** (STRR) in
 - **Name:** Season Ticket Renewal Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STRR
 
 ## 2. Definition

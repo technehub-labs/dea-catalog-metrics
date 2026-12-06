@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Command Structure Deployment 
 - **Name:** Incident Command Structure Deployment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICSDR
 
 ## 2. Definition

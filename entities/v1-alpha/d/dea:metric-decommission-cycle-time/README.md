@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Decommission Cycle Time** (DCT-DC) in 
 - **Name:** Decommission Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCT-DC
 
 ## 2. Definition

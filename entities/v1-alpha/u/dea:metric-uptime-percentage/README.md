@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Uptime Percentage** (UP) in the OpenDE
 - **Name:** Uptime Percentage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UP
 
 ## 2. Definition

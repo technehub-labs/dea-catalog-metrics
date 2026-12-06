@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Conversation Abandonment Rate** (CAR-C
 - **Name:** Conversation Abandonment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAR-CB
 
 ## 2. Definition

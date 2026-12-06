@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Center Wait Time (Public)** (S
 - **Name:** Service Center Wait Time (Public)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCWTP
 
 ## 2. Definition

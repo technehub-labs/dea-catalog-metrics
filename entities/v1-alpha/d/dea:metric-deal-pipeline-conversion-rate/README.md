@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deal Pipeline Conversion Rate** (DPCR)
 - **Name:** Deal Pipeline Conversion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DPCR
 
 ## 2. Definition

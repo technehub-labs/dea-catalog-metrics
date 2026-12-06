@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Headcount Growth Rate** (HGR) in the O
 - **Name:** Headcount Growth Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HGR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Internal Customer Satisfaction (GBS)**
 - **Name:** Internal Customer Satisfaction (GBS)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICSAT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Burnout Index** (BOI) in the OpenDEAM 
 - **Name:** Burnout Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BOI
 
 ## 2. Definition

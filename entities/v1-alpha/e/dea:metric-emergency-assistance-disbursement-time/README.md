@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emergency Assistance Disbursement Time
 - **Name:** Emergency Assistance Disbursement Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EADT
 
 ## 2. Definition

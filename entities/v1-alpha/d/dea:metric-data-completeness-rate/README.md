@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Completeness Rate** (DCR-DQ) in t
 - **Name:** Data Completeness Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCR-DQ
 
 ## 2. Definition

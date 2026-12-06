@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Listing to Sale Ratio** (LSR-RE) in th
 - **Name:** Listing to Sale Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LSR-RE
 
 ## 2. Definition

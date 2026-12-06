@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Days on Market** (DOM) in the OpenDEAM
 - **Name:** Days on Market
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DOM
 
 ## 2. Definition

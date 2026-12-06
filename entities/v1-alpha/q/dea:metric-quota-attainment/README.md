@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Quota Attainment** (QA) in the OpenDEA
 - **Name:** Quota Attainment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QA
 
 ## 2. Definition

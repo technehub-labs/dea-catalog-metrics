@@ -8,7 +8,7 @@ Candidate Performance Metric record for **API Mock Availability Rate** (APIMK) i
 - **Name:** API Mock Availability Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APIMK
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deal Closure Cycle Time** (DCCT) in th
 - **Name:** Deal Closure Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCCT
 
 ## 2. Definition

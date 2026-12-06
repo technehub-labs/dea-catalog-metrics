@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Contain** (MTTC) in the O
 - **Name:** Mean Time to Contain
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTTC
 
 ## 2. Definition

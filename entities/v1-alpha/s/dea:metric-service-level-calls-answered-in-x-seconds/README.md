@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Level (Calls Answered in X sec
 - **Name:** Service Level (Calls Answered in X seconds)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SL-CC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Knowledge Retention Risk** (C
 - **Name:** Critical Knowledge Retention Risk
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CKRR
 
 ## 2. Definition

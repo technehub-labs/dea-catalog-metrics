@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Digital Experiment** (TTDE) in
 - **Name:** Time to Digital Experiment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTDE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Dashboard Currency (PMO)** (
 - **Name:** Portfolio Dashboard Currency (PMO)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDC
 
 ## 2. Definition

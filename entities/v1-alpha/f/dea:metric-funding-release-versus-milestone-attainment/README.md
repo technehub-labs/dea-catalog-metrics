@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Funding Release versus Milestone Attai
 - **Name:** Funding Release versus Milestone Attainment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FRVMA
 
 ## 2. Definition

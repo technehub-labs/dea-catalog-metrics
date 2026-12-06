@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supply Chain Integrity Verification Ra
 - **Name:** Supply Chain Integrity Verification Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCIVR
 
 ## 2. Definition

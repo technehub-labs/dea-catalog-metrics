@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Detection Rule Coverage against MITRE 
 - **Name:** Detection Rule Coverage against MITRE ATT&CK
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRCMA
 
 ## 2. Definition

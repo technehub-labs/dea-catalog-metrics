@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Production Line Availability** (PLA) i
 - **Name:** Production Line Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PLA
 
 ## 2. Definition

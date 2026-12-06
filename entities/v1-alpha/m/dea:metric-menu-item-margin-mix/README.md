@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Menu Item Margin Mix** (MIM) in the Op
 - **Name:** Menu Item Margin Mix
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MIM
 
 ## 2. Definition

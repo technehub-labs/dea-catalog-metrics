@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Safety Incident Frequency (Constructio
 - **Name:** Safety Incident Frequency (Construction)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIFC
 
 ## 2. Definition

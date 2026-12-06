@@ -8,7 +8,7 @@ Candidate Performance Metric record for **WAF Effectiveness Rate** (WAFER) in th
 - **Name:** WAF Effectiveness Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WAFER
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Territory Penetration Rate** (TPR) in 
 - **Name:** Territory Penetration Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TPR
 
 ## 2. Definition

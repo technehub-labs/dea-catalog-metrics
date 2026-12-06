@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Threat Hunting Coverage** (THC-SOC) in
 - **Name:** Threat Hunting Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** THC-SOC
 
 ## 2. Definition

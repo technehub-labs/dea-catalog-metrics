@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Automation Ratio (Deep Dive)**
 - **Name:** Process Automation Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PAR-D
 
 ## 2. Definition

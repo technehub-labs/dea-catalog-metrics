@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Incident Notification Complianc
 - **Name:** Vendor Incident Notification Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VINC
 
 ## 2. Definition

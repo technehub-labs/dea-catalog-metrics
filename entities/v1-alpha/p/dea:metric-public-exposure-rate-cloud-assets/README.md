@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Public Exposure Rate (Cloud Assets)** 
 - **Name:** Public Exposure Rate (Cloud Assets)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PERC
 
 ## 2. Definition

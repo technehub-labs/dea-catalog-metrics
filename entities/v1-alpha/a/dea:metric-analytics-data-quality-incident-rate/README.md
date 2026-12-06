@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Analytics Data Quality Incident Rate**
 - **Name:** Analytics Data Quality Incident Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADQIR
 
 ## 2. Definition

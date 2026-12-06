@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Model Change Cycle Time (MDM)** (
 - **Name:** Data Model Change Cycle Time (MDM)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DMCCT
 
 ## 2. Definition

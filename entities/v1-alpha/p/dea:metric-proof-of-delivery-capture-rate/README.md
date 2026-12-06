@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Proof of Delivery Capture Rate** (PODR
 - **Name:** Proof of Delivery Capture Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PODR
 
 ## 2. Definition

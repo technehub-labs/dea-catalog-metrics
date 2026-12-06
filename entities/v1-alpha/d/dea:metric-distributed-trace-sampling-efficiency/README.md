@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Distributed Trace Sampling Efficiency*
 - **Name:** Distributed Trace Sampling Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DTSE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shadow Vendor Count** (SVC) in the Ope
 - **Name:** Shadow Vendor Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SVC
 
 ## 2. Definition

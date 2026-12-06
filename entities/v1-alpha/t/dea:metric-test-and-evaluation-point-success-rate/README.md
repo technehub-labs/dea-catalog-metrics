@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Test and Evaluation Point Success Rate
 - **Name:** Test and Evaluation Point Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TEPS
 
 ## 2. Definition

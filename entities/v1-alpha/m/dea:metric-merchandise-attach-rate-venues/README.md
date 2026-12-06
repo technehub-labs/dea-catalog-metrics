@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Merchandise Attach Rate (Venues)** (MA
 - **Name:** Merchandise Attach Rate (Venues)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MAR-V
 
 ## 2. Definition

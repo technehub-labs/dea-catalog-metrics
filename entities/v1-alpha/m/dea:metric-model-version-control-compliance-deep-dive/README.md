@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Version Control Compliance (Deep
 - **Name:** Model Version Control Compliance (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MVCCC
 
 ## 2. Definition

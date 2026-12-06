@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Labor Cost Variance** (LCV) in the Ope
 - **Name:** Labor Cost Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCV
 
 ## 2. Definition

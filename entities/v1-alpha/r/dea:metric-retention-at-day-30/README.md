@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Retention at Day 30** (R30) in the Ope
 - **Name:** Retention at Day 30
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** R30
 
 ## 2. Definition

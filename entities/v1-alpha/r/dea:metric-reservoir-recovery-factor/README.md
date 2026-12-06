@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reservoir Recovery Factor** (RRF) in t
 - **Name:** Reservoir Recovery Factor
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRF
 
 ## 2. Definition

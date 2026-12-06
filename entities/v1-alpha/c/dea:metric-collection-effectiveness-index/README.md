@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Collection Effectiveness Index** (CEI)
 - **Name:** Collection Effectiveness Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CEI
 
 ## 2. Definition

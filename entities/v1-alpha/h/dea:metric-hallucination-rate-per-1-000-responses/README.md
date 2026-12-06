@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hallucination Rate per 1,000 Responses
 - **Name:** Hallucination Rate per 1,000 Responses
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HALLR
 
 ## 2. Definition

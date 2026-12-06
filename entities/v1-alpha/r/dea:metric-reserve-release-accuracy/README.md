@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reserve Release Accuracy** (RRA) in th
 - **Name:** Reserve Release Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Allergen Control Compliance** (ACC) in
 - **Name:** Allergen Control Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACC
 
 ## 2. Definition

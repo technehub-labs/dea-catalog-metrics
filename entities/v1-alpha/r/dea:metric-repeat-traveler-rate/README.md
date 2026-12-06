@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Repeat Traveler Rate** (RTR-T) in the 
 - **Name:** Repeat Traveler Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTR-T
 
 ## 2. Definition

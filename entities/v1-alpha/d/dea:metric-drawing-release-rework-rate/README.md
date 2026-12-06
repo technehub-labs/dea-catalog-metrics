@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Drawing Release Rework Rate** (DRRR) i
 - **Name:** Drawing Release Rework Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRRR
 
 ## 2. Definition

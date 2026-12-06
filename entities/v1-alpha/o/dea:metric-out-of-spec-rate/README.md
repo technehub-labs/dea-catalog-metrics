@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Out-of-Spec Rate** (OSPR) in the OpenD
 - **Name:** Out-of-Spec Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OSPR
 
 ## 2. Definition

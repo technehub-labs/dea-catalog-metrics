@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Event Net Promoter Score (Attendees)**
 - **Name:** Event Net Promoter Score (Attendees)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ENPS-A
 
 ## 2. Definition

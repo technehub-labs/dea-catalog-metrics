@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Transfer Rate** (TRF) in the OpenDEAM 
 - **Name:** Transfer Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TRF
 
 ## 2. Definition

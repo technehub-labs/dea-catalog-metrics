@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reserve Replacement Ratio** (RRR) in t
 - **Name:** Reserve Replacement Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Master Data Onboarding Cycle Time** (M
 - **Name:** Master Data Onboarding Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDOCT
 
 ## 2. Definition

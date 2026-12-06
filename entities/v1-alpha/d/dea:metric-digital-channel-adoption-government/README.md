@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Channel Adoption (Government)*
 - **Name:** Digital Channel Adoption (Government)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCAD
 
 ## 2. Definition

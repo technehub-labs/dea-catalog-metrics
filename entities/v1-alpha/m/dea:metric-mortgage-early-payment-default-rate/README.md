@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mortgage Early Payment Default Rate** 
 - **Name:** Mortgage Early Payment Default Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EPD
 
 ## 2. Definition

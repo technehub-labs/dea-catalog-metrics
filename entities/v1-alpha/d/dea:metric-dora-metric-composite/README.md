@@ -8,7 +8,7 @@ Candidate Performance Metric record for **DORA Metric Composite** (DORA) in the 
 - **Name:** DORA Metric Composite
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DORA
 
 ## 2. Definition

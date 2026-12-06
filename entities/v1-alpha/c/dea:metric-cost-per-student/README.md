@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Student** (CPS) in the OpenDE
 - **Name:** Cost per Student
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPS
 
 ## 2. Definition

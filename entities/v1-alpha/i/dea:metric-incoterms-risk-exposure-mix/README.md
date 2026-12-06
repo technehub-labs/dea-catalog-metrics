@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incoterms Risk Exposure Mix** (IREM) i
 - **Name:** Incoterms Risk Exposure Mix
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IREM
 
 ## 2. Definition

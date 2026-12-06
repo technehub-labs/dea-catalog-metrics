@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Out-of-Order Room Ratio** (OORR) in th
 - **Name:** Out-of-Order Room Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OORR
 
 ## 2. Definition

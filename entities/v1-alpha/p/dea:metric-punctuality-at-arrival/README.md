@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Punctuality at Arrival** (PAA) in the 
 - **Name:** Punctuality at Arrival
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PAA
 
 ## 2. Definition

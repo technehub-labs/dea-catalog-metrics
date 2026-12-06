@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Expected Loss Rate (Deep Dive)** (ELRD
 - **Name:** Expected Loss Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ELRDD
 
 ## 2. Definition

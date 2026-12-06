@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ore or Coal Wagon Utilization** (OWU) 
 - **Name:** Ore or Coal Wagon Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OWU
 
 ## 2. Definition

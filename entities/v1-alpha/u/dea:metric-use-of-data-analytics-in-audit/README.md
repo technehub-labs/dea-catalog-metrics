@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Use of Data Analytics in Audit** (UDAA
 - **Name:** Use of Data Analytics in Audit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UDAA
 
 ## 2. Definition

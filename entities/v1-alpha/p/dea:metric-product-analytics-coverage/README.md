@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product Analytics Coverage** (PAC-S) i
 - **Name:** Product Analytics Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PAC-S
 
 ## 2. Definition

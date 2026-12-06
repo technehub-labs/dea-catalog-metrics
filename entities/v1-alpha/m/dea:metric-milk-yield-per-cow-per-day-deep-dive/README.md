@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Milk Yield per Cow per Day (Deep Dive)
 - **Name:** Milk Yield per Cow per Day (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MYCD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Time to Data Insight** (TTDI) in the O
 - **Name:** Time to Data Insight
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTDI
 
 ## 2. Definition

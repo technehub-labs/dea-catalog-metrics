@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mission Readiness Rate** (MRR) in the 
 - **Name:** Mission Readiness Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRR
 
 ## 2. Definition

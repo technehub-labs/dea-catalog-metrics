@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Timeliness** (DT) in the OpenDEAM
 - **Name:** Data Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DT
 
 ## 2. Definition

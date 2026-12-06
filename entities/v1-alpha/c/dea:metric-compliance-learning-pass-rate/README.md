@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance Learning Pass Rate** (CLPR-
 - **Name:** Compliance Learning Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CLPR-LD
 
 ## 2. Definition

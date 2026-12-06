@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Money Laundering Alert Productivity** 
 - **Name:** Money Laundering Alert Productivity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MLAP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product Margin Contribution** (PMC) in
 - **Name:** Product Margin Contribution
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMC
 
 ## 2. Definition

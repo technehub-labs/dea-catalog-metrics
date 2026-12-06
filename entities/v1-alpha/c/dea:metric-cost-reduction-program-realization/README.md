@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost Reduction Program Realization** (
 - **Name:** Cost Reduction Program Realization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRPR
 
 ## 2. Definition

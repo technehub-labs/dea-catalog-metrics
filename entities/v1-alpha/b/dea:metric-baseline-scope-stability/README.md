@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Baseline Scope Stability** (BSS) in th
 - **Name:** Baseline Scope Stability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BSS
 
 ## 2. Definition

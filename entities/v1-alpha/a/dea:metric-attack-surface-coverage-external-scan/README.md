@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attack Surface Coverage - External Sca
 - **Name:** Attack Surface Coverage - External Scan
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASCES
 
 ## 2. Definition

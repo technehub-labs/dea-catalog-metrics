@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Surgery Cancellation Rate** (SCR2) in 
 - **Name:** Surgery Cancellation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCR2
 
 ## 2. Definition

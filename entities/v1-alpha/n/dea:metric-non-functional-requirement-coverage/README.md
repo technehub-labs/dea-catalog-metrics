@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Non-Functional Requirement Coverage** 
 - **Name:** Non-Functional Requirement Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NFRC
 
 ## 2. Definition

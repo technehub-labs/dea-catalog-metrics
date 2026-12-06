@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Accuracy via Channel** (OAVC) in
 - **Name:** Order Accuracy via Channel
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OAVC
 
 ## 2. Definition

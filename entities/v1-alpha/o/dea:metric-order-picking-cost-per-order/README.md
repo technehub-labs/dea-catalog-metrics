@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Picking Cost per Order** (OPC) i
 - **Name:** Order Picking Cost per Order
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OPC
 
 ## 2. Definition

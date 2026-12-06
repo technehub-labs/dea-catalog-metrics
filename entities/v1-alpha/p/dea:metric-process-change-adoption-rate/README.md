@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Change Adoption Rate** (PCAR) 
 - **Name:** Process Change Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCAR
 
 ## 2. Definition

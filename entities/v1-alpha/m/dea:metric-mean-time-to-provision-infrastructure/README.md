@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Provision (Infrastructure
 - **Name:** Mean Time to Provision (Infrastructure)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTTP-I
 
 ## 2. Definition

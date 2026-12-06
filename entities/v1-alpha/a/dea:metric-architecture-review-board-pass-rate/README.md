@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Architecture Review Board Pass Rate** 
 - **Name:** Architecture Review Board Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARBPR
 
 ## 2. Definition

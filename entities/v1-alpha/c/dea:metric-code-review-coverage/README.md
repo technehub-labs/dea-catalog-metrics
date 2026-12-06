@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Code Review Coverage** (CRC-SD) in the
 - **Name:** Code Review Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRC-SD
 
 ## 2. Definition

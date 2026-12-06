@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Print Waste Rate** (PWR) in the OpenDE
 - **Name:** Print Waste Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PWR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vehicle Utilization** (VUT) in the Ope
 - **Name:** Vehicle Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VUT
 
 ## 2. Definition

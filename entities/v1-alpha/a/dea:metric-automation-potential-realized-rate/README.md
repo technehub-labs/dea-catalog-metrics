@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Automation Potential Realized Rate** (
 - **Name:** Automation Potential Realized Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APRR
 
 ## 2. Definition

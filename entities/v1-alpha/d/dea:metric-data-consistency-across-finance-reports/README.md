@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Consistency across Finance Report
 - **Name:** Data Consistency across Finance Reports
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCFPR
 
 ## 2. Definition

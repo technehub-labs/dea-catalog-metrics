@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Forecast Accuracy - Call Volume (Deep 
 - **Name:** Forecast Accuracy - Call Volume (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FACV-D
 
 ## 2. Definition

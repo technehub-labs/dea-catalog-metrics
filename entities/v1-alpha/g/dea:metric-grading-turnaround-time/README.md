@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Grading Turnaround Time** (GTT) in the
 - **Name:** Grading Turnaround Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GTT
 
 ## 2. Definition

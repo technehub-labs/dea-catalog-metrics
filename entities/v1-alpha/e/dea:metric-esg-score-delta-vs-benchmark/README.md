@@ -8,7 +8,7 @@ Candidate Performance Metric record for **ESG Score Delta vs Benchmark** (ESGSDB
 - **Name:** ESG Score Delta vs Benchmark
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESGSDB
 
 ## 2. Definition

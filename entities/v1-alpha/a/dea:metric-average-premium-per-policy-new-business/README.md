@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Premium per Policy (New Busine
 - **Name:** Average Premium per Policy (New Business)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APPNB
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Storage Cost per Unit** (SCPU) in the 
 - **Name:** Storage Cost per Unit
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCPU
 
 ## 2. Definition

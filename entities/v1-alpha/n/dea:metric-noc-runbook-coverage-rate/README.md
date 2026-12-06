@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NOC Runbook Coverage Rate** (NRCR-NOC)
 - **Name:** NOC Runbook Coverage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NRCR-NOC
 
 ## 2. Definition

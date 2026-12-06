@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recycling Recovery Rate** (RCR-E) in t
 - **Name:** Recycling Recovery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCR-E
 
 ## 2. Definition

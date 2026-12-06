@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Return to Work Rate after Long Absence
 - **Name:** Return to Work Rate after Long Absence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTW
 
 ## 2. Definition

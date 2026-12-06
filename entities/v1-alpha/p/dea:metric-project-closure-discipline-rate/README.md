@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Project Closure Discipline Rate** (PCD
 - **Name:** Project Closure Discipline Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCDR
 
 ## 2. Definition

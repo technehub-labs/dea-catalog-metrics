@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tangible Book Value Coverage** (TBVC) 
 - **Name:** Tangible Book Value Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TBVC
 
 ## 2. Definition

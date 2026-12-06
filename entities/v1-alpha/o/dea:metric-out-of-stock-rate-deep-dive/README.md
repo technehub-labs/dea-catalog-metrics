@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Out-of-Stock Rate (Deep Dive)** (OOSDD
 - **Name:** Out-of-Stock Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OOSDD
 
 ## 2. Definition

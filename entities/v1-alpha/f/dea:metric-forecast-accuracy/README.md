@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Forecast Accuracy** (FA) in the OpenDE
 - **Name:** Forecast Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FA
 
 ## 2. Definition

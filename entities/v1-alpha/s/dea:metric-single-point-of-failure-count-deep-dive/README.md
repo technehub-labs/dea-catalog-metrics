@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Single Point of Failure Count (Deep Di
 - **Name:** Single Point of Failure Count (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPOFC
 
 ## 2. Definition

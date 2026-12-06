@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capacity Headroom** (CH) in the OpenDE
 - **Name:** Capacity Headroom
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CH
 
 ## 2. Definition

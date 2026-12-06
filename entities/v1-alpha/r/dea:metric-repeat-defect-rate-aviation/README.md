@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Repeat Defect Rate (Aviation)** (RDR-A
 - **Name:** Repeat Defect Rate (Aviation)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDR-A
 
 ## 2. Definition

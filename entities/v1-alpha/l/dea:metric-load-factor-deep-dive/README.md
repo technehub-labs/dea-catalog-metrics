@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Load Factor (Deep Dive)** (LF-D) in th
 - **Name:** Load Factor (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LF-D
 
 ## 2. Definition

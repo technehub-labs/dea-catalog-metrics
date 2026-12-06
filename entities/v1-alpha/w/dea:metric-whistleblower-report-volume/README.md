@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Whistleblower Report Volume** (WRV) in
 - **Name:** Whistleblower Report Volume
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WRV
 
 ## 2. Definition

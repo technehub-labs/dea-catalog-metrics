@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Least Privilege Compliance Ratio** (LP
 - **Name:** Least Privilege Compliance Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LPCR-IAM
 
 ## 2. Definition

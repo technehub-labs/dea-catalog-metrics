@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Days Cash on Hand** (DCOH) in the Open
 - **Name:** Days Cash on Hand
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCOH
 
 ## 2. Definition

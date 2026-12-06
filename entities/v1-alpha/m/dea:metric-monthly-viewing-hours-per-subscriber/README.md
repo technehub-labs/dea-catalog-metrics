@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Monthly Viewing Hours per Subscriber**
 - **Name:** Monthly Viewing Hours per Subscriber
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MVHS
 
 ## 2. Definition

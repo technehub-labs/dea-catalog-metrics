@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Use per Garment** (WUG) in the O
 - **Name:** Water Use per Garment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WUG
 
 ## 2. Definition

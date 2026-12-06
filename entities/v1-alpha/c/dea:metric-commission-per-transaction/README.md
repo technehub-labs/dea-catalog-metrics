@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Commission per Transaction** (CPTX) in
 - **Name:** Commission per Transaction
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPTX
 
 ## 2. Definition

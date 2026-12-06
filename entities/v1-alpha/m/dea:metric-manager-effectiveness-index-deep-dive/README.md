@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Manager Effectiveness Index (Deep Dive
 - **Name:** Manager Effectiveness Index (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MEIDD
 
 ## 2. Definition

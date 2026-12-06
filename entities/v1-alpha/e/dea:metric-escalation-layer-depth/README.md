@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Escalation Layer Depth** (ELD) in the 
 - **Name:** Escalation Layer Depth
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ELD
 
 ## 2. Definition

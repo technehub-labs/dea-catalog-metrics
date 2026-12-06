@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Leadership Program NPS** (LPNPS) in th
 - **Name:** Leadership Program NPS
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LPNPS
 
 ## 2. Definition

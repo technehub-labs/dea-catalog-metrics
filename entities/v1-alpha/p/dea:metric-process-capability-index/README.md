@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Process Capability Index** (Cpk) in th
 - **Name:** Process Capability Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** Cpk
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Origin Determination Accuracy** (ODA) 
 - **Name:** Origin Determination Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ODA
 
 ## 2. Definition

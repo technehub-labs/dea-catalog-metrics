@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Business Downtime per Crisis Event** (
 - **Name:** Business Downtime per Crisis Event
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BDCE
 
 ## 2. Definition

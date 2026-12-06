@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alarm Storm Duration** (ASD-NOC) in th
 - **Name:** Alarm Storm Duration
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASD-NOC
 
 ## 2. Definition

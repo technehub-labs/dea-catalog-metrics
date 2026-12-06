@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Substrate Inventory Turns (Print)** (S
 - **Name:** Substrate Inventory Turns (Print)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIT
 
 ## 2. Definition

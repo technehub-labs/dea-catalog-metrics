@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Escalation Rate (Contact Center) (Deep
 - **Name:** Escalation Rate (Contact Center) (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ESCDD
 
 ## 2. Definition

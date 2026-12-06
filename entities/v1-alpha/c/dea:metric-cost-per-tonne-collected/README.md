@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Tonne Collected** (CPTC) in t
 - **Name:** Cost per Tonne Collected
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPTC
 
 ## 2. Definition

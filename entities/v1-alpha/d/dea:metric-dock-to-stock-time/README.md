@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dock-to-Stock Time** (D2S) in the Open
 - **Name:** Dock-to-Stock Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** D2S
 
 ## 2. Definition

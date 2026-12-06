@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Availability Zone Redundancy Complianc
 - **Name:** Availability Zone Redundancy Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AZRC
 
 ## 2. Definition

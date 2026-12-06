@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Level - 80/20 (Deep Dive)** (S
 - **Name:** Service Level - 80/20 (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SL8020-D
 
 ## 2. Definition

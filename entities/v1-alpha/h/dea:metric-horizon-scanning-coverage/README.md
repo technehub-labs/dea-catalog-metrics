@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Horizon Scanning Coverage** (HSC) in t
 - **Name:** Horizon Scanning Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HSC
 
 ## 2. Definition

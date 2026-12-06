@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Handle Time (Deep Dive)** (AHT
 - **Name:** Average Handle Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AHT-D
 
 ## 2. Definition

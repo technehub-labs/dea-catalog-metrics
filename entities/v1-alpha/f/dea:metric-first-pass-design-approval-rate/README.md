@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First-Pass Design Approval Rate** (FPD
 - **Name:** First-Pass Design Approval Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPDAR
 
 ## 2. Definition

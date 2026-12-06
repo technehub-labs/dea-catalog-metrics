@@ -8,7 +8,7 @@ Candidate Performance Metric record for **External Intelligence Source Coverage*
 - **Name:** External Intelligence Source Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EISC
 
 ## 2. Definition

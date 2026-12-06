@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per Employee (Deep Dive)** (RP
 - **Name:** Revenue per Employee (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPE-D
 
 ## 2. Definition

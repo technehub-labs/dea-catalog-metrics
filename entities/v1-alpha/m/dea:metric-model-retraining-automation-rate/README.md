@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Retraining Automation Rate** (MR
 - **Name:** Model Retraining Automation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRAR
 
 ## 2. Definition

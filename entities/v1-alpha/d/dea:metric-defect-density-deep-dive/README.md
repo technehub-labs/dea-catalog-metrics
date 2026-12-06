@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Defect Density (Deep Dive)** (DD-D) in
 - **Name:** Defect Density (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DD-D
 
 ## 2. Definition

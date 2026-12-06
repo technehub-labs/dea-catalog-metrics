@@ -8,7 +8,7 @@ Candidate Performance Metric record for **SD-WAN Path Selection Efficiency** (SP
 - **Name:** SD-WAN Path Selection Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPSE
 
 ## 2. Definition

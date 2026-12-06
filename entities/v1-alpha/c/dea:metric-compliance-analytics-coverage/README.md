@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance Analytics Coverage** (CAC-C
 - **Name:** Compliance Analytics Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAC-CM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Program Changeover Time (Robotics)** (
 - **Name:** Program Changeover Time (Robotics)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCTR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Curriculum Currency Rate** (CURR) in t
 - **Name:** Curriculum Currency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CURR
 
 ## 2. Definition

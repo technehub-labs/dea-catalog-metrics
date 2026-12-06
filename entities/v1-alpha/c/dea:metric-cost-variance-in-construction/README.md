@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost Variance in Construction** (CV-C)
 - **Name:** Cost Variance in Construction
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CV-C
 
 ## 2. Definition

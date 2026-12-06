@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Maintenance Cost per Asset** (MCA) in 
 - **Name:** Maintenance Cost per Asset
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCA
 
 ## 2. Definition

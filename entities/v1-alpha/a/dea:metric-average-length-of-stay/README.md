@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Length of Stay** (ALOS) in the
 - **Name:** Average Length of Stay
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ALOS
 
 ## 2. Definition

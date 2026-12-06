@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Citizen Served** (CPCS) in th
 - **Name:** Cost per Citizen Served
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPCS
 
 ## 2. Definition

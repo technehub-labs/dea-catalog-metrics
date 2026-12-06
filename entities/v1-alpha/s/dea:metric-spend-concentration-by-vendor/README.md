@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Spend Concentration by Vendor** (SCV) 
 - **Name:** Spend Concentration by Vendor
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCV
 
 ## 2. Definition

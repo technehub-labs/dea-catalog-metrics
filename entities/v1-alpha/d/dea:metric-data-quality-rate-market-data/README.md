@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Quality Rate (Market Data)** (DQR
 - **Name:** Data Quality Rate (Market Data)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DQRMD
 
 ## 2. Definition

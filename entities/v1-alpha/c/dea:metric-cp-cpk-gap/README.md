@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cp-Cpk Gap** (CCGAP) in the OpenDEAM M
 - **Name:** Cp-Cpk Gap
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCGAP
 
 ## 2. Definition

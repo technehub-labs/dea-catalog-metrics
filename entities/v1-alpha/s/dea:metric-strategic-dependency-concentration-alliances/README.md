@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategic Dependency Concentration (Al
 - **Name:** Strategic Dependency Concentration (Alliances)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SDCA
 
 ## 2. Definition

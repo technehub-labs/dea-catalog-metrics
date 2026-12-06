@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Repeat Rate within 90 Days** 
 - **Name:** Customer Repeat Rate within 90 Days
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRR90
 
 ## 2. Definition

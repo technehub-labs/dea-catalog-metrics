@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Precision (Positive Predictive V
 - **Name:** Model Precision (Positive Predictive Value)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MPPPV
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Coupling Index** (COUI) in the OpenDEA
 - **Name:** Coupling Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COUI
 
 ## 2. Definition

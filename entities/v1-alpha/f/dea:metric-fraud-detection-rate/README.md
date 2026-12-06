@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fraud Detection Rate** (FDR) in the Op
 - **Name:** Fraud Detection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FDR
 
 ## 2. Definition

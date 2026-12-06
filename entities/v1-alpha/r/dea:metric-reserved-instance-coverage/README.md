@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reserved Instance Coverage** (RIC) in 
 - **Name:** Reserved Instance Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RIC
 
 ## 2. Definition

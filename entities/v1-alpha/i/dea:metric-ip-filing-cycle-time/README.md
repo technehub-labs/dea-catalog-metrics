@@ -8,7 +8,7 @@ Candidate Performance Metric record for **IP Filing Cycle Time** (IPFCT) in the 
 - **Name:** IP Filing Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IPFCT
 
 ## 2. Definition

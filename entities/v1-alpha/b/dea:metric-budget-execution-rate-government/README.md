@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Budget Execution Rate (Government)** (
 - **Name:** Budget Execution Rate (Government)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BER-G
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Credentialing Verification Currency Ra
 - **Name:** Credentialing Verification Currency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CVCR-HC
 
 ## 2. Definition

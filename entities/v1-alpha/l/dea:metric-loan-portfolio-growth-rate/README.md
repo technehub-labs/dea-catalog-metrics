@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loan Portfolio Growth Rate** (LPGR) in
 - **Name:** Loan Portfolio Growth Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LPGR
 
 ## 2. Definition

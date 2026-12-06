@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vendor Risk Incident Rate** (VRIR) in 
 - **Name:** Vendor Risk Incident Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VRIR
 
 ## 2. Definition

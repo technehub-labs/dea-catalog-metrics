@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Workload Balance Index** (WBI-WF) in t
 - **Name:** Workload Balance Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WBI-WF
 
 ## 2. Definition

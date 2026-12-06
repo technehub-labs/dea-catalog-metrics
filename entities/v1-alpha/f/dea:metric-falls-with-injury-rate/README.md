@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Falls with Injury Rate** (FWIR) in the
 - **Name:** Falls with Injury Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FWIR
 
 ## 2. Definition

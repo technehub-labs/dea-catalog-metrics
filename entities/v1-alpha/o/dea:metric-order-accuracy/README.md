@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Accuracy** (OA) in the OpenDEAM 
 - **Name:** Order Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OA
 
 ## 2. Definition

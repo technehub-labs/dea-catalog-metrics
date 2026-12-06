@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ridership Growth Rate** (RGR-T) in the
 - **Name:** Ridership Growth Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RGR-T
 
 ## 2. Definition

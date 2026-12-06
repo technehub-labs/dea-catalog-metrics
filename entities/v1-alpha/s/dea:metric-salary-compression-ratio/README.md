@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Salary Compression Ratio** (SCR-PAY) i
 - **Name:** Salary Compression Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCR-PAY
 
 ## 2. Definition

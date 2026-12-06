@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Termination Notice Compliance** (TNC-C
 - **Name:** Termination Notice Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TNC-CL
 
 ## 2. Definition

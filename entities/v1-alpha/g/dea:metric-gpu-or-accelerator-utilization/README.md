@@ -8,7 +8,7 @@ Candidate Performance Metric record for **GPU or Accelerator Utilization** (GAU-
 - **Name:** GPU or Accelerator Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GAU-M
 
 ## 2. Definition

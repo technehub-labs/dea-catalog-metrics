@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Payment Success Rate (E-commerce Deep 
 - **Name:** Payment Success Rate (E-commerce Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSR-D
 
 ## 2. Definition

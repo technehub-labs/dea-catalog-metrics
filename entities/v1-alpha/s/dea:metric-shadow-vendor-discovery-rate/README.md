@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Shadow Vendor Discovery Rate** (SVDR) 
 - **Name:** Shadow Vendor Discovery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SVDR
 
 ## 2. Definition

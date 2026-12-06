@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Storage Cost per Terabyte (Records)** 
 - **Name:** Storage Cost per Terabyte (Records)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCPT
 
 ## 2. Definition

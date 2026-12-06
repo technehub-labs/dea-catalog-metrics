@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Skill Coverage Ratio** (CSCR-
 - **Name:** Critical Skill Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CSCR-LD
 
 ## 2. Definition

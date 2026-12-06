@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Grid Connection Queue Progress** (GCQP
 - **Name:** Grid Connection Queue Progress
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GCQP
 
 ## 2. Definition

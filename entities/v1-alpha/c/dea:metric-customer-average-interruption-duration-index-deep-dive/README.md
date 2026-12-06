@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Average Interruption Duration
 - **Name:** Customer Average Interruption Duration Index (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAIDI
 
 ## 2. Definition

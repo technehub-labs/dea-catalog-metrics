@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Resilience Stress Test Pass Rate** (RS
 - **Name:** Resilience Stress Test Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RSTP
 
 ## 2. Definition

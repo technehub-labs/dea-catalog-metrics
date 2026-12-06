@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Water Use per Unit of Crop** (WUC) in 
 - **Name:** Water Use per Unit of Crop
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WUC
 
 ## 2. Definition

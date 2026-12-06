@@ -8,7 +8,7 @@ Candidate Performance Metric record for **3-D Secure Pass Rate** (3DSP) in the O
 - **Name:** 3-D Secure Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** 3DSP
 
 ## 2. Definition

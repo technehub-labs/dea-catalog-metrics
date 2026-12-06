@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Legal Advice Response Time** (LART) in
 - **Name:** Legal Advice Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LART
 
 ## 2. Definition

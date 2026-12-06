@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cancellation Rate (Rail)** (CNR) in th
 - **Name:** Cancellation Rate (Rail)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CNR
 
 ## 2. Definition

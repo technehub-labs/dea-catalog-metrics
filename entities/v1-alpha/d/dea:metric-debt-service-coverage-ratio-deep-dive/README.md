@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Debt Service Coverage Ratio (Deep Dive
 - **Name:** Debt Service Coverage Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSCRDD
 
 ## 2. Definition

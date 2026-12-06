@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Underwriter Workload Utilization** (UW
 - **Name:** Underwriter Workload Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UWU
 
 ## 2. Definition

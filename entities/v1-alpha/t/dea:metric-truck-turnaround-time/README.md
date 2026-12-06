@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Truck Turnaround Time** (TTT) in the O
 - **Name:** Truck Turnaround Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Code Coverage** (CC) in the OpenDEAM M
 - **Name:** Code Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Redundant Path Availability** (RPA-NW)
 - **Name:** Redundant Path Availability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPA-NW
 
 ## 2. Definition

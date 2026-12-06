@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sepsis Bundle Compliance Rate** (SBCHR
 - **Name:** Sepsis Bundle Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SBCHR
 
 ## 2. Definition

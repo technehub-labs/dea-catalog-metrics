@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Flaky Test Quarantine Resolution Time*
 - **Name:** Flaky Test Quarantine Resolution Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTQRT
 
 ## 2. Definition

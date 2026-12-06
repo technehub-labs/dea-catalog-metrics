@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Self-Service Channel Adoption (Utiliti
 - **Name:** Self-Service Channel Adoption (Utilities)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSA-U
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **HCAHPS Patient Experience Score** (HCA
 - **Name:** HCAHPS Patient Experience Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HCAHPS
 
 ## 2. Definition

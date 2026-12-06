@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Requirement-to-Business-Goal Trace Rat
 - **Name:** Requirement-to-Business-Goal Trace Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RBGT
 
 ## 2. Definition

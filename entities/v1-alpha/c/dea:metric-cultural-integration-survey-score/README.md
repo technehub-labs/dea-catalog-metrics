@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cultural Integration Survey Score** (C
 - **Name:** Cultural Integration Survey Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CISS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Voice of Customer Participation Rate**
 - **Name:** Voice of Customer Participation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VoCPR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Direct Labor Efficiency Variance** (DL
 - **Name:** Direct Labor Efficiency Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DLEV
 
 ## 2. Definition

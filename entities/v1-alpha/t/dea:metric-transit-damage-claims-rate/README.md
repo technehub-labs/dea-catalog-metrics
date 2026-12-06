@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Transit Damage Claims Rate** (TDC) in 
 - **Name:** Transit Damage Claims Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDC
 
 ## 2. Definition

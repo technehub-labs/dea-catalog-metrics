@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Lessons Captured Conversion Rate (KM)*
 - **Name:** Lessons Captured Conversion Rate (KM)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCCR
 
 ## 2. Definition

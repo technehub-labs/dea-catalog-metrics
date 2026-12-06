@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Duplicate Record Rate (Deep Dive)** (D
 - **Name:** Duplicate Record Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRR-DQ
 
 ## 2. Definition

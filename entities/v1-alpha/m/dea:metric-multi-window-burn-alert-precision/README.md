@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Multi-Window Burn Alert Precision** (M
 - **Name:** Multi-Window Burn Alert Precision
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MWBAP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Card Publication Rate** (MCPR-AI
 - **Name:** Model Card Publication Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCPR-AI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Vendor Assessment Coverage** 
 - **Name:** Critical Vendor Assessment Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CVAC-TP
 
 ## 2. Definition

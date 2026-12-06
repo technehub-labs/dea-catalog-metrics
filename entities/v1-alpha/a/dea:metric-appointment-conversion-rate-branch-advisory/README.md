@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Appointment Conversion Rate (Branch Ad
 - **Name:** Appointment Conversion Rate (Branch Advisory)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACR-BD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Procurement Compliance in Public Tende
 - **Name:** Procurement Compliance in Public Tenders
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCPT
 
 ## 2. Definition

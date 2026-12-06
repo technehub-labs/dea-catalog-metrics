@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Call** (CPC-CC) in the OpenDE
 - **Name:** Cost per Call
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPC-CC
 
 ## 2. Definition

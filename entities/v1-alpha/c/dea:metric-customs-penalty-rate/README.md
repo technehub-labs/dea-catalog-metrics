@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customs Penalty Rate** (CPR-C) in the 
 - **Name:** Customs Penalty Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPR-C
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ready Backlog Coverage Ratio** (RBCR) 
 - **Name:** Ready Backlog Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RBCR
 
 ## 2. Definition

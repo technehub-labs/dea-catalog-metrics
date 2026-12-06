@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Multi-Tenancy Isolation Compliance** (
 - **Name:** Multi-Tenancy Isolation Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTIC-SA
 
 ## 2. Definition

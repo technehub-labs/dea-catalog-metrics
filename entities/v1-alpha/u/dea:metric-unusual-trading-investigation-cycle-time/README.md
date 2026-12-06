@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Unusual Trading Investigation Cycle Ti
 - **Name:** Unusual Trading Investigation Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UTICT
 
 ## 2. Definition

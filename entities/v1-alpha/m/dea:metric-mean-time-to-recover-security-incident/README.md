@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Recover - Security Incide
 - **Name:** Mean Time to Recover - Security Incident
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTTRSI
 
 ## 2. Definition

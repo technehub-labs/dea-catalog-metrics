@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Learning Hours per Employee (Deep Dive
 - **Name:** Learning Hours per Employee (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LHPEDD
 
 ## 2. Definition

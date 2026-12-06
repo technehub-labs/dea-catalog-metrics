@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Acquisition Cost Ratio** (CAC
 - **Name:** Customer Acquisition Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CACR
 
 ## 2. Definition

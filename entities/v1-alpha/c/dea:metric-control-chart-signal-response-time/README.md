@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Control Chart Signal Response Time** (
 - **Name:** Control Chart Signal Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCSRT
 
 ## 2. Definition

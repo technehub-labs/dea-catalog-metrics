@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tariff Complexity Complaint Rate** (TC
 - **Name:** Tariff Complexity Complaint Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCCR
 
 ## 2. Definition

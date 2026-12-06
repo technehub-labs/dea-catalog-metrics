@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Social Engagement Rate** (SER) in the 
 - **Name:** Social Engagement Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SER
 
 ## 2. Definition

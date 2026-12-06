@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Leadership Pipeline Strength Index** (
 - **Name:** Leadership Pipeline Strength Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LPSI-BSC
 
 ## 2. Definition

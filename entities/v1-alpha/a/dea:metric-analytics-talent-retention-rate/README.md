@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Analytics Talent Retention Rate** (ATR
 - **Name:** Analytics Talent Retention Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ATRR-DS
 
 ## 2. Definition

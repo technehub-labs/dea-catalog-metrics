@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hazardous Waste Generation** (HWG) in 
 - **Name:** Hazardous Waste Generation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HWG
 
 ## 2. Definition

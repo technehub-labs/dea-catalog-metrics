@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Culture Alignment Index (Deep Dive)** 
 - **Name:** Culture Alignment Index (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAI-EE
 
 ## 2. Definition

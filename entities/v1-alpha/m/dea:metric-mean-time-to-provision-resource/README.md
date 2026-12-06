@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time to Provision Resource** (MTT
 - **Name:** Mean Time to Provision Resource
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTTP
 
 ## 2. Definition

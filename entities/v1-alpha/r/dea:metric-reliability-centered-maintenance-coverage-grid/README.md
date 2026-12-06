@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reliability-Centered Maintenance Cover
 - **Name:** Reliability-Centered Maintenance Coverage (Grid)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCMC
 
 ## 2. Definition

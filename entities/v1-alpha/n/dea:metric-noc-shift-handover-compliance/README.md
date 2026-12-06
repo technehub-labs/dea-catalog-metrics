@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NOC Shift Handover Compliance** (NSHC)
 - **Name:** NOC Shift Handover Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NSHC
 
 ## 2. Definition

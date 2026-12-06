@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deal Win Rate (Mandated)** (DWR) in th
 - **Name:** Deal Win Rate (Mandated)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DWR
 
 ## 2. Definition

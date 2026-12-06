@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fleet Age (Deep Dive)** (FA-D) in the 
 - **Name:** Fleet Age (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FA-D
 
 ## 2. Definition

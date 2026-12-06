@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Learner Satisfaction Score (Deep Dive 
 - **Name:** Learner Satisfaction Score (Deep Dive - L&D)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LSSDD
 
 ## 2. Definition

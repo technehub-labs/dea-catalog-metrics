@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fourth-Party Visibility Rate** (FPVR) 
 - **Name:** Fourth-Party Visibility Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPVR
 
 ## 2. Definition

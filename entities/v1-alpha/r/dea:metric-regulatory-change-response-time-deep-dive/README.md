@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Change Response Time (Deep 
 - **Name:** Regulatory Change Response Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCRT
 
 ## 2. Definition

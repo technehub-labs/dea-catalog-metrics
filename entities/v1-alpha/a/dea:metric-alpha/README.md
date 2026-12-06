@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alpha** (ALPHA) in the OpenDEAM Metric
 - **Name:** Alpha
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ALPHA
 
 ## 2. Definition

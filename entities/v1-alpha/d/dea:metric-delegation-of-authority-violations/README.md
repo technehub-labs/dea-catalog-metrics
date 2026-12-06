@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Delegation of Authority Violations** (
 - **Name:** Delegation of Authority Violations
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DOAV
 
 ## 2. Definition

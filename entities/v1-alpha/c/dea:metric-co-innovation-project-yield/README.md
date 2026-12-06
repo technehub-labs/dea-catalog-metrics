@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Co-Innovation Project Yield** (CIPY) i
 - **Name:** Co-Innovation Project Yield
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIPY
 
 ## 2. Definition

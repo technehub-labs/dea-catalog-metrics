@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Network Availability (Deep Dive)** (NA
 - **Name:** Network Availability (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NA-D
 
 ## 2. Definition

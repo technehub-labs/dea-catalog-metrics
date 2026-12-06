@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ergonomic Injury Rate** (EIR) in the O
 - **Name:** Ergonomic Injury Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EIR
 
 ## 2. Definition

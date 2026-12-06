@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Wear-Out Onset Detection Rate** 
 - **Name:** Asset Wear-Out Onset Detection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AWODR
 
 ## 2. Definition

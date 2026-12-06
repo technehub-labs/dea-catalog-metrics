@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Disclosure Deadline Compliance (ESG)**
 - **Name:** Disclosure Deadline Compliance (ESG)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDCE
 
 ## 2. Definition

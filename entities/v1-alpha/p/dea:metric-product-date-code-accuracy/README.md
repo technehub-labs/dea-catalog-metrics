@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Product Date Code Accuracy** (PDCA) in
 - **Name:** Product Date Code Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDCA
 
 ## 2. Definition

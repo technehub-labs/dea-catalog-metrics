@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Capacity Utilization** (CU) in the Ope
 - **Name:** Capacity Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CU
 
 ## 2. Definition

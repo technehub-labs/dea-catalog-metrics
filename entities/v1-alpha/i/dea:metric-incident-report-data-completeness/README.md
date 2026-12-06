@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Report Data Completeness** (I
 - **Name:** Incident Report Data Completeness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRDC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Stable Funding Ratio** (NSFR) in t
 - **Name:** Net Stable Funding Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NSFR
 
 ## 2. Definition

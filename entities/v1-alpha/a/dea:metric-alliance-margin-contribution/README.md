@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Alliance Margin Contribution** (AMC-AP
 - **Name:** Alliance Margin Contribution
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AMC-AP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Problem Record Creation Rate from Inci
 - **Name:** Problem Record Creation Rate from Incidents
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRCRI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Overtime Rate** (OTR) in the OpenDEAM 
 - **Name:** Overtime Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTR
 
 ## 2. Definition

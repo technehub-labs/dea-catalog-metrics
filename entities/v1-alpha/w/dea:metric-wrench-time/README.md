@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Wrench Time** (WT) in the OpenDEAM Met
 - **Name:** Wrench Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WT
 
 ## 2. Definition

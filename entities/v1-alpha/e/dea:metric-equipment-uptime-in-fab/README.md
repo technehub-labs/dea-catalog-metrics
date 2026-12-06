@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Equipment Uptime in Fab** (EUPT) in th
 - **Name:** Equipment Uptime in Fab
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EUPT
 
 ## 2. Definition

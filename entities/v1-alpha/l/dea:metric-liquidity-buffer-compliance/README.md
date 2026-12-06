@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Liquidity Buffer Compliance** (LBC-T) 
 - **Name:** Liquidity Buffer Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LBC-T
 
 ## 2. Definition

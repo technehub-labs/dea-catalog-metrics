@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Employee Net Promoter Score** (eNPS) i
 - **Name:** Employee Net Promoter Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** eNPS
 
 ## 2. Definition

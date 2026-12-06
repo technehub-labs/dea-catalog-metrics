@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Psychological Withdrawal Rate** (PWR-E
 - **Name:** Psychological Withdrawal Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PWR-E
 
 ## 2. Definition

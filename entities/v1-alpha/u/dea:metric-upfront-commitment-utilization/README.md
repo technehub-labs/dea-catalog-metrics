@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Upfront Commitment Utilization** (UCU-
 - **Name:** Upfront Commitment Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UCU-A
 
 ## 2. Definition

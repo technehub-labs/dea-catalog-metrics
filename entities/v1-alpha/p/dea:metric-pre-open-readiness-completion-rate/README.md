@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pre-Open Readiness Completion Rate** (
 - **Name:** Pre-Open Readiness Completion Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PORCR-T
 
 ## 2. Definition

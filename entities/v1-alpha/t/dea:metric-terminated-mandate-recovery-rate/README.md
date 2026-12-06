@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Terminated Mandate Recovery Rate** (TM
 - **Name:** Terminated Mandate Recovery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TMRR
 
 ## 2. Definition

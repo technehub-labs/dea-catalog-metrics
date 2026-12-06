@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Baggage Mishandling Rate** (BMR) in th
 - **Name:** Baggage Mishandling Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BMR
 
 ## 2. Definition

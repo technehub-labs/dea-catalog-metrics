@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Review Participation Rate** (RPR-PR) i
 - **Name:** Review Participation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPR-PR
 
 ## 2. Definition

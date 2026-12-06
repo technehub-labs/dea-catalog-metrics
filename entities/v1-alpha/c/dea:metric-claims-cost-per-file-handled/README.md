@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Claims Cost per File Handled** (CCPF) 
 - **Name:** Claims Cost per File Handled
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCPF
 
 ## 2. Definition

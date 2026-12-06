@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Calls per Agent per Day** (CPAD) in th
 - **Name:** Calls per Agent per Day
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPAD
 
 ## 2. Definition

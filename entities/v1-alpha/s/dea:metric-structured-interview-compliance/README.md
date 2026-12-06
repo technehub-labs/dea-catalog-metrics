@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Structured Interview Compliance** (SIC
 - **Name:** Structured Interview Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SIC-TA
 
 ## 2. Definition

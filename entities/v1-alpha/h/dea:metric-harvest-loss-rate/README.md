@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Harvest Loss Rate** (HLR) in the OpenD
 - **Name:** Harvest Loss Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HLR
 
 ## 2. Definition

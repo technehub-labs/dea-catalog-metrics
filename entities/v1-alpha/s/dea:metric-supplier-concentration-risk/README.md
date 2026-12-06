@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Concentration Risk** (SCR) in
 - **Name:** Supplier Concentration Risk
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCR
 
 ## 2. Definition

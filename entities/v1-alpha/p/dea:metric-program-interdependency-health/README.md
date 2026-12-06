@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Program Interdependency Health** (PIH-
 - **Name:** Program Interdependency Health
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIH-PPM
 
 ## 2. Definition

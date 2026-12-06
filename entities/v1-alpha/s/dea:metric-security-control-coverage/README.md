@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Security Control Coverage** (SCC) in t
 - **Name:** Security Control Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCC
 
 ## 2. Definition

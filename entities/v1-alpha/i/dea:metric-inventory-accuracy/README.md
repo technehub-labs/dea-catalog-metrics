@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inventory Accuracy** (IA) in the OpenD
 - **Name:** Inventory Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IA
 
 ## 2. Definition

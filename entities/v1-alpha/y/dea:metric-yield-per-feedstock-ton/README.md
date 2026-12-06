@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Yield per Feedstock Ton** (YPFT) in th
 - **Name:** Yield per Feedstock Ton
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** YPFT
 
 ## 2. Definition

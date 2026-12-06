@@ -8,7 +8,7 @@ Candidate Performance Metric record for **OKR Scoring Consistency Index** (OSCI)
 - **Name:** OKR Scoring Consistency Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OSCI
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Idea Generation to Decision Cycle Time
 - **Name:** Idea Generation to Decision Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IGDCT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tag Firing Compliance** (TFC) in the O
 - **Name:** Tag Firing Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TFC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Passenger Satisfaction Index - Airport
 - **Name:** Passenger Satisfaction Index - Airport (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PSIA-D
 
 ## 2. Definition

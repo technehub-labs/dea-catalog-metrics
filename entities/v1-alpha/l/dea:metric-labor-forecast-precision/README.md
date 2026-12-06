@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Labor Forecast Precision** (LFP) in th
 - **Name:** Labor Forecast Precision
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LFP
 
 ## 2. Definition

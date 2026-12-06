@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per Member** (RPM-F) in the Op
 - **Name:** Revenue per Member
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPM-F
 
 ## 2. Definition

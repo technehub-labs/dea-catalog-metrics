@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emergency Patch Cycle Time** (EPCT-VM)
 - **Name:** Emergency Patch Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EPCT-VM
 
 ## 2. Definition

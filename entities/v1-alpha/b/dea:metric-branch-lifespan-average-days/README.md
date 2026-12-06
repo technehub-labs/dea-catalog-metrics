@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Branch Lifespan - Average Days** (BLD-
 - **Name:** Branch Lifespan - Average Days
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BLD-SD
 
 ## 2. Definition

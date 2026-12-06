@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Phase Transition Success Rate** (PTSR)
 - **Name:** Phase Transition Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTSR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **War Room Assembly Time** (WRAT) in the
 - **Name:** War Room Assembly Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WRAT
 
 ## 2. Definition

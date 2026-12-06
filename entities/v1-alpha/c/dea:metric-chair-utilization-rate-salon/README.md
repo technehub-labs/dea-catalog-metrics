@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Chair Utilization Rate (Salon)** (CUR-
 - **Name:** Chair Utilization Rate (Salon)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CUR-S
 
 ## 2. Definition

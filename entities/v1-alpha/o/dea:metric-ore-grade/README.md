@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ore Grade** (OG) in the OpenDEAM Metri
 - **Name:** Ore Grade
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OG
 
 ## 2. Definition

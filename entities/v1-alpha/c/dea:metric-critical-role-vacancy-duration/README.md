@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Critical Role Vacancy Duration** (CRVD
 - **Name:** Critical Role Vacancy Duration
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRVD
 
 ## 2. Definition

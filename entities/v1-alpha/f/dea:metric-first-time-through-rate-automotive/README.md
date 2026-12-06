@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Time Through Rate (Automotive)**
 - **Name:** First Time Through Rate (Automotive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTT-A
 
 ## 2. Definition

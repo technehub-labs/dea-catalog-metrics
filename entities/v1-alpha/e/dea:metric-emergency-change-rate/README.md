@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emergency Change Rate** (ECR-T) in the
 - **Name:** Emergency Change Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ECR-T
 
 ## 2. Definition

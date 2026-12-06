@@ -8,7 +8,7 @@ Candidate Performance Metric record for **BSC Target Attainment Rate** (BTAR) in
 - **Name:** BSC Target Attainment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BTAR
 
 ## 2. Definition

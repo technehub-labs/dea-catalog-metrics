@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Agency Fee-to-Media Ratio** (AFMR) in 
 - **Name:** Agency Fee-to-Media Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AFMR
 
 ## 2. Definition

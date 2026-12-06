@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Personal Data Retention Compliance** (
 - **Name:** Personal Data Retention Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDRC
 
 ## 2. Definition

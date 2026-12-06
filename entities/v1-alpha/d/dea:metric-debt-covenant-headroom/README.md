@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Debt Covenant Headroom** (DCH-T) in th
 - **Name:** Debt Covenant Headroom
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DCH-T
 
 ## 2. Definition

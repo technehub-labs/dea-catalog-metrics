@@ -8,7 +8,7 @@ Candidate Performance Metric record for **CCTV Coverage of Critical Areas** (CCV
 - **Name:** CCTV Coverage of Critical Areas
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCVC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Debt Service Coverage Ratio (Property 
 - **Name:** Debt Service Coverage Ratio (Property Investment)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSCRPR
 
 ## 2. Definition

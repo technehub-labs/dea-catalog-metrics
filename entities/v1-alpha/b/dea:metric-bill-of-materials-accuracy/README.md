@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bill of Materials Accuracy** (BOMA) in
 - **Name:** Bill of Materials Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BOMA
 
 ## 2. Definition

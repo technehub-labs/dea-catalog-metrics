@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Free Cash Flow** (FCF) in the OpenDEAM
 - **Name:** Free Cash Flow
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCF
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Project Cost Recovery Rate** (PCRR-ITF
 - **Name:** Project Cost Recovery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PCRR-ITFM
 
 ## 2. Definition

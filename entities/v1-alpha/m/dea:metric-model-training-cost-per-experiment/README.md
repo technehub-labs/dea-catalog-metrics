@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Model Training Cost per Experiment** (
 - **Name:** Model Training Cost per Experiment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTCE
 
 ## 2. Definition

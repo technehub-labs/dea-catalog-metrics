@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patient Medication Review Completion**
 - **Name:** Patient Medication Review Completion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PMRC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Backlog Health Ratio** (BHR-S) in the 
 - **Name:** Backlog Health Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BHR-S
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Backlog Aging Rate** (BAG-AG) in the O
 - **Name:** Backlog Aging Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BAG-AG
 
 ## 2. Definition

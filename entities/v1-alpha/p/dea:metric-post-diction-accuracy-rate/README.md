@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Post-Diction Accuracy Rate** (PDAR) in
 - **Name:** Post-Diction Accuracy Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDAR
 
 ## 2. Definition

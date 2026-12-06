@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Personalization Uplift** (PU-CX) in th
 - **Name:** Personalization Uplift
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PU-CX
 
 ## 2. Definition

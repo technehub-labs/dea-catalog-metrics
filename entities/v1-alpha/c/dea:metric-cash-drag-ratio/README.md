@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cash Drag Ratio** (CDR-IM) in the Open
 - **Name:** Cash Drag Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDR-IM
 
 ## 2. Definition

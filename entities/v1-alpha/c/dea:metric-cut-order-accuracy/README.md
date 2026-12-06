@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cut Order Accuracy** (COA-T) in the Op
 - **Name:** Cut Order Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** COA-T
 
 ## 2. Definition

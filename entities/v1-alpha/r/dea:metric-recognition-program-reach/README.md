@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recognition Program Reach** (RPR-EE) i
 - **Name:** Recognition Program Reach
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPR-EE
 
 ## 2. Definition

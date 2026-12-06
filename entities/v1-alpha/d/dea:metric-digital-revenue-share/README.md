@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Revenue Share** (DRS) in the O
 - **Name:** Digital Revenue Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRS
 
 ## 2. Definition

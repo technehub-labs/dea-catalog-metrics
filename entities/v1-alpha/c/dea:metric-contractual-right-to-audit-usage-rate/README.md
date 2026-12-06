@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Contractual Right-to-Audit Usage Rate*
 - **Name:** Contractual Right-to-Audit Usage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RAUR
 
 ## 2. Definition

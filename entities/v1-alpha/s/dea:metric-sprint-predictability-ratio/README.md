@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Sprint Predictability Ratio** (SPR-AG)
 - **Name:** Sprint Predictability Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPR-AG
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Focus Time Share** (FTS-DW) in the Ope
 - **Name:** Focus Time Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTS-DW
 
 ## 2. Definition

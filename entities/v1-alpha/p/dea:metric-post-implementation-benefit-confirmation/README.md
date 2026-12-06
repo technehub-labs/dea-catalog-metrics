@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Post-Implementation Benefit Confirmati
 - **Name:** Post-Implementation Benefit Confirmation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PIBC
 
 ## 2. Definition

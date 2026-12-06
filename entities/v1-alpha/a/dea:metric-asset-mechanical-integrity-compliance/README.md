@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Mechanical Integrity Compliance*
 - **Name:** Asset Mechanical Integrity Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AMIC
 
 ## 2. Definition

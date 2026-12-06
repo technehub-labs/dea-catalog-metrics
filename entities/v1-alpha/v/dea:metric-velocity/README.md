@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Velocity** (VEL) in the OpenDEAM Metri
 - **Name:** Velocity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VEL
 
 ## 2. Definition

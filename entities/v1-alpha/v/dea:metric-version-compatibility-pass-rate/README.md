@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Version Compatibility Pass Rate** (VCP
 - **Name:** Version Compatibility Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VCPR-CD
 
 ## 2. Definition

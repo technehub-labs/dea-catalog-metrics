@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Seasonal Occupancy Variance** (SOV) in
 - **Name:** Seasonal Occupancy Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOV
 
 ## 2. Definition

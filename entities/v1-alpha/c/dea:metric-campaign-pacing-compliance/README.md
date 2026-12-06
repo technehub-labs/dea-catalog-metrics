@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Campaign Pacing Compliance** (CPC-MK) 
 - **Name:** Campaign Pacing Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPC-MK
 
 ## 2. Definition

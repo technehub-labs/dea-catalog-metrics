@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tax Effective Rate Variance** (TERV-BS
 - **Name:** Tax Effective Rate Variance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TERV-BSC
 
 ## 2. Definition

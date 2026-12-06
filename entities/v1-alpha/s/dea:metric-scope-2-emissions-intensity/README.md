@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scope 2 Emissions Intensity** (S2EI) i
 - **Name:** Scope 2 Emissions Intensity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** S2EI
 
 ## 2. Definition

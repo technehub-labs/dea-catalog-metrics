@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Skills Certification Coverage - Field 
 - **Name:** Skills Certification Coverage - Field (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCCF-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Emergency Work Order Rate** (EWR) in t
 - **Name:** Emergency Work Order Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EWR
 
 ## 2. Definition

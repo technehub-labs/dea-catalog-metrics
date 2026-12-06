@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Field Force First-Time Fix Rate** (FTF
 - **Name:** Field Force First-Time Fix Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTFR
 
 ## 2. Definition

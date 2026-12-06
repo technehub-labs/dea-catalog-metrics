@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Promotion Parity Ratio** (PPR) in the 
 - **Name:** Promotion Parity Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PPR
 
 ## 2. Definition

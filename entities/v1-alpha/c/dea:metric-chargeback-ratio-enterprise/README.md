@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Chargeback Ratio (Enterprise)** (CBR-E
 - **Name:** Chargeback Ratio (Enterprise)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CBR-EF
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Request for Information Response Time*
 - **Name:** Request for Information Response Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFIT
 
 ## 2. Definition

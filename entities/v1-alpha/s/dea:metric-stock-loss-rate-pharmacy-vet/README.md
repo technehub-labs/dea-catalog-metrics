@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stock Loss Rate (Pharmacy - Vet)** (SL
 - **Name:** Stock Loss Rate (Pharmacy - Vet)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLR-V
 
 ## 2. Definition

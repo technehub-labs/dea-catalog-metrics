@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost per Mile** (CPM) in the OpenDEAM 
 - **Name:** Cost per Mile
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPM
 
 ## 2. Definition

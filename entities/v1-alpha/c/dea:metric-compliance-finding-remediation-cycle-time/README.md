@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compliance Finding Remediation Cycle T
 - **Name:** Compliance Finding Remediation Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFRC
 
 ## 2. Definition

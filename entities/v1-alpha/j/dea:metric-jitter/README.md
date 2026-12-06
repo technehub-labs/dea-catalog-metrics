@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Jitter** (JTR) in the OpenDEAM Metric 
 - **Name:** Jitter
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** JTR
 
 ## 2. Definition

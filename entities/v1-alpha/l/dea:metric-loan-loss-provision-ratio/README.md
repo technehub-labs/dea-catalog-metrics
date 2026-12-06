@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loan Loss Provision Ratio** (LLPR) in 
 - **Name:** Loan Loss Provision Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LLPR
 
 ## 2. Definition

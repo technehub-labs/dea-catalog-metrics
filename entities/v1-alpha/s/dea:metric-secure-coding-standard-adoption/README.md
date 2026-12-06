@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Secure Coding Standard Adoption** (SCS
 - **Name:** Secure Coding Standard Adoption
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCSA
 
 ## 2. Definition

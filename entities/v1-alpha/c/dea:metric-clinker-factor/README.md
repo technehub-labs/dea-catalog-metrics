@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Clinker Factor** (CF-C) in the OpenDEA
 - **Name:** Clinker Factor
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CF-C
 
 ## 2. Definition

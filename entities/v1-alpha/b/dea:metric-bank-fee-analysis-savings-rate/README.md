@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bank Fee Analysis Savings Rate** (BFAS
 - **Name:** Bank Fee Analysis Savings Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BFAS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **De-Icing Cycle Compliance** (DICC) in 
 - **Name:** De-Icing Cycle Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DICC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Addressable Spend Coverage** (ASC-SS) 
 - **Name:** Addressable Spend Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASC-SS
 
 ## 2. Definition

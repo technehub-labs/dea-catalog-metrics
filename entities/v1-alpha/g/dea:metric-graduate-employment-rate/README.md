@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Graduate Employment Rate** (GER) in th
 - **Name:** Graduate Employment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GER
 
 ## 2. Definition

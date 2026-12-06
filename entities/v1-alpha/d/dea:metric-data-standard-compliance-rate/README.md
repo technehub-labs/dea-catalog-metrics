@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Standard Compliance Rate** (DSCR-
 - **Name:** Data Standard Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DSCR-DG
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **False Positive Rate (Fraud Screening)*
 - **Name:** False Positive Rate (Fraud Screening)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPRFS
 
 ## 2. Definition

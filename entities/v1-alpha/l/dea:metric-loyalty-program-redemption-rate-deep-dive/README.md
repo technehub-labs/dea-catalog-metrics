@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Loyalty Program Redemption Rate (Deep 
 - **Name:** Loyalty Program Redemption Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LPRTDD
 
 ## 2. Definition

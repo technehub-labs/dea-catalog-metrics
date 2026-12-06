@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Privacy Breach Notification Timeliness
 - **Name:** Privacy Breach Notification Timeliness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PBNT
 
 ## 2. Definition

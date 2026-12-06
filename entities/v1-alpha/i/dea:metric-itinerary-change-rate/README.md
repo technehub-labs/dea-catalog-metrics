@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Itinerary Change Rate** (ICR-S) in the
 - **Name:** Itinerary Change Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICR-S
 
 ## 2. Definition

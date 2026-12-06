@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Fallback Rate (Chatbot)** (FBR) in the
 - **Name:** Fallback Rate (Chatbot)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FBR
 
 ## 2. Definition

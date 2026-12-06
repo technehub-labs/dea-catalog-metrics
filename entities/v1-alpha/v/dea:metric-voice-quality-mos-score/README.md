@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Voice Quality MOS Score** (VQMS) in th
 - **Name:** Voice Quality MOS Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VQMS
 
 ## 2. Definition

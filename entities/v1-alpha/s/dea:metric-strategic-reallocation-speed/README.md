@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Strategic Reallocation Speed** (SRS) i
 - **Name:** Strategic Reallocation Speed
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRS
 
 ## 2. Definition

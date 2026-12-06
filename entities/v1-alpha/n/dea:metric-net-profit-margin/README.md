@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Profit Margin** (NPM) in the OpenD
 - **Name:** Net Profit Margin
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NPM
 
 ## 2. Definition

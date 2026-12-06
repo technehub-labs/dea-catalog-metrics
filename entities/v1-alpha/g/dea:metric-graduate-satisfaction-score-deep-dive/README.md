@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Graduate Satisfaction Score (Deep Dive
 - **Name:** Graduate Satisfaction Score (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GSSDD
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scenario Analysis Coverage** (SAC-FP) 
 - **Name:** Scenario Analysis Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAC-FP
 
 ## 2. Definition

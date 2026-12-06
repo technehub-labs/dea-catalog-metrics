@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Crew Retention per Contract Cycle** (C
 - **Name:** Crew Retention per Contract Cycle
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRCC
 
 ## 2. Definition

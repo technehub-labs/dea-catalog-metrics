@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Donor Retention Rate (Deep Dive)** (DR
 - **Name:** Donor Retention Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRR-D
 
 ## 2. Definition

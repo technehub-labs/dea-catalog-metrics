@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Staff-to-Patient Ratio** (SPR) in the 
 - **Name:** Staff-to-Patient Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPR
 
 ## 2. Definition

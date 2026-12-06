@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Subrogation Recovery Rate** (SRR-C) in
 - **Name:** Subrogation Recovery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRR-C
 
 ## 2. Definition

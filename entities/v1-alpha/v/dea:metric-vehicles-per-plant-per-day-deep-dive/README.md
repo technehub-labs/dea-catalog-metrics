@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vehicles per Plant per Day (Deep Dive)
 - **Name:** Vehicles per Plant per Day (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VPD-D
 
 ## 2. Definition

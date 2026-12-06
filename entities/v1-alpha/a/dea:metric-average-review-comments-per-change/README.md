@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Review Comments per Change** (
 - **Name:** Average Review Comments per Change
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARCC
 
 ## 2. Definition

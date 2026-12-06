@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cargo Damage Claims Ratio (Deep Dive)*
 - **Name:** Cargo Damage Claims Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CDCR-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Food Cost Percentage (Deep Dive)** (FC
 - **Name:** Food Cost Percentage (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCP-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recovery Point Objective Attainment** 
 - **Name:** Recovery Point Objective Attainment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPOA
 
 ## 2. Definition

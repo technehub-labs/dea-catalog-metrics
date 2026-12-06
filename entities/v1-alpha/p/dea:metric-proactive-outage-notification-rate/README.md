@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Proactive Outage Notification Rate** (
 - **Name:** Proactive Outage Notification Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PONR
 
 ## 2. Definition

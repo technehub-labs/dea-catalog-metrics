@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Investment Performance vs Benchmark (D
 - **Name:** Investment Performance vs Benchmark (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IPVB-D
 
 ## 2. Definition

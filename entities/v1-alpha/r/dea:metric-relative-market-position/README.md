@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Relative Market Position** (RMP) in th
 - **Name:** Relative Market Position
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RMP
 
 ## 2. Definition

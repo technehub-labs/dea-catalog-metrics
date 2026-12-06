@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Patent Grant Rate** (PGR) in the OpenD
 - **Name:** Patent Grant Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PGR
 
 ## 2. Definition

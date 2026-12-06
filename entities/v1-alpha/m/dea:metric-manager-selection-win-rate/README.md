@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Manager Selection Win Rate** (MSWR-IM)
 - **Name:** Manager Selection Win Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSWR-IM
 
 ## 2. Definition

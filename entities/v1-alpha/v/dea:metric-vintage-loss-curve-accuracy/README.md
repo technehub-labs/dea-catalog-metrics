@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Vintage Loss Curve Accuracy** (VLCA) i
 - **Name:** Vintage Loss Curve Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VLCA
 
 ## 2. Definition

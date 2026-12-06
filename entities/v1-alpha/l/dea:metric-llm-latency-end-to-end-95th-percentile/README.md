@@ -8,7 +8,7 @@ Candidate Performance Metric record for **LLM Latency - End to End 95th Percenti
 - **Name:** LLM Latency - End to End 95th Percentile
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LLMLE95
 
 ## 2. Definition

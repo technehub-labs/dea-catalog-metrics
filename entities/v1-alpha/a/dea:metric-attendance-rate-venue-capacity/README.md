@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attendance Rate (Venue Capacity)** (AR
 - **Name:** Attendance Rate (Venue Capacity)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ARVC
 
 ## 2. Definition

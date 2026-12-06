@@ -8,7 +8,7 @@ Candidate Performance Metric record for **NOC Ticket Reopen Rate** (NOC-TRR) in 
 - **Name:** NOC Ticket Reopen Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NOC-TRR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Requirements Volatility Index (Deep Di
 - **Name:** Requirements Volatility Index (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RVI-D
 
 ## 2. Definition

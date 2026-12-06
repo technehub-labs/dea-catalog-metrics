@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Member Retention Rate (Fitness)** (MRR
 - **Name:** Member Retention Rate (Fitness)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MRR-F
 
 ## 2. Definition

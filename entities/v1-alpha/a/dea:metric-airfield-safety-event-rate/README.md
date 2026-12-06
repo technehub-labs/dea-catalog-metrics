@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Airfield Safety Event Rate** (ASER-A) 
 - **Name:** Airfield Safety Event Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ASER-A
 
 ## 2. Definition

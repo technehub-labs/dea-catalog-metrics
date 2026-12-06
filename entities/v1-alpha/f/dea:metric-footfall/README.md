@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Footfall** (FF) in the OpenDEAM Metric
 - **Name:** Footfall
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FF
 
 ## 2. Definition

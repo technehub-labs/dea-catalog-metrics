@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Business Case Quality Score** (BCQS) i
 - **Name:** Business Case Quality Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BCQS
 
 ## 2. Definition

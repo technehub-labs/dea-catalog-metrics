@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Persistency Rate** (PR) in the OpenDEA
 - **Name:** Persistency Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per Available Unit (Yield Mana
 - **Name:** Revenue per Available Unit (Yield Management)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RevPAU
 
 ## 2. Definition

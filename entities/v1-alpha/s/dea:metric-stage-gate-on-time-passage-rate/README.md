@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stage Gate On-Time Passage Rate** (SGO
 - **Name:** Stage Gate On-Time Passage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGOTP
 
 ## 2. Definition

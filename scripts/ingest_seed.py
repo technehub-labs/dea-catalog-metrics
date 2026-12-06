@@ -528,6 +528,38 @@ def merge_enrichment(built: dict, on_disk: dict) -> dict:
     return merged
 
 
+# CR-MET-025: admission-owned fields on seed-derived records. The bulk
+# admission wave attaches the two admission-time judgement fields by its
+# documented rule tables (with metadata.orientation_basis naming the
+# matched rule) and records the admitting CR in metadata.established_by.
+# The workbook owns lifecycle_status (its status column) and the rest of
+# metadata; only these admission-owned fields are folded in, mirroring
+# the CR-MET-024 enrichment contract: merged in, never authored here.
+ADMISSION_FIELDS = ("orientation_classification", "measurement_nature_detail")
+
+
+def merge_admission(built: dict, on_disk: dict) -> dict:
+    """Fold admission-owned content from the on-disk record (CR-MET-025).
+
+    Applied only when the on-disk record is admitted; byte-stable across
+    reruns by the same argument as merge_enrichment.
+    """
+    if not on_disk or on_disk.get("lifecycle_status") != "admitted":
+        return built
+    merged = dict(built)
+    for field in ADMISSION_FIELDS:
+        if on_disk.get(field):
+            merged[field] = on_disk[field]
+    prior_meta = on_disk.get("metadata") or {}
+    metadata = dict(merged.get("metadata") or {})
+    if prior_meta.get("orientation_basis"):
+        metadata["orientation_basis"] = prior_meta["orientation_basis"]
+    if prior_meta.get("established_by"):
+        metadata["established_by"] = prior_meta["established_by"]
+    merged["metadata"] = metadata
+    return merged
+
+
 def check_columns_resolve(columns: list, aliases: dict, maps: dict) -> None:
     """Every workbook column must resolve through the alias registry, be a
     canonical schema field, or be declared source-only.
@@ -583,7 +615,9 @@ def main() -> int:
         if prior is not None:
             # CR-MET-024: a seed-derived record a later CR enriched keeps its
             # enrichment (see ENRICHMENT_FIELDS); everything else is rebuilt.
-            record = merge_enrichment(record, prior)
+            # CR-MET-025: admitted records also fold their admission-owned
+            # fields (see ADMISSION_FIELDS / merge_admission).
+            record = merge_admission(merge_enrichment(record, prior), prior)
         if args.report:
             written += 1
             continue

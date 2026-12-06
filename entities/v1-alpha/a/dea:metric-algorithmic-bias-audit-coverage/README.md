@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Algorithmic Bias Audit Coverage** (ABA
 - **Name:** Algorithmic Bias Audit Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ABAC
 
 ## 2. Definition

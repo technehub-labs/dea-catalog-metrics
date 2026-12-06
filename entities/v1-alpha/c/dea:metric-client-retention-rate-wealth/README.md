@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Client Retention Rate (Wealth)** (CRR-
 - **Name:** Client Retention Rate (Wealth)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRR-W
 
 ## 2. Definition

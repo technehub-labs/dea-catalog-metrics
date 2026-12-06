@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Science-Based Target Progress** (SBTP)
 - **Name:** Science-Based Target Progress
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SBTP
 
 ## 2. Definition

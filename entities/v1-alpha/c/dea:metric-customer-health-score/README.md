@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Health Score** (CHS) in the O
 - **Name:** Customer Health Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CHS
 
 ## 2. Definition

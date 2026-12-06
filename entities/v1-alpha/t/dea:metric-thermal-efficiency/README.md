@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Thermal Efficiency** (THE) in the Open
 - **Name:** Thermal Efficiency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** THE
 
 ## 2. Definition

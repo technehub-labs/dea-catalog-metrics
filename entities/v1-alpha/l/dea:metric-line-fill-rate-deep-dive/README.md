@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Line Fill Rate (Deep Dive)** (LFRDD) i
 - **Name:** Line Fill Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LFRDD
 
 ## 2. Definition

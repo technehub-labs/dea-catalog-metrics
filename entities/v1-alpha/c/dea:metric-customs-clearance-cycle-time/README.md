@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customs Clearance Cycle Time** (CCCT-T
 - **Name:** Customs Clearance Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CCCT-T
 
 ## 2. Definition

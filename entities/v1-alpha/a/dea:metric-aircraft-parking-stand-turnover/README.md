@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Aircraft Parking Stand Turnover** (APS
 - **Name:** Aircraft Parking Stand Turnover
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APST
 
 ## 2. Definition

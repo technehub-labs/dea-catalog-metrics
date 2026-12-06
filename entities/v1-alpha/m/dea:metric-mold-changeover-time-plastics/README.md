@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mold Changeover Time (Plastics)** (MCT
 - **Name:** Mold Changeover Time (Plastics)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MCT-P
 
 ## 2. Definition

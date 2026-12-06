@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Daily Active Users** (DAU) in the Open
 - **Name:** Daily Active Users
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DAU
 
 ## 2. Definition

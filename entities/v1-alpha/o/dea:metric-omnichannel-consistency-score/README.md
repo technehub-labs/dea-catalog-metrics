@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Omnichannel Consistency Score** (OCS) 
 - **Name:** Omnichannel Consistency Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OCS
 
 ## 2. Definition

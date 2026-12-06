@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stockout Rate (Deep Dive)** (SORD) in 
 - **Name:** Stockout Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SORD
 
 ## 2. Definition

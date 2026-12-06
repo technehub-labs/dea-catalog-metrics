@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Commit-to-Build Latency** (CTBL) in th
 - **Name:** Commit-to-Build Latency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CTBL
 
 ## 2. Definition

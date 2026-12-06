@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Table Turnover Rate (Deep Dive)** (TTR
 - **Name:** Table Turnover Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TTR-D
 
 ## 2. Definition

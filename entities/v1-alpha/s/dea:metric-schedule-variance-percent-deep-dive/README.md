@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Schedule Variance Percent (Deep Dive)*
 - **Name:** Schedule Variance Percent (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SVP-D
 
 ## 2. Definition

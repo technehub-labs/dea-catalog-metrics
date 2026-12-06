@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Metering Interconnection Cycle Tim
 - **Name:** Net Metering Interconnection Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NMICT
 
 ## 2. Definition

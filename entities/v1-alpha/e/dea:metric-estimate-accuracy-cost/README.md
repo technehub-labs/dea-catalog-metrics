@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Estimate Accuracy - Cost** (EAC-PM) in
 - **Name:** Estimate Accuracy - Cost
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EAC-PM
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Duty Overpayment Recovery Rate** (DORR
 - **Name:** Duty Overpayment Recovery Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DORR
 
 ## 2. Definition

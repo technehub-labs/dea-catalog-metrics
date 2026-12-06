@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Certified Fibre Sourcing Ratio** (CFSR
 - **Name:** Certified Fibre Sourcing Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFSR
 
 ## 2. Definition

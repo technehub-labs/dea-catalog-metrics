@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Missed Trip Rate** (MTR-P) in the Open
 - **Name:** Missed Trip Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTR-P
 
 ## 2. Definition

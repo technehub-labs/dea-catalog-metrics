@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Network Availability (Sites)** (NAS) i
 - **Name:** Network Availability (Sites)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NAS
 
 ## 2. Definition

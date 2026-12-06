@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Labor Cost Percentage** (LCP) in the O
 - **Name:** Labor Cost Percentage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Pass Yield (Deep Dive)** (FPYDD)
 - **Name:** First Pass Yield (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FPYDD
 
 ## 2. Definition

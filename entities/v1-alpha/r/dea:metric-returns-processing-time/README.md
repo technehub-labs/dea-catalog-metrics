@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Returns Processing Time** (RPT) in the
 - **Name:** Returns Processing Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPT
 
 ## 2. Definition

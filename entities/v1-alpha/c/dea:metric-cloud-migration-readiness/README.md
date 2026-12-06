@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cloud Migration Readiness** (CMR) in t
 - **Name:** Cloud Migration Readiness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CMR
 
 ## 2. Definition

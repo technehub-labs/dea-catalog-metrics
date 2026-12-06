@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Orphaned Account Rate** (OAR-IAM) in t
 - **Name:** Orphaned Account Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OAR-IAM
 
 ## 2. Definition

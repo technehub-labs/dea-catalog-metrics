@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Leadership Diversity Representation** 
 - **Name:** Leadership Diversity Representation
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LDR
 
 ## 2. Definition

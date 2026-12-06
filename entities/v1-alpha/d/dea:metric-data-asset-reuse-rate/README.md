@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Asset Reuse Rate** (DARR-DS) in t
 - **Name:** Data Asset Reuse Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DARR-DS
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Recyclable Content Share (Packaging)**
 - **Name:** Recyclable Content Share (Packaging)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCS-P
 
 ## 2. Definition

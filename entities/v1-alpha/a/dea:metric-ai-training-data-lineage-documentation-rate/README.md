@@ -8,7 +8,7 @@ Candidate Performance Metric record for **AI Training Data Lineage Documentation
 - **Name:** AI Training Data Lineage Documentation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AITDL
 
 ## 2. Definition

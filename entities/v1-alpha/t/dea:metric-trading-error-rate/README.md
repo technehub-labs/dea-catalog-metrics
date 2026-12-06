@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trading Error Rate** (TER) in the Open
 - **Name:** Trading Error Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TER
 
 ## 2. Definition

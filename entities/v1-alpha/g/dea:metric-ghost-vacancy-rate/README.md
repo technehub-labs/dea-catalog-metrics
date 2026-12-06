@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Ghost Vacancy Rate** (GVR) in the Open
 - **Name:** Ghost Vacancy Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GVR
 
 ## 2. Definition

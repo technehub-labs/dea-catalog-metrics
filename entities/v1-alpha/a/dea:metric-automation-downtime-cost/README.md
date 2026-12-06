@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Automation Downtime Cost** (ADC) in th
 - **Name:** Automation Downtime Cost
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADC
 
 ## 2. Definition

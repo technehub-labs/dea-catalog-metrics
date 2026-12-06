@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Client Repeat Engagement Rate** (CRER)
 - **Name:** Client Repeat Engagement Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRER
 
 ## 2. Definition

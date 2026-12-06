@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tenant Retention Rate (Portfolio)** (T
 - **Name:** Tenant Retention Rate (Portfolio)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TRR-P
 
 ## 2. Definition

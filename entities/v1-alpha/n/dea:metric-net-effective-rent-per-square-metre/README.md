@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Effective Rent per Square Metre** 
 - **Name:** Net Effective Rent per Square Metre
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NER
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Kill-Rate (Stage Gates)** (P
 - **Name:** Portfolio Kill-Rate (Stage Gates)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PKRG
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Deal Value Creation Ratio** (DVCR) in 
 - **Name:** Deal Value Creation Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DVCR
 
 ## 2. Definition

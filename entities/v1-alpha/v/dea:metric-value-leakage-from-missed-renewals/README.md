@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Value Leakage from Missed Renewals** (
 - **Name:** Value Leakage from Missed Renewals
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VLMR
 
 ## 2. Definition

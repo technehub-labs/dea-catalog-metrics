@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Churn Rate (Telecom)** (CR-T) in the O
 - **Name:** Churn Rate (Telecom)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CR-T
 
 ## 2. Definition

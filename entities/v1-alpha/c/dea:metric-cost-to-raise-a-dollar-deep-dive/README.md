@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost to Raise a Dollar (Deep Dive)** (
 - **Name:** Cost to Raise a Dollar (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRD-D
 
 ## 2. Definition

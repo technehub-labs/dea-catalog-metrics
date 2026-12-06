@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Co-Innovation Output Rate** (CIOR) in 
 - **Name:** Co-Innovation Output Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIOR
 
 ## 2. Definition

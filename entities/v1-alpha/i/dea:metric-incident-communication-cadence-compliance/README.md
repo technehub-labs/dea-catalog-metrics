@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Incident Communication Cadence Complia
 - **Name:** Incident Communication Cadence Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ICCC-IT
 
 ## 2. Definition

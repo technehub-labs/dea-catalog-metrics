@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Inventory-to-Sales Ratio** (ITSR) in t
 - **Name:** Inventory-to-Sales Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ITSR
 
 ## 2. Definition

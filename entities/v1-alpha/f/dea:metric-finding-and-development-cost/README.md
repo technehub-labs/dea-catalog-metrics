@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Finding and Development Cost** (FDC) i
 - **Name:** Finding and Development Cost
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FDC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Overhead Absorption Rate Accuracy** (O
 - **Name:** Overhead Absorption Rate Accuracy
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OARA
 
 ## 2. Definition

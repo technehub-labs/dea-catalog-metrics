@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Regulatory Findings Closure Rate** (RF
 - **Name:** Regulatory Findings Closure Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFCR
 
 ## 2. Definition

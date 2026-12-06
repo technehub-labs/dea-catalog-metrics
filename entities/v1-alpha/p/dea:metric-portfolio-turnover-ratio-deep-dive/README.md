@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Portfolio Turnover Ratio (Deep Dive)**
 - **Name:** Portfolio Turnover Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTR-D
 
 ## 2. Definition

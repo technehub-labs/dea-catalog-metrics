@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Goal Achievability Balance Ratio** (GA
 - **Name:** Goal Achievability Balance Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GABR-OKR
 
 ## 2. Definition

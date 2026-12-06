@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mean Time Between System Failures** (M
 - **Name:** Mean Time Between System Failures
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTBSF
 
 ## 2. Definition

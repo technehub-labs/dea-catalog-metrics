@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Share of Positive Coverage** (SOPC) in
 - **Name:** Share of Positive Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SOPC
 
 ## 2. Definition

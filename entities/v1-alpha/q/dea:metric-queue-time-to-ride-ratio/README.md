@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Queue Time to Ride Ratio** (QTRR) in t
 - **Name:** Queue Time to Ride Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QTRR
 
 ## 2. Definition

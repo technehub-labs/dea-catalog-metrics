@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Renewal Rate with Expansion (Deep Dive
 - **Name:** Renewal Rate with Expansion (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RREWED
 
 ## 2. Definition

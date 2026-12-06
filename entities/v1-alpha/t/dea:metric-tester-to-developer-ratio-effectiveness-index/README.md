@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tester-to-Developer Ratio Effectivenes
 - **Name:** Tester-to-Developer Ratio Effectiveness Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TDREI
 
 ## 2. Definition

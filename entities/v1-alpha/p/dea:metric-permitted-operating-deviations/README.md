@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Permitted Operating Deviations** (POD)
 - **Name:** Permitted Operating Deviations
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** POD
 
 ## 2. Definition

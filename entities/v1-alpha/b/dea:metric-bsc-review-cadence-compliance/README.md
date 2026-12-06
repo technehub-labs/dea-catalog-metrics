@@ -8,7 +8,7 @@ Candidate Performance Metric record for **BSC Review Cadence Compliance** (BRCC)
 - **Name:** BSC Review Cadence Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BRCC
 
 ## 2. Definition

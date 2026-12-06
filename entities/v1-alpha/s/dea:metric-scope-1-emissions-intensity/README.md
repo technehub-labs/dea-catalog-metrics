@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scope 1 Emissions Intensity** (S1EI) i
 - **Name:** Scope 1 Emissions Intensity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** S1EI
 
 ## 2. Definition

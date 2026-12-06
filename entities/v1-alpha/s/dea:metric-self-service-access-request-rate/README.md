@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Self-Service Access Request Rate** (SS
 - **Name:** Self-Service Access Request Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSARR
 
 ## 2. Definition

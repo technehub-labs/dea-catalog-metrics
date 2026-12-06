@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Experiment Tracking Adoption** (ETA-M)
 - **Name:** Experiment Tracking Adoption
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ETA-M
 
 ## 2. Definition

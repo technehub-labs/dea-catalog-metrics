@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Dashboard Usage Rate** (DUR-DS) in the
 - **Name:** Dashboard Usage Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DUR-DS
 
 ## 2. Definition

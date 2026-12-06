@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Successor Readiness Ratio** (SRR-W) in
 - **Name:** Successor Readiness Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SRR-W
 
 ## 2. Definition

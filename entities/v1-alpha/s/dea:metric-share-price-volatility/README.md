@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Share Price Volatility** (SPV) in the 
 - **Name:** Share Price Volatility
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPV
 
 ## 2. Definition

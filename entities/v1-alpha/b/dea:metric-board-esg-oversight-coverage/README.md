@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Board ESG Oversight Coverage** (BEOC) 
 - **Name:** Board ESG Oversight Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BEOC
 
 ## 2. Definition

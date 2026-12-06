@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pulp Yield per Ton of Wood** (PYT) in 
 - **Name:** Pulp Yield per Ton of Wood
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PYT
 
 ## 2. Definition

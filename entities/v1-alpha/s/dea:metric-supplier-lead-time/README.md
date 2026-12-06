@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier Lead Time** (SLT) in the Open
 - **Name:** Supplier Lead Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLT
 
 ## 2. Definition

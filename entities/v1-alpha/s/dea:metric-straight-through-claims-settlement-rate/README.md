@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Straight-Through Claims Settlement Rat
 - **Name:** Straight-Through Claims Settlement Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** STCS
 
 ## 2. Definition

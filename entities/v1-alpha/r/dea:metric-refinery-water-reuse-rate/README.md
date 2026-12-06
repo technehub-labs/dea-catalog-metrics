@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Refinery-Water Reuse Rate** (RWRR) in 
 - **Name:** Refinery-Water Reuse Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RWRR
 
 ## 2. Definition

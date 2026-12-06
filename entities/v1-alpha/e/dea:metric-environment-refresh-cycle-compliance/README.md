@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Environment Refresh Cycle Compliance**
 - **Name:** Environment Refresh Cycle Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ERCC
 
 ## 2. Definition

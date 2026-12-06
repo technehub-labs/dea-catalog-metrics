@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Underwriting Audit Pass Rate** (UAPR) 
 - **Name:** Underwriting Audit Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UAPR
 
 ## 2. Definition

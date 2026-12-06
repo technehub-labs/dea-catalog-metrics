@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Trial to Membership Conversion** (T2M)
 - **Name:** Trial to Membership Conversion
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** T2M
 
 ## 2. Definition

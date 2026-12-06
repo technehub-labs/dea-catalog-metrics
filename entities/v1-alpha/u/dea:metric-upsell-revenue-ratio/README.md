@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Upsell Revenue Ratio** (UPR) in the Op
 - **Name:** Upsell Revenue Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** UPR
 
 ## 2. Definition

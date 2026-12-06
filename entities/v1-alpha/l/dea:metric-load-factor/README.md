@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Load Factor** (LF) in the OpenDEAM Met
 - **Name:** Load Factor
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LF
 
 ## 2. Definition

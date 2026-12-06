@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Bill Accuracy Rate** (BAR-U) in the Op
 - **Name:** Bill Accuracy Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BAR-U
 
 ## 2. Definition

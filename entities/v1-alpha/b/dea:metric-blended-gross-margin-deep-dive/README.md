@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Blended Gross Margin (Deep Dive)** (BG
 - **Name:** Blended Gross Margin (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BGMD
 
 ## 2. Definition

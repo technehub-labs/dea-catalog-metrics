@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Session Length** (SGL) in the OpenDEAM
 - **Name:** Session Length
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SGL
 
 ## 2. Definition

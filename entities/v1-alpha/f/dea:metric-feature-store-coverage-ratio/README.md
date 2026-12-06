@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Feature Store Coverage Ratio** (FSCR-M
 - **Name:** Feature Store Coverage Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FSCR-M
 
 ## 2. Definition

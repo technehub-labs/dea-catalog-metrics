@@ -8,7 +8,7 @@ Candidate Performance Metric record for **EBITDA Margin** (EBITDA%) in the OpenD
 - **Name:** EBITDA Margin
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EBITDA%
 
 ## 2. Definition

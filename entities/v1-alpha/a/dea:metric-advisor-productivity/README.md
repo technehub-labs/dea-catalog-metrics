@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Advisor Productivity** (ADPR) in the O
 - **Name:** Advisor Productivity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADPR
 
 ## 2. Definition

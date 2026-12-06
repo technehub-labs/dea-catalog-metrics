@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Channel Partner Productivity** (CPP-CD
 - **Name:** Channel Partner Productivity
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPP-CD
 
 ## 2. Definition

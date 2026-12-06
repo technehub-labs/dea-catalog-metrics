@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Endpoint Compliance Rate** (EPCR) in t
 - **Name:** Endpoint Compliance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EPCR
 
 ## 2. Definition

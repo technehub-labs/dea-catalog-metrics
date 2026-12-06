@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Roaming Revenue per User** (RRPU) in t
 - **Name:** Roaming Revenue per User
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RRPU
 
 ## 2. Definition

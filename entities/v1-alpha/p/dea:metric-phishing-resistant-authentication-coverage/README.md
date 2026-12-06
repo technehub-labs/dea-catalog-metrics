@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Phishing-Resistant Authentication Cove
 - **Name:** Phishing-Resistant Authentication Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRAC
 
 ## 2. Definition

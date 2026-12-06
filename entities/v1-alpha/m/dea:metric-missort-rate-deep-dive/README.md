@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Missort Rate (Deep Dive)** (MSR-D) in 
 - **Name:** Missort Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSR-D
 
 ## 2. Definition

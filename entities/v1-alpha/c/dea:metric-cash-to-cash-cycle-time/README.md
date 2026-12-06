@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cash-to-Cash Cycle Time** (C2C) in the
 - **Name:** Cash-to-Cash Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** C2C
 
 ## 2. Definition

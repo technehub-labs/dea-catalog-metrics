@@ -8,7 +8,7 @@ Candidate Performance Metric record for **End-of-Life Device Ratio** (EOLDR) in 
 - **Name:** End-of-Life Device Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EOLDR
 
 ## 2. Definition

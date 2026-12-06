@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Application Portfolio Rationalization*
 - **Name:** Application Portfolio Rationalization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APR
 
 ## 2. Definition

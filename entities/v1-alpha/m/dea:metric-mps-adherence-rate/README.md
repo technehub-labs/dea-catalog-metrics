@@ -8,7 +8,7 @@ Candidate Performance Metric record for **MPS Adherence Rate** (MPSA) in the Ope
 - **Name:** MPS Adherence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MPSA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Peak Throughput Achieved** (PTA) in th
 - **Name:** Peak Throughput Achieved
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTA
 
 ## 2. Definition

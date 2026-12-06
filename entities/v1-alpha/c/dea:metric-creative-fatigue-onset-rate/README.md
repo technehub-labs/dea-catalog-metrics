@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Creative Fatigue Onset Rate** (CFOR) i
 - **Name:** Creative Fatigue Onset Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CFOR
 
 ## 2. Definition

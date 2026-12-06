@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reconciliation Completion Rate (Financ
 - **Name:** Reconciliation Completion Rate (Financial)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RCRF
 
 ## 2. Definition

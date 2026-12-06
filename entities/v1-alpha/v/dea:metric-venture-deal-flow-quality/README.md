@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Venture Deal Flow Quality** (VDFQ) in 
 - **Name:** Venture Deal Flow Quality
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VDFQ
 
 ## 2. Definition

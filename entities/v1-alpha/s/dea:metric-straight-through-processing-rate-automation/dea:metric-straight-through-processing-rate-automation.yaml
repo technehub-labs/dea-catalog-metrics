@@ -10,7 +10,7 @@ description: Straight-Through Processing Rate (Automation) (STPA) addresses how 
 abbreviation: STPA
 unit: percent
 version: 1.1.0
-lifecycle_status: candidate
+lifecycle_status: admitted
 subject_classification:
 - technology_architecture
 purpose_classification:
@@ -50,7 +50,7 @@ external_references:
     commit c2a2951a8a4f437817e293cd12593b4e70176f4d).
   recorded_by: CR-MET-021
 metadata:
-  established_by: CR-MET-016
+  established_by: CR-MET-025
   established_at: '2026-10-26'
   change_history:
   - cr: CR-MET-016
@@ -66,11 +66,15 @@ metadata:
   - cr: CR-MET-021
     date: '2026-11-04'
     change: Added external_references (managed MAMA cross-reference relationship)
+  - cr: CR-MET-025
+    date: '2026-12-06'
+    change: Admitted to canonical (orientation + measurement-nature detail per the CR-MET-025 rule tables)
   seed:
     workbook: seeds/open-deam-candidate-metrics-seed.xlsx
     sheet: Candidate Metrics
     row: 1326
     batch: '5'
+  orientation_basis: fallback/realized-conditions
 domain: automation_robotic_process_automation
 subject_concept: dea:subject-straight_through_processing_rate_automation
 measurement_nature: numeric
@@ -80,3 +84,5 @@ quality:
     Metrics', row 1326
   - Public domain - no attribution required
   known_limitations: []
+orientation_classification: lagging
+measurement_nature_detail: Numeric measurement expressed as a percentage.

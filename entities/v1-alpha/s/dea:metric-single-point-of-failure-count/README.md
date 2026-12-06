@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Single Point of Failure Count** (SPOF)
 - **Name:** Single Point of Failure Count
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPOF
 
 ## 2. Definition

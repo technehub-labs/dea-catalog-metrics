@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Spokesperson Briefing Compliance** (SB
 - **Name:** Spokesperson Briefing Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SBC
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Logo Churn Rate (Deep Dive)** (LCR-D) 
 - **Name:** Logo Churn Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCR-D
 
 ## 2. Definition

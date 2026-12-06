@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Escaped Defect Rate per Sprint** (EDR-
 - **Name:** Escaped Defect Rate per Sprint
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EDR-AG
 
 ## 2. Definition

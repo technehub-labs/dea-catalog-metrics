@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Project Team Attrition Rate (Deep Dive
 - **Name:** Project Team Attrition Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PTAR-D
 
 ## 2. Definition

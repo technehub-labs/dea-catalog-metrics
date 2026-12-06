@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Master Data Source Alignment** (MDSA) 
 - **Name:** Master Data Source Alignment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MDSA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supply Plan Attainment** (SPA-S) in th
 - **Name:** Supply Plan Attainment
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SPA-S
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Gross Profit Margin** (GPM) in the Ope
 - **Name:** Gross Profit Margin
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** GPM
 
 ## 2. Definition

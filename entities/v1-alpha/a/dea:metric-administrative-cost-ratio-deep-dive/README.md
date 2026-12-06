@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Administrative Cost Ratio (Deep Dive)*
 - **Name:** Administrative Cost Ratio (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACR-D
 
 ## 2. Definition

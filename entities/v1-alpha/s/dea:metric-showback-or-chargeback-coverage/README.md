@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Showback or Chargeback Coverage** (SBC
 - **Name:** Showback or Chargeback Coverage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SBC-ITFM
 
 ## 2. Definition

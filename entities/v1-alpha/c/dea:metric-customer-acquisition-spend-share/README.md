@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Customer Acquisition Spend Share** (CA
 - **Name:** Customer Acquisition Spend Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CASS
 
 ## 2. Definition

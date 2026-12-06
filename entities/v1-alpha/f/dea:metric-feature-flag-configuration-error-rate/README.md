@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Feature Flag Configuration Error Rate*
 - **Name:** Feature Flag Configuration Error Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FFCER
 
 ## 2. Definition

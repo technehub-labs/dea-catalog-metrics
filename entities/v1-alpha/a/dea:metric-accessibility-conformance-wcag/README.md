@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Accessibility Conformance (WCAG)** (AC
 - **Name:** Accessibility Conformance (WCAG)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACW
 
 ## 2. Definition

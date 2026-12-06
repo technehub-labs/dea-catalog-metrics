@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Total Cost of Ownership per Applicatio
 - **Name:** Total Cost of Ownership per Application (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TCOA-D
 
 ## 2. Definition

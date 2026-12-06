@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First Article Inspection Pass Rate** (
 - **Name:** First Article Inspection Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FAI
 
 ## 2. Definition

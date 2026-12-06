@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Learning Platform Engagement**
 - **Name:** Digital Learning Platform Engagement
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DLPE
 
 ## 2. Definition

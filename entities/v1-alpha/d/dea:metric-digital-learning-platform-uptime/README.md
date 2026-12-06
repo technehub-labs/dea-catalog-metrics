@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Learning Platform Uptime** (DL
 - **Name:** Digital Learning Platform Uptime
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DLPU
 
 ## 2. Definition

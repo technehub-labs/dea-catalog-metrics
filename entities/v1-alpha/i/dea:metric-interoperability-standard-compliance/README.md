@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Interoperability Standard Compliance**
 - **Name:** Interoperability Standard Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ISC-SA
 
 ## 2. Definition

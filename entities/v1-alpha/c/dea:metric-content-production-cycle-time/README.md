@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Content Production Cycle Time** (CPCT)
 - **Name:** Content Production Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPCT
 
 ## 2. Definition

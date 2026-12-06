@@ -8,7 +8,7 @@ Candidate Performance Metric record for **HR to Employee Ratio** (HRER) in the O
 - **Name:** HR to Employee Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HRER
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Asset Utilization Rate** (AUR) in the 
 - **Name:** Asset Utilization Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AUR
 
 ## 2. Definition

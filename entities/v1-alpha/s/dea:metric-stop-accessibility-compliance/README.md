@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Stop Accessibility Compliance** (SAC-T
 - **Name:** Stop Accessibility Compliance
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SAC-T
 
 ## 2. Definition

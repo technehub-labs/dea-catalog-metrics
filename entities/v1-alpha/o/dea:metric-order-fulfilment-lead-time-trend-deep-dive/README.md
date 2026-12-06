@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Order Fulfilment Lead Time Trend (Deep
 - **Name:** Order Fulfilment Lead Time Trend (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OFLTT-D
 
 ## 2. Definition

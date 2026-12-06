@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Cost-to-Income Ratio** (CIR) in the Op
 - **Name:** Cost-to-Income Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CIR
 
 ## 2. Definition

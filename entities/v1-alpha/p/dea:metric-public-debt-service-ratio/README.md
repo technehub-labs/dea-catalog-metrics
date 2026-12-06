@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Public Debt Service Ratio** (PDSR) in 
 - **Name:** Public Debt Service Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDSR
 
 ## 2. Definition

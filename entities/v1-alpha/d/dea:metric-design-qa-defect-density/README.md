@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Design QA Defect Density** (DQDD) in t
 - **Name:** Design QA Defect Density
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DQDD
 
 ## 2. Definition

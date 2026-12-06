@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Annual Contract Value** (ACV) in the O
 - **Name:** Annual Contract Value
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ACV
 
 ## 2. Definition

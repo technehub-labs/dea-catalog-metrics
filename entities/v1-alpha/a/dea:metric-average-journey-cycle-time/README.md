@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Average Journey Cycle Time** (AJCT) in
 - **Name:** Average Journey Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AJCT
 
 ## 2. Definition

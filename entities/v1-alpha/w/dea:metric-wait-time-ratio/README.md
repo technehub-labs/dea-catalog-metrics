@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Wait Time Ratio** (WTR) in the OpenDEA
 - **Name:** Wait Time Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WTR
 
 ## 2. Definition

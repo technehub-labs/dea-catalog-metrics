@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Access to Personal Data Justification 
 - **Name:** Access to Personal Data Justification Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** APDJR
 
 ## 2. Definition

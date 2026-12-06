@@ -8,7 +8,7 @@ Candidate Performance Metric record for **On-Time Departure Rate (Airport)** (OT
 - **Name:** On-Time Departure Rate (Airport)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OTDA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Euthanasia to Death Ratio** (EDR) in t
 - **Name:** Euthanasia to Death Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EDR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Request for Information Turnaround Tim
 - **Name:** Request for Information Turnaround Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFIT-D
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Food Cost Percentage** (FCP) in the Op
 - **Name:** Food Cost Percentage
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FCP
 
 ## 2. Definition

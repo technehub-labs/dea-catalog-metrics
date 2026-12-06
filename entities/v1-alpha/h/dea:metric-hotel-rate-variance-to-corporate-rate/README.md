@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hotel Rate Variance to Corporate Rate*
 - **Name:** Hotel Rate Variance to Corporate Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HRVC
 
 ## 2. Definition

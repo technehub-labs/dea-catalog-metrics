@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Net Square Metre Sell-Through** (NSMS)
 - **Name:** Net Square Metre Sell-Through
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** NSMS
 
 ## 2. Definition

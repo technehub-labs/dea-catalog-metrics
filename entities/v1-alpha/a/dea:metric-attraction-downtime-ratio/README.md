@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Attraction Downtime Ratio** (ADR-V) in
 - **Name:** Attraction Downtime Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ADR-V
 
 ## 2. Definition

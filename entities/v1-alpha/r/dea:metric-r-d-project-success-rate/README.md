@@ -8,7 +8,7 @@ Candidate Performance Metric record for **R&D Project Success Rate** (RPSR2) in 
 - **Name:** R&D Project Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPSR2
 
 ## 2. Definition

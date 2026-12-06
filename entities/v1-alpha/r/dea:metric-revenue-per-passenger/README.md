@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Revenue per Passenger** (RPP) in the O
 - **Name:** Revenue per Passenger
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RPP
 
 ## 2. Definition

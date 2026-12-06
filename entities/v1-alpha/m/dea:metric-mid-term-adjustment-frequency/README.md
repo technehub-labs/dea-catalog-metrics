@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mid-Term Adjustment Frequency** (MTAF)
 - **Name:** Mid-Term Adjustment Frequency
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MTAF
 
 ## 2. Definition

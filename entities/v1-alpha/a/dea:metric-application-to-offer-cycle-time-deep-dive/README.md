@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Application-to-Offer Cycle Time (Deep 
 - **Name:** Application-to-Offer Cycle Time (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AOT-D
 
 ## 2. Definition

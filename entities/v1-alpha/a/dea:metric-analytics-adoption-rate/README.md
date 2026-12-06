@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Analytics Adoption Rate** (AAR) in the
 - **Name:** Analytics Adoption Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** AAR
 
 ## 2. Definition

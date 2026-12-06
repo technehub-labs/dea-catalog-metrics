@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Leasing Cycle Time (Commercial)** (LCT
 - **Name:** Leasing Cycle Time (Commercial)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCT-C
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Subcontractor Schedule Adherence** (SS
 - **Name:** Subcontractor Schedule Adherence
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSA-C
 
 ## 2. Definition

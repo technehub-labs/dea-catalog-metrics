@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Speaker and Session Evaluation Score**
 - **Name:** Speaker and Session Evaluation Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SSES
 
 ## 2. Definition

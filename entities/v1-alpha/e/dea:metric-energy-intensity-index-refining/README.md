@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Energy Intensity Index - Refining** (E
 - **Name:** Energy Intensity Index - Refining
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** EIIR
 
 ## 2. Definition

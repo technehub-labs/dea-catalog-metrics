@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Board Meeting Attendance Rate** (BMAR)
 - **Name:** Board Meeting Attendance Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BMAR
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Supplier ESG Assessment Coverage (Deep
 - **Name:** Supplier ESG Assessment Coverage (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SEAC
 
 ## 2. Definition

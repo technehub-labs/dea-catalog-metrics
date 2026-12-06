@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reserved Instance Coverage (Deep Dive)
 - **Name:** Reserved Instance Coverage (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RIC
 
 ## 2. Definition

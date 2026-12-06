@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Digital Initiative Value Realization**
 - **Name:** Digital Initiative Value Realization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DIVR
 
 ## 2. Definition

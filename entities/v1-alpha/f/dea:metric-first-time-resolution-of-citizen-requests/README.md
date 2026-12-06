@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First-Time Resolution of Citizen Reque
 - **Name:** First-Time Resolution of Citizen Requests
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FTCR
 
 ## 2. Definition

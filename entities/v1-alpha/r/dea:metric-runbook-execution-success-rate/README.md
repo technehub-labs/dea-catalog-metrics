@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Runbook Execution Success Rate** (RESR
 - **Name:** Runbook Execution Success Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RESR-NOC
 
 ## 2. Definition

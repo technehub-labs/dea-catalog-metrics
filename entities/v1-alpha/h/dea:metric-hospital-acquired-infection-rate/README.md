@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Hospital-Acquired Infection Rate** (HA
 - **Name:** Hospital-Acquired Infection Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** HAIR
 
 ## 2. Definition

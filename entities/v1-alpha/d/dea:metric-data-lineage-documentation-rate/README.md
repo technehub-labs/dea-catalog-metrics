@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Data Lineage Documentation Rate** (DLD
 - **Name:** Data Lineage Documentation Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DLDR
 
 ## 2. Definition

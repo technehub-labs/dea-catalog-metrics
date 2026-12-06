@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Disconnections for Non-Payment Rate** 
 - **Name:** Disconnections for Non-Payment Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DNP
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Overall Operations Effectiveness** (OO
 - **Name:** Overall Operations Effectiveness
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** OOE
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reliability Growth Rate** (RGR-RM) in 
 - **Name:** Reliability Growth Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RGR-RM
 
 ## 2. Definition

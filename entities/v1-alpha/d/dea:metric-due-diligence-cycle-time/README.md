@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Due Diligence Cycle Time** (DDCT) in t
 - **Name:** Due Diligence Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DDCT
 
 ## 2. Definition

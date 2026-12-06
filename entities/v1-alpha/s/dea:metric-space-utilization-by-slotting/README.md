@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Space Utilization by Slotting** (SUS) 
 - **Name:** Space Utilization by Slotting
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SUS
 
 ## 2. Definition

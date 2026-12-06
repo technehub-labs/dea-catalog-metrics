@@ -8,7 +8,7 @@ Candidate Performance Metric record for **First-Year Retention Rate (Cohort)** (
 - **Name:** First-Year Retention Rate (Cohort)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FYRR-ED
 
 ## 2. Definition

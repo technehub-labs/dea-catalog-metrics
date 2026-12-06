@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Workforce Diversity Representation Ind
 - **Name:** Workforce Diversity Representation Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WDRI
 
 ## 2. Definition

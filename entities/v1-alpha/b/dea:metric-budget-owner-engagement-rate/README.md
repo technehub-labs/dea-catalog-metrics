@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Budget Owner Engagement Rate** (BOER) 
 - **Name:** Budget Owner Engagement Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BOER
 
 ## 2. Definition

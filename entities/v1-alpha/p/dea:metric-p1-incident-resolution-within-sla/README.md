@@ -8,7 +8,7 @@ Candidate Performance Metric record for **P1 Incident Resolution within SLA** (P
 - **Name:** P1 Incident Resolution within SLA
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** P1IRSLA
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Route Optimization Fuel Savings** (ROF
 - **Name:** Route Optimization Fuel Savings
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** ROFS
 
 ## 2. Definition

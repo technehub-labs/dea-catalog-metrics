@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Centralization versus Autonomy Balance
 - **Name:** Centralization versus Autonomy Balance Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CVABI
 
 ## 2. Definition

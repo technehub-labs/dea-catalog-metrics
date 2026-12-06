@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Scan Coverage - Asset Base** (SCAB) in
 - **Name:** Scan Coverage - Asset Base
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SCAB
 
 ## 2. Definition

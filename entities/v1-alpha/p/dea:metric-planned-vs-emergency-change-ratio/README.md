@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Planned vs Emergency Change Ratio** (P
 - **Name:** Planned vs Emergency Change Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PECR
 
 ## 2. Definition

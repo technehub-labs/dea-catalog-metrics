@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Reliability at Time t (R(t))** (RTT) i
 - **Name:** Reliability at Time t (R(t))
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RTT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Compound Annual Growth Rate (Deep Dive
 - **Name:** Compound Annual Growth Rate (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CAGRDD
 
 ## 2. Definition

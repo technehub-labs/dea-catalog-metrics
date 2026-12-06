@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Logistics Cost Ratio** (LCR-S) in the 
 - **Name:** Logistics Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** LCR-S
 
 ## 2. Definition

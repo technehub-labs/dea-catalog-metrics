@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Budget Execution Rate** (BER) in the O
 - **Name:** Budget Execution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** BER
 
 ## 2. Definition

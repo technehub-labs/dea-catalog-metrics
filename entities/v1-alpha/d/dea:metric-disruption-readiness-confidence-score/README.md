@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Disruption Readiness Confidence Score*
 - **Name:** Disruption Readiness Confidence Score
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** DRCS-ER
 
 ## 2. Definition

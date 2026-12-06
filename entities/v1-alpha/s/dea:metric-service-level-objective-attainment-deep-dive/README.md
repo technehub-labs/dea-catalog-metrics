@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Service Level Objective Attainment (De
 - **Name:** Service Level Objective Attainment (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** SLOA
 
 ## 2. Definition

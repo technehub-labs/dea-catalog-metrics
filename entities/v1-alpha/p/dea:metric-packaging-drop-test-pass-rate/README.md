@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Packaging Drop Test Pass Rate** (PDTP)
 - **Name:** Packaging Drop Test Pass Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PDTP
 
 ## 2. Definition

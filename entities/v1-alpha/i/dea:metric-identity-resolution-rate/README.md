@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Identity Resolution Rate** (IRR-M) in 
 - **Name:** Identity Resolution Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** IRR-M
 
 ## 2. Definition

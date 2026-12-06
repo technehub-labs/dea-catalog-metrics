@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Mask Set Utilization** (MSU-S) in the 
 - **Name:** Mask Set Utilization
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** MSU-S
 
 ## 2. Definition

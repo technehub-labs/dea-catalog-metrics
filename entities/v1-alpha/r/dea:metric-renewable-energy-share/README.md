@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Renewable Energy Share** (RES) in the 
 - **Name:** Renewable Energy Share
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RES
 
 ## 2. Definition

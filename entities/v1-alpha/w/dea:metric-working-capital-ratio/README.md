@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Working Capital Ratio** (WCR) in the O
 - **Name:** Working Capital Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** WCR
 
 ## 2. Definition

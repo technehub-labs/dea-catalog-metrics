@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Feature Flag Cleanup Cycle Time** (FFC
 - **Name:** Feature Flag Cleanup Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FFCCT
 
 ## 2. Definition

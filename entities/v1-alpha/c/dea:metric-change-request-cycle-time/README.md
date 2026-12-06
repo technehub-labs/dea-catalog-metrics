@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Change Request Cycle Time** (CRCT) in 
 - **Name:** Change Request Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CRCT
 
 ## 2. Definition

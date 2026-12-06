@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Valuation Policy Adherence Rate** (VPA
 - **Name:** Valuation Policy Adherence Rate
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** VPAR-IM
 
 ## 2. Definition

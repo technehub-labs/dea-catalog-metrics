@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Test Maintenance Cost Ratio** (TMCR-QA
 - **Name:** Test Maintenance Cost Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TMCR-QA
 
 ## 2. Definition

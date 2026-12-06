@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Tool Sprawl Index** (TSI) in the OpenD
 - **Name:** Tool Sprawl Index
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** TSI
 
 ## 2. Definition

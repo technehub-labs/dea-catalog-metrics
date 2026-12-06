@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Case Processing Time** (CPT-G) in the 
 - **Name:** Case Processing Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** CPT-G
 
 ## 2. Definition

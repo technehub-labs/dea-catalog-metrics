@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Qualified Candidate Pipeline Ratio** (
 - **Name:** Qualified Candidate Pipeline Ratio
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** QCPR
 
 ## 2. Definition

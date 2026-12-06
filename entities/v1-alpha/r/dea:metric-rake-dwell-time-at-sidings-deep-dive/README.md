@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Rake Dwell Time at Sidings (Deep Dive)
 - **Name:** Rake Dwell Time at Sidings (Deep Dive)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RDT-D
 
 ## 2. Definition

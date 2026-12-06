@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Facility Utilization (Teaching Spaces)
 - **Name:** Facility Utilization (Teaching Spaces)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FUTS
 
 ## 2. Definition

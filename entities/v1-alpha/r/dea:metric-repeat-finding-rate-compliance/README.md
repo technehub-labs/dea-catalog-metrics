@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Repeat Finding Rate (Compliance)** (RF
 - **Name:** Repeat Finding Rate (Compliance)
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** RFRC
 
 ## 2. Definition

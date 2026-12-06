@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Pull Request Cycle Time** (PRCT) in th
 - **Name:** Pull Request Cycle Time
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** PRCT
 
 ## 2. Definition

@@ -8,7 +8,7 @@ Candidate Performance Metric record for **Feature Importance Stability** (FIIMP)
 - **Name:** Feature Importance Stability
 - **Type:** Metric
 - **Version:** 1.1.0
-- **Lifecycle:** candidate
+- **Lifecycle:** admitted
 - **Short form:** FIIMP
 
 ## 2. Definition
