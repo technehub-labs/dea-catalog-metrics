@@ -35,7 +35,6 @@ TCR = (Eligible tasks accepted by committed due time / Eligible tasks due in the
 - **Management significance:** operational, managerial
 - **Measurable entity kind:** `dea:BusinessProcess`
 - **Reputability tier:** emerging
-- **Domain:** process_performance
 
 ## Determination rules
 
