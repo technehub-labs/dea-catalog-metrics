@@ -314,27 +314,6 @@ signatures:
   records: []
 - signature:
     subject_classification:
-    - operations
-    purpose_classification:
-    - effectiveness
-    - performance
-    orientation_classification: null
-    scope_classification:
-    - process
-    directionality: higher_is_better
-  members: 1
-  candidates: 1
-  held_by_admitted: false
-  ready_candidates: 0
-  records:
-  - id: dea:metric-task-completion-rate
-    blockers:
-    - missing_subject_concept
-    - missing_measurement_nature
-    - missing_orientation_classification
-    - missing_measurement_nature_detail
-- signature:
-    subject_classification:
     - product_or_service
     purpose_classification:
     - compliance
@@ -3095,26 +3074,6 @@ signatures:
   held_by_admitted: true
   ready_candidates: 0
   records: []
-- signature:
-    subject_classification:
-    - operations
-    purpose_classification:
-    - efficiency
-    orientation_classification: null
-    scope_classification:
-    - process
-    directionality: lower_is_better
-  members: 1
-  candidates: 1
-  held_by_admitted: false
-  ready_candidates: 0
-  records:
-  - id: dea:metric-cost-per-task
-    blockers:
-    - missing_subject_concept
-    - missing_measurement_nature
-    - missing_orientation_classification
-    - missing_measurement_nature_detail
 - signature:
     subject_classification:
     - sustainability
@@ -61614,6 +61573,26 @@ signatures:
   records: []
 - signature:
     subject_classification:
+    - operations
+    purpose_classification:
+    - efficiency
+    orientation_classification: null
+    scope_classification:
+    - process
+    directionality: lower_is_better
+  members: 1
+  candidates: 1
+  held_by_admitted: false
+  ready_candidates: 0
+  records:
+  - id: dea:metric-cost-per-task
+    blockers:
+    - missing_subject_concept
+    - missing_measurement_nature
+    - missing_orientation_classification
+    - missing_measurement_nature_detail
+- signature:
+    subject_classification:
     - sustainability
     purpose_classification:
     - capacity
@@ -62144,6 +62123,27 @@ signatures:
   held_by_admitted: true
   ready_candidates: 0
   records: []
+- signature:
+    subject_classification:
+    - operations
+    purpose_classification:
+    - effectiveness
+    - performance
+    orientation_classification: null
+    scope_classification:
+    - process
+    directionality: higher_is_better
+  members: 1
+  candidates: 1
+  held_by_admitted: false
+  ready_candidates: 0
+  records:
+  - id: dea:metric-task-completion-rate
+    blockers:
+    - missing_subject_concept
+    - missing_measurement_nature
+    - missing_orientation_classification
+    - missing_measurement_nature_detail
 - signature:
     subject_classification:
     - product_or_service
