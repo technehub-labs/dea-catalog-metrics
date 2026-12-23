@@ -13,12 +13,12 @@ Candidate Performance Metric record for **Task Completion Rate** (TCR) in the Op
 
 ## 2. Definition
 
-Task Completion Rate (TCR) measures the proportion of eligible tasks assigned to a BusinessProcess and due in a reporting period that reach the process's defined acceptance state no later than their committed completion time. It is calculated as accepted eligible tasks completed by their committed due time divided by eligible tasks due in the reporting period, expressed as a percentage. Higher values indicate more reliable execution against commitments, provided the acceptance criteria and task cohort remain consistent.
+Task Completion Rate (TCR) measures the proportion of eligible tasks attributed to a declared measurement subject (BusinessProcess, Actor, or Role) and due in a reporting period that reach the applicable acceptance state no later than their committed completion time. The subject-specific cohort is determined by explicit task assignment or attribution; a process-level result is never inferred or distributed to an Actor or Role. It is calculated as eligible tasks accepted by committed due time divided by eligible tasks due in the reporting period, expressed as a percentage. Higher values indicate more reliable execution against commitments when acceptance criteria and cohort rules remain consistent.
 
 ## Formula
 
 ```
-TCR = (Eligible tasks accepted by committed due time / Eligible tasks due in the reporting period) × 100
+TCR(S) = (Eligible tasks attributed to S and accepted by committed due time / Eligible tasks attributed to S and due in the reporting period) × 100
 ```
 
 ## Unit
@@ -33,25 +33,35 @@ TCR = (Eligible tasks accepted by committed due time / Eligible tasks due in the
 - **Scope classification:** process
 - **Directionality:** higher_is_better
 - **Management significance:** operational, managerial
-- **Measurable entity kind:** `dea:BusinessProcess`
+- **Measurable entity kind:** `dea:Actor` (primary dual-anchor subject)
+- **Intended subjects:** `dea:Actor`, `dea:Role`, `dea:BusinessProcess`
 - **Reputability tier:** emerging
+
+## Subject attribution rules
+
+- **BusinessProcess:** include tasks assigned to the measured BusinessProcess.
+- **Actor:** include only tasks directly assigned or otherwise explicitly attributed to the measured Actor.
+- **Role:** include tasks assigned to the measured Role, or attributed through an Actor's temporal `dea:fulfills` relationship valid for the task assignment or execution interval.
+- Do not copy, divide, weight, or infer an Actor or Role result from a process-level aggregate.
+- The task acceptance contract and subject-specific attribution rule must be disclosed and evidenced.
 
 ## Determination rules
 
-- Count each eligible task once, in the cohort whose committed due time falls within the reporting period.
-- Count a task in the numerator only when the process's declared acceptance criteria are satisfied by its committed due time.
+- Count each eligible task once in the reporting cohort for the measured subject.
+- Count a task in the numerator only when the applicable task acceptance criteria are satisfied by its committed due time.
 - Exclude a task only when it is cancelled or withdrawn before its committed due time.
 - Failed, abandoned, cancelled-after-due, and incomplete tasks remain in the denominator.
 - Finalize the period only after the measurement implementation's disclosed acceptance and late-arrival window closes.
-- If no eligible tasks are due in the period, report the metric as not computable, not zero or 100 percent.
+- If no eligible tasks are due in the period for the subject, report the metric as not computable, not zero or 100 percent.
 
 ## Attribution and limitations
 
 The definition is informed by the UpBench completion-rate approach, which requires all critical and important rubric criteria to pass before a job is considered complete: https://www.upwork.com/static/webflow/assets/webflow-human-agent-productivity-index/upbench_paper_v6.pdf
 
-The measured BusinessProcess owns the task cohort and acceptance contract. This Metric does not itself define universal acceptance criteria, assess quality beyond those criteria, or attribute a process result to an Actor or Role.
+Actor and Role results require explicit task attribution evidence. A BusinessProcess aggregate is not a substitute for a direct Actor or Role measurement.
 
 ## Provenance
 
 - **Established by:** CR-MET-026 on 2026-12-23
+- **Applicability amendment:** CR-MET-027 on 2026-12-23
 - **Evidence:** UpBench, Human-Agent Productivity Index, section 5.2.1
