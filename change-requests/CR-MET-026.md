@@ -84,9 +84,9 @@ These sources support the measurement design; they do not establish universal th
 1. Both records exist at the CR-MET-024 id-derived paths, with YAML and matching record README.
 2. Both remain `candidate`; neither is admitted by this CR.
 3. Both have a valid current measurable-entity kind (`dea:BusinessProcess`), process scope, formula, unit reference, provenance, and measurement evidence.
-4. Task Completion Rate counts accepted tasks meeting the committed due time; its cohort and cancellation rules are explicit.
-5. Cost per Task retains failed/retried work in the numerator and uses accepted completed tasks in the denominator; cost allocation and double-counting controls are explicit.
-6. The generated `CATALOG.yaml` includes both candidate records and its counts reconcile to 4,435 total / 4,407 admitted / 28 candidate.
+4. Task Completion Rate counts accepted tasks meeting the committed due time; its cohort and cancellation rules are explicit, and a zero-task denominator is reported as not computable.
+5. Cost per Task retains failed/retried work in the numerator and uses accepted completed tasks in the denominator; cost allocation and double-counting controls are explicit, and a zero-success denominator is reported as not computable.
+6. Generated `CATALOG.yaml`, `classifications/subject-concepts.yaml`, and `classifications/admission-readiness.yaml` projections are current; the registry counts reconcile to 4,435 total / 4,407 admitted / 28 candidate, and the readiness report records both new candidates with their admission blockers.
 7. The full repository gate suite and CI pass. No gate result is claimed until actually run.
 8. #20 remains open until the PR is merged and validated. Actor Utilization remains a separately tracked blocker.
 
