@@ -1,0 +1,62 @@
+id: dea:metric-cost-per-task
+name: Cost per Task
+type: Metric
+description: Cost per Task (CPT) measures the fully attributed cost of executing an eligible BusinessProcess task cohort divided by the number of tasks in that cohort accepted as complete under the process's declared acceptance criteria. The cost numerator includes successful and unsuccessful attempts, retries, execution infrastructure, tools, platform operations, human oversight, escalation, correction, and rework, with shared costs included only through a disclosed allocation method. Lower values indicate greater cost efficiency only when the task definition, acceptance contract, cost boundary, allocation policy, and reporting cohort remain comparable.
+abbreviation: CPT
+unit: currency
+version: 1.0.0
+lifecycle_status: candidate
+subject_classification:
+- operations
+purpose_classification:
+- efficiency
+scope_classification:
+- process
+directionality: lower_is_better
+management_significance:
+- operational
+- managerial
+measurable_entity_kind: dea:BusinessProcess
+reputability_tier: emerging
+unit_ref: dea:unit-currency
+calculation_definition: Total attributable cost of the task cohort / Accepted completed tasks in the cohort
+formula_definition:
+  formula_id: dea:formula-cost-per-task
+  expression: CPT = Total attributable cost of the task cohort / Accepted completed tasks in the cohort
+  inputs:
+  - name: Total attributable cost of the task cohort
+    description: Sum of attributable costs for all attempts and supporting work in the defined cohort, including failed attempts, retries, tools, infrastructure, platform operations, human oversight, escalation, correction, and rework.
+  - name: Accepted completed tasks in the cohort
+    description: Distinct tasks in the cohort accepted under the BusinessProcess completion criteria.
+  operators:
+  - division
+  parameters: []
+  unit_semantics:
+    input_units: []
+    output_unit: dea:unit-currency
+  validation_rules:
+  - Costs from successful and unsuccessful attempts remain in the numerator.
+  - Count each accepted completed task once in the denominator.
+  - Shared and fixed costs require a disclosed and consistently applied allocation method.
+  - Cost categories must be mutually exclusive; the same labor or platform cost must not be counted twice.
+  - Currency, task definition, acceptance contract, cohort, and cost boundary must remain consistent for comparison.
+  version: 1.0.0
+metadata:
+  established_by: CR-MET-026
+  established_at: '2026-12-23'
+  change_history:
+  - cr: CR-MET-026
+    date: '2026-12-23'
+    change: Initial candidate specification; process-level applicability only.
+domain: process_performance
+subject_concept: dea:subject-cost_per_task
+measurement_nature: numeric
+quality:
+  measurement_evidence:
+  - 'Google Cloud, Unit Economics and Continuous FinOps Operations (2026), section 5.4: cost per successful task includes failed attempts, retries, and abandoned interactions. https://services.google.com/fh/files/misc/google_cloud_unit_economics_of_agentic_ai_2026.pdf'
+  - 'CHAI, Testing and Evaluation Framework, Cost-per-Success: inference, retry, tool, and infrastructure cost divided by successful tasks. https://rai-content.chai.org/en/latest/agentic/t%26e-framework.html'
+  - 'McKinsey, Where AI agents pay off: A practical guide to the economics of agentic workflows: fully loaded workflow cost includes human oversight and operating costs. https://www.mckinsey.com/capabilities/quantumblack/our-insights/where-ai-agents-pay-off-a-practical-guide-to-the-economics-of-agentic-workflows'
+  known_limitations:
+  - Currency and included cost categories are determined by the measurement implementation and must be disclosed.
+  - Allocation of shared/fixed costs is policy-dependent and can materially affect comparability.
+  - This Metric measures BusinessProcess task economics and does not attribute cost directly to an Actor or Role.
