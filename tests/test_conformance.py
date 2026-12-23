@@ -385,3 +385,31 @@ def test_normalizer_canonicalises_aliases_and_is_idempotent():
     assert not conflicts4
     assert out["subject_classification"] == ["a"]
     assert "subject_area" not in out
+
+
+def test_cr_met_027_direct_actor_role_applicability_is_explicit():
+    """CR-MET-027: direct subject applicability is explicit, never inferred."""
+    import yaml
+
+    records = {mid: metric for mid, metric in load_metrics()}
+    expected_subjects = {"dea:Actor", "dea:Role", "dea:BusinessProcess"}
+    for mid in [
+        "dea:metric-task-completion-rate",
+        "dea:metric-cost-per-task",
+    ]:
+        metric = records[mid]
+        assert metric["lifecycle_status"] == "candidate"
+        assert metric["measurable_entity_kind"] == "dea:Actor"
+        applicability = metric["applicability"]
+        assert set(applicability["intended_subjects"]) == expected_subjects
+        assert applicability.get("excluded_subjects", []) == []
+        formula = metric["formula_definition"]["expression"]
+        assert "(S)" in formula
+        rules = "\n".join(metric["formula_definition"]["validation_rules"])
+        assert "process-level aggregate" in rules
+        assert "Actor" in rules and "Role" in rules
+
+    schema = yaml.safe_load((BASE / "schemas" / "entity.schema.json").read_text())
+    subject_enum = schema["properties"]["measurable_entity_kind"]["enum"]
+    assert len(subject_enum) == 18
+    assert {"dea:Actor", "dea:Role"}.issubset(set(subject_enum))
