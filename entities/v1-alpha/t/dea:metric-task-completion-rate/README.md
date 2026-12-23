@@ -43,6 +43,7 @@ TCR = (Eligible tasks accepted by committed due time / Eligible tasks due in the
 - Exclude a task only when it is cancelled or withdrawn before its committed due time.
 - Failed, abandoned, cancelled-after-due, and incomplete tasks remain in the denominator.
 - Finalize the period only after the measurement implementation's disclosed acceptance and late-arrival window closes.
+- If no eligible tasks are due in the period, report the metric as not computable, not zero or 100 percent.
 
 ## Attribution and limitations
 
