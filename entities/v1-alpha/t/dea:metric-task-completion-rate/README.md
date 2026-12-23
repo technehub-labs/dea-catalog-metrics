@@ -18,7 +18,7 @@ Task Completion Rate (TCR) measures the proportion of eligible tasks attributed 
 ## Formula
 
 ```
-TCR(S) = (Eligible tasks attributed to S and accepted by committed due time / Eligible tasks attributed to S and due in the reporting period) × 100
+TCR = (Eligible tasks attributed to subject S and accepted by committed due time / Eligible tasks attributed to subject S and due in the reporting period) × 100
 ```
 
 ## Unit
