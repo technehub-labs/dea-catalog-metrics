@@ -15280,8 +15280,9 @@ catalog:
       The cost numerator includes successful and unsuccessful attempts, retries, execution
       infrastructure, tools, platform operations, human oversight, escalation, correction,
       and rework, with shared costs included only through a disclosed allocation method.
-      Lower values indicate greater cost efficiency only when the task definition, acceptance
-      contract, cost boundary, allocation policy, and reporting cohort remain comparable.
+      Lower values indicate greater cost efficiency only when the task definition,
+      acceptance contract, cost boundary, allocation policy, and reporting cohort
+      remain comparable.
     abbreviation: CPT
     unit: currency
     lifecycle_status: candidate
@@ -66014,10 +66015,10 @@ catalog:
     description: Task Completion Rate (TCR) measures the proportion of eligible tasks
       assigned to a BusinessProcess and due in a reporting period that reach the process's
       defined acceptance state no later than their committed completion time. It is
-      calculated as accepted eligible tasks completed by their committed due time divided
-      by eligible tasks due in the reporting period, expressed as a percentage. Higher
-      values indicate more reliable execution against commitments, provided the acceptance
-      criteria and task cohort remain consistent.
+      calculated as accepted eligible tasks completed by their committed due time
+      divided by eligible tasks due in the reporting period, expressed as a percentage.
+      Higher values indicate more reliable execution against commitments, provided
+      the acceptance criteria and task cohort remain consistent.
     abbreviation: TCR
     unit: percent
     lifecycle_status: candidate
