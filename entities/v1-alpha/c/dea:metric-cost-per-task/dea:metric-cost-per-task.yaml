@@ -48,7 +48,6 @@ metadata:
   - cr: CR-MET-026
     date: '2026-12-23'
     change: Initial candidate specification; process-level applicability only.
-domain: process_performance
 subject_concept: dea:subject-cost_per_task
 measurement_nature: numeric
 quality:
