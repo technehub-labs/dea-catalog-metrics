@@ -1,7 +1,7 @@
 id: dea:metric-task-completion-rate
 name: Task Completion Rate
 type: Metric
-description: Task Completion Rate (TCR) measures the proportion of eligible tasks assigned to a BusinessProcess and due in a reporting period that reach the process's defined acceptance state no later than their committed completion time. It is calculated as accepted eligible tasks completed by their committed due time divided by eligible tasks due in the reporting period, expressed as a percentage. Higher values indicate more reliable execution against commitments, provided the acceptance criteria and task cohort remain consistent.
+description: Task Completion Rate (TCR) measures the proportion of eligible tasks attributed to a declared measurement subject (BusinessProcess, Actor, or Role) and due in a reporting period that reach the applicable acceptance state no later than their committed completion time. The subject-specific cohort is determined by explicit task assignment or attribution; a process-level result is never inferred or distributed to an Actor or Role. It is calculated as eligible tasks accepted by committed due time divided by eligible tasks due in the reporting period, expressed as a percentage. Higher values indicate more reliable execution against commitments when acceptance criteria and cohort rules remain consistent.
 abbreviation: TCR
 unit: percent
 version: 1.0.0
@@ -17,18 +17,24 @@ directionality: higher_is_better
 management_significance:
 - operational
 - managerial
-measurable_entity_kind: dea:BusinessProcess
+measurable_entity_kind: dea:Actor
+applicability:
+  intended_subjects:
+  - dea:Actor
+  - dea:Role
+  - dea:BusinessProcess
+  excluded_subjects: []
 reputability_tier: emerging
 unit_ref: dea:unit-ratio-percent
-calculation_definition: (Eligible tasks accepted by committed due time / Eligible tasks due in the reporting period) × 100
+calculation_definition: (Eligible tasks attributed to subject S and accepted by committed due time / Eligible tasks attributed to S and due in the reporting period) × 100
 formula_definition:
   formula_id: dea:formula-task-completion-rate
-  expression: TCR = (Eligible tasks accepted by committed due time / Eligible tasks due in the reporting period) × 100
+  expression: TCR(S) = (Eligible tasks attributed to S and accepted by committed due time / Eligible tasks attributed to S and due in the reporting period) × 100
   inputs:
-  - name: Eligible tasks accepted by committed due time
-    description: Distinct eligible tasks in the reporting cohort that satisfy the process acceptance criteria no later than the committed due time.
-  - name: Eligible tasks due in the reporting period
-    description: Distinct eligible tasks assigned to the BusinessProcess whose committed due time falls in the reporting period, excluding only tasks cancelled or withdrawn before that due time.
+  - name: Eligible tasks attributed to S and accepted by committed due time
+    description: Distinct eligible tasks explicitly assigned or attributed to subject S in the reporting cohort that satisfy the applicable task acceptance criteria no later than the committed due time.
+  - name: Eligible tasks attributed to S and due in the reporting period
+    description: Distinct eligible tasks explicitly assigned or attributed to subject S whose committed due time falls in the reporting period, excluding only tasks cancelled or withdrawn before that due time.
   operators:
   - division
   - multiplication
@@ -37,11 +43,15 @@ formula_definition:
     input_units: []
     output_unit: dea:unit-ratio-percent
   validation_rules:
-  - Each task is counted once in the reporting cohort.
-  - A task is complete only when the process acceptance criteria are satisfied; output emission alone is insufficient.
+  - Each task is counted once in the reporting cohort for the measured subject.
+  - BusinessProcess cohorts use tasks assigned to that BusinessProcess; Actor cohorts require direct task assignment or evidenced attribution to that Actor.
+  - Role cohorts require direct assignment to that Role or attribution through an Actor's temporal dea:fulfills relationship valid for the task assignment or execution interval.
+  - A process-level aggregate MUST NOT be copied, divided, weighted, or otherwise inferred into an Actor or Role result.
+  - The task acceptance criteria and the subject-specific attribution rule must be disclosed and evidenced.
+  - A task is complete only when the applicable task acceptance criteria are satisfied; output emission alone is insufficient.
   - Failed, abandoned, cancelled-after-due, and incomplete tasks remain in the denominator and do not enter the numerator.
   - The reporting result is finalized only after the disclosed acceptance and late-arrival window closes.
-  - If no eligible tasks are due in the reporting period, report the metric as not computable; do not substitute zero or 100 percent.
+  - If no eligible tasks are due in the period for subject S, report the metric as not computable; do not substitute zero or 100 percent.
   version: 1.0.0
 metadata:
   established_by: CR-MET-026
@@ -49,11 +59,15 @@ metadata:
   change_history:
   - cr: CR-MET-026
     date: '2026-12-23'
-    change: Initial candidate specification; process-level applicability only.
+    change: Initial candidate specification, initially process-anchored.
+  - cr: CR-MET-027
+    date: '2026-12-23'
+    change: Added explicit Actor, Role, and BusinessProcess applicability with subject-relative cohort and attribution rules.
 quality:
   measurement_evidence:
   - 'UpBench, Human-Agent Productivity Index, section 5.2.1 Completion Rate: jobs count as completed only when required rubric criteria pass. https://www.upwork.com/static/webflow/assets/webflow-human-agent-productivity-index/upbench_paper_v6.pdf'
   known_limitations:
   - The acceptance contract and task cohort must be defined by the measured BusinessProcess; this Metric does not supply universal acceptance criteria.
+  - Actor and Role results require explicit task attribution evidence; process aggregates cannot be used as substitutes.
   - Results depend on committed due-time quality and the disclosed post-period acceptance/late-arrival window.
   - This Metric measures process-level task completion and does not attribute outcomes to an Actor or Role.
