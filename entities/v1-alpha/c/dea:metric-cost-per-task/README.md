@@ -18,7 +18,7 @@ Cost per Task (CPT) measures the fully attributed cost of executing an eligible 
 ## Formula
 
 ```
-CPT(S) = Total attributable cost of tasks attributed to S / Accepted completed tasks attributed to S
+CPT = Total attributable cost of tasks attributed to subject S / Accepted completed tasks attributed to subject S
 ```
 
 ## Unit
