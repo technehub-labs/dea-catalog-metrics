@@ -15274,17 +15274,15 @@ catalog:
     last_modified: '2026-12-06'
   - id: dea:metric-cost-per-task
     name: Cost per Task
-    description: Cost per Task (CPT) measures the fully attributed cost of
-      executing an eligible task cohort assigned to a declared measurement
-      subject (BusinessProcess, Actor, or Role), divided by the number of tasks
-      in that cohort accepted as complete under the applicable acceptance
-      criteria. The cost numerator includes successful and unsuccessful
-      attempts, retries, execution infrastructure, tools, platform operations,
-      human oversight, escalation, correction, and rework, with shared costs
-      included only through a disclosed allocation method. Lower values indicate
-      greater cost efficiency only when task definition, acceptance contract,
-      attribution rule, cost boundary, allocation policy, and reporting cohort
-      remain comparable.
+    description: Cost per Task (CPT) measures the fully attributed cost of executing
+      an eligible task cohort assigned to a declared measurement subject (BusinessProcess,
+      Actor, or Role), divided by the number of tasks in that cohort accepted as complete
+      under the applicable acceptance criteria. The cost numerator includes successful
+      and unsuccessful attempts, retries, execution infrastructure, tools, platform
+      operations, human oversight, escalation, correction, and rework, with shared
+      costs included only through a disclosed allocation method. Lower values indicate
+      greater cost efficiency only when task definition, acceptance contract, attribution
+      rule, cost boundary, allocation policy, and reporting cohort remain comparable.
     abbreviation: CPT
     unit: currency
     lifecycle_status: candidate
@@ -66014,16 +66012,15 @@ catalog:
     last_modified: '2026-12-06'
   - id: dea:metric-task-completion-rate
     name: Task Completion Rate
-    description: Task Completion Rate (TCR) measures the proportion of eligible
-      tasks attributed to a declared measurement subject (BusinessProcess,
-      Actor, or Role) and due in a reporting period that reach the applicable
-      acceptance state no later than their committed completion time. The
-      subject-specific cohort is determined by explicit task assignment or
-      attribution; a process-level result is never inferred or distributed to an
-      Actor or Role. It is calculated as eligible tasks accepted by committed
-      due time divided by eligible tasks due in the reporting period, expressed
-      as a percentage. Higher values indicate more reliable execution against
-      commitments when acceptance criteria and cohort rules remain consistent.
+    description: Task Completion Rate (TCR) measures the proportion of eligible tasks
+      attributed to a declared measurement subject (BusinessProcess, Actor, or Role)
+      and due in a reporting period that reach the applicable acceptance state no
+      later than their committed completion time. The subject-specific cohort is determined
+      by explicit task assignment or attribution; a process-level result is never
+      inferred or distributed to an Actor or Role. It is calculated as eligible tasks
+      accepted by committed due time divided by eligible tasks due in the reporting
+      period, expressed as a percentage. Higher values indicate more reliable execution
+      against commitments when acceptance criteria and cohort rules remain consistent.
     abbreviation: TCR
     unit: percent
     lifecycle_status: candidate
