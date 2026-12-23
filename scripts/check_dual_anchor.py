@@ -38,6 +38,16 @@ def main():
         kind = m.get("measurable_entity_kind")
         if kind not in MEASURABLE_KINDS:
             findings.append(f"{mid}: measurable_entity_kind {kind!r} not in CR-MET-007/CR-MET-025 18-type set")
+        applicability = m.get("applicability") or {}
+        intended = applicability.get("intended_subjects") or []
+        excluded = applicability.get("excluded_subjects") or []
+        for subject in intended + excluded:
+            if subject not in MEASURABLE_KINDS:
+                findings.append(f"{mid}: applicability subject {subject!r} is not in the 18-type subject vocabulary")
+        if len(intended) != len(set(intended)):
+            findings.append(f"{mid}: applicability.intended_subjects contains duplicates")
+        if len(excluded) != len(set(excluded)):
+            findings.append(f"{mid}: applicability.excluded_subjects contains duplicates")
         tier = m.get("reputability_tier")
         if tier not in REPUTABILITY_TIERS:
             findings.append(f"{mid}: reputability_tier {tier!r} not in 5-value enum")
