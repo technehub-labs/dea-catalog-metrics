@@ -1,0 +1,61 @@
+id: dea:metric-task-completion-rate
+name: Task Completion Rate
+type: Metric
+description: Task Completion Rate (TCR) measures the proportion of eligible tasks assigned to a BusinessProcess and due in a reporting period that reach the process's defined acceptance state no later than their committed completion time. It is calculated as accepted eligible tasks completed by their committed due time divided by eligible tasks due in the reporting period, expressed as a percentage. Higher values indicate more reliable execution against commitments, provided the acceptance criteria and task cohort remain consistent.
+abbreviation: TCR
+unit: percent
+version: 1.0.0
+lifecycle_status: candidate
+subject_classification:
+- operations
+purpose_classification:
+- performance
+- effectiveness
+scope_classification:
+- process
+directionality: higher_is_better
+management_significance:
+- operational
+- managerial
+measurable_entity_kind: dea:BusinessProcess
+reputability_tier: emerging
+unit_ref: dea:unit-ratio-percent
+calculation_definition: (Eligible tasks accepted by committed due time / Eligible tasks due in the reporting period) × 100
+formula_definition:
+  formula_id: dea:formula-task-completion-rate
+  expression: TCR = (Eligible tasks accepted by committed due time / Eligible tasks due in the reporting period) × 100
+  inputs:
+  - name: Eligible tasks accepted by committed due time
+    description: Distinct eligible tasks in the reporting cohort that satisfy the process acceptance criteria no later than the committed due time.
+  - name: Eligible tasks due in the reporting period
+    description: Distinct eligible tasks assigned to the BusinessProcess whose committed due time falls in the reporting period, excluding only tasks cancelled or withdrawn before that due time.
+  operators:
+  - division
+  - multiplication
+  parameters: []
+  unit_semantics:
+    input_units: []
+    output_unit: dea:unit-ratio-percent
+  validation_rules:
+  - Each task is counted once in the reporting cohort.
+  - A task is complete only when the process acceptance criteria are satisfied; output emission alone is insufficient.
+  - Failed, abandoned, cancelled-after-due, and incomplete tasks remain in the denominator and do not enter the numerator.
+  - The reporting result is finalized only after the disclosed acceptance and late-arrival window closes.
+  version: 1.0.0
+metadata:
+  established_by: CR-MET-026
+  established_at: '2026-12-23'
+  change_history:
+  - cr: CR-MET-026
+    date: '2026-12-23'
+    change: Initial candidate specification; process-level applicability only.
+domain: process_performance
+subject_concept: dea:subject-task_completion
+measurement_nature: numeric
+quality:
+  measurement_evidence:
+  - 'UpBench, Human-Agent Productivity Index, section 5.2.1 Completion Rate: jobs count as completed only when required rubric criteria pass. https://www.upwork.com/static/webflow/assets/webflow-human-agent-productivity-index/upbench_paper_v6.pdf'
+  known_limitations:
+  - The acceptance contract and task cohort must be defined by the measured BusinessProcess; this Metric does not supply universal acceptance criteria.
+  - Results depend on committed due-time quality and the disclosed post-period acceptance/late-arrival window.
+  - This Metric measures process-level task completion and does not attribute outcomes to an Actor or Role.
