@@ -53,7 +53,7 @@ The measurement implementation MUST identify the subject reference and cohort ru
 
 The subject-relative formula is:
 
-`TCR(S) = (Eligible tasks attributed to S and accepted by committed due time / Eligible tasks attributed to S and due in the reporting period) × 100`
+`TCR = (Eligible tasks attributed to subject S and accepted by committed due time / Eligible tasks attributed to subject S and due in the reporting period) × 100`
 
 Acceptance is determined by the task's declared acceptance contract in its BusinessProcess context. The numerator, denominator, cancellation rules, reporting-period finalization window, and zero-denominator semantics from CR-MET-026 remain in force.
 
@@ -61,7 +61,7 @@ Acceptance is determined by the task's declared acceptance contract in its Busin
 
 The subject-relative formula is:
 
-`CPT(S) = Total attributable cost of tasks attributed to S / Accepted completed tasks attributed to S`
+`CPT = Total attributable cost of tasks attributed to subject S / Accepted completed tasks attributed to subject S`
 
 The cost boundary includes successful and unsuccessful attempts, retries, tools, infrastructure, platform operations, human oversight, escalation, correction, and rework. Shared costs require a disclosed allocation method; cost categories MUST remain mutually exclusive. Actor, Role, and BusinessProcess views are separate subject views and MUST NOT be summed as though they were disjoint cost pools. If attribution cannot be established, the result is not computable.
 
