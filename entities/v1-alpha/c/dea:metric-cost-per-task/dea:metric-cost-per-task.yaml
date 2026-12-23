@@ -40,6 +40,7 @@ formula_definition:
   - Shared and fixed costs require a disclosed and consistently applied allocation method.
   - Cost categories must be mutually exclusive; the same labor or platform cost must not be counted twice.
   - Currency, task definition, acceptance contract, cohort, and cost boundary must remain consistent for comparison.
+  - If the cohort has no accepted completed tasks, report CPT as not computable; report total cohort cost and accepted-task count separately rather than substituting zero or infinity.
   version: 1.0.0
 metadata:
   established_by: CR-MET-026
