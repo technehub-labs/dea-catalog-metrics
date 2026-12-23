@@ -1,9 +1,9 @@
 catalog:
   abbreviation: PM
   counts:
-    total: 4433
+    total: 4435
     admitted: 4407
-    candidate: 26
+    candidate: 28
   description: 'Reference catalog for Performance Metric (PM) entities. Authority:
     CR-MET-009 (catalog-establishment). Aligns with dea:PerformanceMetric in dea-metamodel
     (CR-MET-001 binding).'
@@ -15272,6 +15272,17 @@ catalog:
     directionality: lower_is_better
     path: entities/v1-alpha/c/dea:metric-cost-per-student/dea:metric-cost-per-student.yaml
     last_modified: '2026-12-06'
+  - id: dea:metric-cost-per-task
+    name: Cost per Task
+    description: "Cost per Task (CPT) measures the fully attributed cost of executing an eligible BusinessProcess task cohort divided by the number of tasks in that cohort accepted as complete under the process's declared acceptance criteria. The cost numerator includes successful and unsuccessful attempts, retries, execution infrastructure, tools, platform operations, human oversight, escalation, correction, and rework, with shared costs included only through a disclosed allocation method. Lower values indicate greater cost efficiency only when the task definition, acceptance contract, cost boundary, allocation policy, and reporting cohort remain comparable."
+    abbreviation: CPT
+    unit: currency
+    lifecycle_status: candidate
+    subject_classification:
+    - operations
+    directionality: lower_is_better
+    path: entities/v1-alpha/c/dea:metric-cost-per-task/dea:metric-cost-per-task.yaml
+    last_modified: '2026-12-23'
   - id: dea:metric-cost-per-tonne-collected
     name: Cost per Tonne Collected
     description: Cost per Tonne Collected (CPTC) captures how efficiently resources
@@ -65991,6 +66002,17 @@ catalog:
     directionality: lower_is_better
     path: entities/v1-alpha/t/dea:metric-tariff-complexity-complaint-rate/dea:metric-tariff-complexity-complaint-rate.yaml
     last_modified: '2026-12-06'
+  - id: dea:metric-task-completion-rate
+    name: Task Completion Rate
+    description: "Task Completion Rate (TCR) measures the proportion of eligible tasks assigned to a BusinessProcess and due in a reporting period that reach the process's defined acceptance state no later than their committed completion time. It is calculated as accepted eligible tasks completed by their committed due time divided by eligible tasks due in the reporting period, expressed as a percentage. Higher values indicate more reliable execution against commitments, provided the acceptance criteria and task cohort remain consistent."
+    abbreviation: TCR
+    unit: percent
+    lifecycle_status: candidate
+    subject_classification:
+    - operations
+    directionality: higher_is_better
+    path: entities/v1-alpha/t/dea:metric-task-completion-rate/dea:metric-task-completion-rate.yaml
+    last_modified: '2026-12-23'
   - id: dea:metric-task-success-rate-ux
     name: Task Success Rate (UX)
     description: A UX & Design Systems indicator, Task Success Rate (UX) (TSR-UX)
