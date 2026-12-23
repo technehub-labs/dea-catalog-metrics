@@ -2752,6 +2752,9 @@ concepts:
 - concept: dea:subject-cost_per_student
   subject_phrase: cost_per_student
   records: 1
+- concept: dea:subject-cost_per_task
+  subject_phrase: cost_per_task
+  records: 1
 - concept: dea:subject-cost_per_tonne_collected
   subject_phrase: cost_per_tonne_collected
   records: 1
@@ -11766,6 +11769,9 @@ concepts:
   records: 1
 - concept: dea:subject-tariff_complexity_complaint
   subject_phrase: tariff_complexity_complaint
+  records: 1
+- concept: dea:subject-task_completion
+  subject_phrase: task_completion
   records: 1
 - concept: dea:subject-task_success_rate_ux
   subject_phrase: task_success_rate_ux

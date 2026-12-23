@@ -95,13 +95,24 @@ def test_corpus_matches_the_seed_workbook():
         assert row_number >= 7, f"{mid}: provenance row {row_number} is inside the header block"
 
 
-def test_metamodel_pointer_migrated_to_performance_metric():
+def test_metamodel_pointer_matches_canonical_opendeam_allocation():
+    """The consumer pointer must use the entity identity allocated by OpenDEAM.
+
+    CR-MET-026 does not own or redefine the metamodel identity. The canonical
+    OpenDEAM v0.9.3 allocation identifies this catalogue's Performance Metric
+    entity as dea:entity-metric (class alias MTR) in measurement-dimension.
+    """
     import yaml
     pointer = yaml.safe_load((BASE / "metamodel-pointer.yaml").read_text())
-    assert pointer["metamodel"]["entity_id"] == "dea:PerformanceMetric", \
-        f"metamodel-pointer.entity_id must be dea:PerformanceMetric (got {pointer['metamodel']['entity_id']})"
-    assert "dea:entity-metric" in (pointer["metamodel"].get("legacy_ids") or []), \
-        "metamodel-pointer must preserve legacy_id dea:entity-metric"
+    metamodel = pointer["metamodel"]
+    assert metamodel["entity_id"] == "dea:entity-metric", (
+        "metamodel-pointer.entity_id must match the canonical OpenDEAM "
+        f"allocation (expected dea:entity-metric, got {metamodel['entity_id']})"
+    )
+    assert metamodel["version"] == "v0.9.3"
+    assert metamodel["class_alias"] == "MTR"
+    assert metamodel["dimension"] == "measurement-dimension"
+    assert metamodel["scope_layers"] == ["L1", "L2", "L3", "L4", "L5"]
 
 
 def test_dual_anchor_required_for_admitted():
@@ -259,7 +270,7 @@ def _alias_map():
 
 
 def test_alias_registry_resolves_to_schema_properties():
-    """CR-MET-015 D8.1/D8.2: every alias resolves to a declared schema property
+    """CR-MET-015 D8.1/D8.2. Every alias resolves to a declared schema property
     and no alias collides with a canonical property name."""
     import json
     declared = set(json.loads((BASE / "schemas" / "entity.schema.json").read_text())["properties"])
