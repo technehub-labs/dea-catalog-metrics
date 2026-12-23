@@ -1,8 +1,8 @@
 """CR-MET-009 Gate 6: check_dual_anchor.py.
 
 CR-MET-009 Q14 binding disposition: BOTH anchors are required for
-admitted records. Anchor 1 = measurable_entity_kind (one of the 16
-CR-MET-007 cross-domain subject types). Anchor 2 = reputability_tier
+admitted records. Anchor 1 = measurable_entity_kind (one of the 18
+CR-MET-007/CR-MET-025 eligible measurement-subject types). Anchor 2 = reputability_tier
 (5-value enum). For candidate records the anchors are informational.
 """
 from __future__ import annotations
@@ -22,7 +22,7 @@ MEASURABLE_KINDS = {
     "dea:Outcome", "dea:StrategicObjective", "dea:ValueStream",
     "dea:OrganizationalUnit", "dea:DataEntity", "dea:Service",
     "dea:ApplicationComponent", "dea:AssessmentDimension", "dea:Control",
-    "dea:Policy", "dea:Risk", "dea:MaturityModel", "dea:AIMLModel",
+    "dea:Policy", "dea:Risk", "dea:MaturityModel", "dea:AIMLModel", "dea:Actor", "dea:Role",
 }
 REPUTABILITY_TIERS = {
     "industry_standard", "framework_derived", "sectoral_standard",
@@ -37,7 +37,7 @@ def main():
             continue
         kind = m.get("measurable_entity_kind")
         if kind not in MEASURABLE_KINDS:
-            findings.append(f"{mid}: measurable_entity_kind {kind!r} not in CR-MET-007 16-type set")
+            findings.append(f"{mid}: measurable_entity_kind {kind!r} not in CR-MET-007/CR-MET-025 18-type set")
         tier = m.get("reputability_tier")
         if tier not in REPUTABILITY_TIERS:
             findings.append(f"{mid}: reputability_tier {tier!r} not in 5-value enum")
