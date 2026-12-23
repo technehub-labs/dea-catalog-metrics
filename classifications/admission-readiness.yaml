@@ -7922,7 +7922,6 @@ signatures:
   held_by_admitted: true
   ready_candidates: 0
   records: []
-
 - signature:
     subject_classification:
     - product_or_service
