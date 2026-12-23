@@ -28,7 +28,7 @@ unit_ref: dea:unit-currency
 calculation_definition: Total attributable cost of tasks attributed to subject S / Accepted completed tasks attributed to S
 formula_definition:
   formula_id: dea:formula-cost-per-task
-  expression: CPT(S) = Total attributable cost of tasks attributed to S / Accepted completed tasks attributed to S
+  expression: CPT = Total attributable cost of tasks attributed to subject S / Accepted completed tasks attributed to subject S
   inputs:
   - name: Total attributable cost of tasks attributed to S
     description: Sum of attributable costs for all attempts and supporting work in the task cohort explicitly assigned or attributed to subject S, including failed attempts, retries, tools, infrastructure, platform operations, human oversight, escalation, correction, and rework.
