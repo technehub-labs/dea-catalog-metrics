@@ -42,6 +42,7 @@ CPT = Total attributable cost of the task cohort / Accepted completed tasks in t
 - Count each accepted completed task once in the denominator.
 - Allocate shared/fixed costs only through a disclosed and consistent method.
 - Keep cost categories mutually exclusive to prevent double counting.
+- If no tasks in the cohort are accepted as complete, report CPT as not computable; report total cost and accepted-task count separately, not zero or infinity.
 - Preserve the same currency, task definition, acceptance contract, cohort, and cost boundary when comparing results.
 
 ## Attribution and limitations
