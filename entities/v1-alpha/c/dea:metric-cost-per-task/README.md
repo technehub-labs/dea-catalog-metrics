@@ -35,7 +35,6 @@ CPT = Total attributable cost of the task cohort / Accepted completed tasks in t
 - **Management significance:** operational, managerial
 - **Measurable entity kind:** `dea:BusinessProcess`
 - **Reputability tier:** emerging
-- **Domain:** process_performance
 
 ## Determination rules
 
