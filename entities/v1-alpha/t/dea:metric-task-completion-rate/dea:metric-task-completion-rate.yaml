@@ -29,7 +29,7 @@ unit_ref: dea:unit-ratio-percent
 calculation_definition: (Eligible tasks attributed to subject S and accepted by committed due time / Eligible tasks attributed to S and due in the reporting period) × 100
 formula_definition:
   formula_id: dea:formula-task-completion-rate
-  expression: TCR(S) = (Eligible tasks attributed to S and accepted by committed due time / Eligible tasks attributed to S and due in the reporting period) × 100
+  expression: TCR = (Eligible tasks attributed to subject S and accepted by committed due time / Eligible tasks attributed to subject S and due in the reporting period) × 100
   inputs:
   - name: Eligible tasks attributed to S and accepted by committed due time
     description: Distinct eligible tasks explicitly assigned or attributed to subject S in the reporting cohort that satisfy the applicable task acceptance criteria no later than the committed due time.
