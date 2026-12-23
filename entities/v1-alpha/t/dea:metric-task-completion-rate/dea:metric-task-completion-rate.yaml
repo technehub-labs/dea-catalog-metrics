@@ -41,6 +41,7 @@ formula_definition:
   - A task is complete only when the process acceptance criteria are satisfied; output emission alone is insufficient.
   - Failed, abandoned, cancelled-after-due, and incomplete tasks remain in the denominator and do not enter the numerator.
   - The reporting result is finalized only after the disclosed acceptance and late-arrival window closes.
+  - If no eligible tasks are due in the reporting period, report the metric as not computable; do not substitute zero or 100 percent.
   version: 1.0.0
 metadata:
   established_by: CR-MET-026
