@@ -404,7 +404,7 @@ def test_cr_met_027_direct_actor_role_applicability_is_explicit():
         assert set(applicability["intended_subjects"]) == expected_subjects
         assert applicability.get("excluded_subjects", []) == []
         formula = metric["formula_definition"]["expression"]
-        assert "(S)" in formula
+        assert "subject S" in formula
         rules = "\n".join(metric["formula_definition"]["validation_rules"])
         assert "process-level aggregate" in rules
         assert "Actor" in rules and "Role" in rules
