@@ -33,7 +33,7 @@ def test_gate_passes(gate):
         capture_output=True, text=True, cwd=str(BASE),
     )
     assert result.returncode == 0, (
-        f"{gate} FAILED\nstdout: {result.stdout}\nstderr: {result.stderr}"
+        f"{gate} FAILED\\nstdout: {result.stdout}\\nstderr: {result.stderr}"
     )
     assert "PASS" in result.stdout
     assert "0 findings" in result.stdout or "0 MECE" in result.stdout or "0 directionality" in result.stdout or "0 dual-anchor" in result.stdout
@@ -95,13 +95,24 @@ def test_corpus_matches_the_seed_workbook():
         assert row_number >= 7, f"{mid}: provenance row {row_number} is inside the header block"
 
 
-def test_metamodel_pointer_migrated_to_performance_metric():
+def test_metamodel_pointer_matches_canonical_opendeam_allocation():
+    """The consumer pointer must use the entity identity allocated by OpenDEAM.
+
+    CR-MET-026 does not own or redefine the metamodel identity. The canonical
+    OpenDEAM v0.9.3 allocation identifies this catalogue's Performance Metric
+    entity as dea:entity-metric (class alias MTR) in measurement-dimension.
+    """
     import yaml
     pointer = yaml.safe_load((BASE / "metamodel-pointer.yaml").read_text())
-    assert pointer["metamodel"]["entity_id"] == "dea:PerformanceMetric", \
-        f"metamodel-pointer.entity_id must be dea:PerformanceMetric (got {pointer['metamodel']['entity_id']})"
-    assert "dea:entity-metric" in (pointer["metamodel"].get("legacy_ids") or []), \
-        "metamodel-pointer must preserve legacy_id dea:entity-metric"
+    metamodel = pointer["metamodel"]
+    assert metamodel["entity_id"] == "dea:entity-metric", (
+        "metamodel-pointer.entity_id must match the canonical OpenDEAM "
+        f"allocation (expected dea:entity-metric, got {metamodel['entity_id']})"
+    )
+    assert metamodel["version"] == "v0.9.3"
+    assert metamodel["class_alias"] == "MTR"
+    assert metamodel["dimension"] == "measurement-dimension"
+    assert metamodel["scope_layers"] == ["L1", "L2", "L3", "L4", "L5"]
 
 
 def test_dual_anchor_required_for_admitted():
@@ -111,10 +122,10 @@ def test_dual_anchor_required_for_admitted():
         m = yaml.safe_load(p.read_text())
         if m.get("lifecycle_status") != "admitted":
             continue
-        assert m.get("measurable_entity_kind"), \
+        assert m.get("measurable_entity_kind"), \\
             f"{m['id']} must declare measurable_entity_kind (CR-MET-009 §9 dual anchor 1)"
-        assert m.get("reputability_tier"), \
-            f"{m['id']} must declare reputability_tier (CR-MET-009 §9 dual anchor 2)"
+        assert m.get("reputability_tier"), \\
+            f"{m['id']} must declare reputability_tier (CR-MET-009 §9 dual anchor 2)
 
 
 def _norm_metamodel_required():
@@ -157,7 +168,7 @@ def test_schema_supersets_dea_metamodel_metric_json():
                   "subject_classification", "purpose_classification",
                   "scope_classification",
                   "directionality", "management_significance"]:
-        assert field in required, \
+        assert field in required, \\
             f"entity.schema.json required fields must include {field!r} (got {sorted(required)})"
 
     # CR-MET-016: the admission-time fields are required of every record that
@@ -193,7 +204,7 @@ def test_5_classification_axes_present():
     for name in ["subject-classifications", "purpose-classifications",
                  "orientation-classifications", "scope-classifications",
                  "management-significance-classifications"]:
-        assert (classifications / f"{name}.yaml").exists(), \
+        assert (classifications / f"{name}.yaml").exists(), \\
             f"classifications/{name}.yaml missing (CR-MET-002 binding)"
 
 
@@ -229,7 +240,7 @@ def test_readme_definition_matches_description():
         desc = m.get("description")
         assert desc, f"{m['id']}: missing required description (CR-MET-014)"
         readme = (p.parent / "README.md").read_text()
-        match = re.search(r"##\s*\d+\.\s*Definition\s*\n+(.*?)(?=\n##|\Z)", readme, re.S)
+        match = re.search(r"##\\s*\\d+\\.\\s*Definition\\s*\\n+(.*?)(?=\\n##|\\Z)", readme, re.S)
         assert match, f"{m['id']}: README has no 'Definition' section"
         assert _norm_ws(match.group(1)) == _norm_ws(desc), (
             f"{m['id']}: README Definition and YAML description diverge; "
@@ -259,7 +270,7 @@ def _alias_map():
 
 
 def test_alias_registry_resolves_to_schema_properties():
-    """CR-MET-015 D8.1/D8.2: every alias resolves to a declared schema property
+    """CR-MET-015 D8.1/D8.2. Every alias resolves to a declared schema property
     and no alias collides with a canonical property name."""
     import json
     declared = set(json.loads((BASE / "schemas" / "entity.schema.json").read_text())["properties"])
