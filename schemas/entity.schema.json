@@ -178,8 +178,8 @@
     },
     "measurable_entity_kind": {
       "type": "string",
-      "enum": ["dea:BusinessCapability", "dea:BusinessProcess", "dea:BusinessService", "dea:Outcome", "dea:StrategicObjective", "dea:ValueStream", "dea:OrganizationalUnit", "dea:DataEntity", "dea:Service", "dea:ApplicationComponent", "dea:AssessmentDimension", "dea:Control", "dea:Policy", "dea:Risk", "dea:MaturityModel", "dea:AIMLModel"],
-      "description": "CR-MET-009 Q14 dual-anchor: anchor 1 -- measurable-entity kind from the 16 CR-MET-007 cross-domain types."
+      "enum": ["dea:BusinessCapability", "dea:BusinessProcess", "dea:BusinessService", "dea:Outcome", "dea:StrategicObjective", "dea:ValueStream", "dea:OrganizationalUnit", "dea:DataEntity", "dea:Service", "dea:ApplicationComponent", "dea:AssessmentDimension", "dea:Control", "dea:Policy", "dea:Risk", "dea:MaturityModel", "dea:AIMLModel", "dea:Actor", "dea:Role"],
+      "description": "CR-MET-009 Q14 dual-anchor: anchor 1 -- measurable-entity kind from the 18 CR-MET-007/CR-MET-025 eligible measurement-subject types."
     },
     "reputability_tier": {
       "type": "string",
@@ -190,8 +190,8 @@
       "type": "object",
       "description": "CR-MET-007 cross-domain applicability declaration.",
       "properties": {
-        "intended_subjects": { "type": "array", "items": { "type": "string" } },
-        "excluded_subjects": { "type": "array", "items": { "type": "string" } }
+        "intended_subjects": { "type": "array", "uniqueItems": true, "items": { "type": "string", "enum": ["dea:BusinessCapability", "dea:BusinessProcess", "dea:BusinessService", "dea:Outcome", "dea:StrategicObjective", "dea:ValueStream", "dea:OrganizationalUnit", "dea:DataEntity", "dea:Service", "dea:ApplicationComponent", "dea:AssessmentDimension", "dea:Control", "dea:Policy", "dea:Risk", "dea:MaturityModel", "dea:AIMLModel", "dea:Actor", "dea:Role"] } },
+        "excluded_subjects": { "type": "array", "uniqueItems": true, "items": { "type": "string", "enum": ["dea:BusinessCapability", "dea:BusinessProcess", "dea:BusinessService", "dea:Outcome", "dea:StrategicObjective", "dea:ValueStream", "dea:OrganizationalUnit", "dea:DataEntity", "dea:Service", "dea:ApplicationComponent", "dea:AssessmentDimension", "dea:Control", "dea:Policy", "dea:Risk", "dea:MaturityModel", "dea:AIMLModel", "dea:Actor", "dea:Role"] } }
       }
     },
     "designations": {

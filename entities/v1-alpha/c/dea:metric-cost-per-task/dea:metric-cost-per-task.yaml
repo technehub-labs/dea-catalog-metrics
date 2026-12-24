@@ -1,7 +1,7 @@
 id: dea:metric-cost-per-task
 name: Cost per Task
 type: Metric
-description: Cost per Task (CPT) measures the fully attributed cost of executing an eligible BusinessProcess task cohort divided by the number of tasks in that cohort accepted as complete under the process's declared acceptance criteria. The cost numerator includes successful and unsuccessful attempts, retries, execution infrastructure, tools, platform operations, human oversight, escalation, correction, and rework, with shared costs included only through a disclosed allocation method. Lower values indicate greater cost efficiency only when the task definition, acceptance contract, cost boundary, allocation policy, and reporting cohort remain comparable.
+description: Cost per Task (CPT) measures the fully attributed cost of executing an eligible task cohort assigned to a declared measurement subject (BusinessProcess, Actor, or Role), divided by the number of tasks in that cohort accepted as complete under the applicable acceptance criteria. The cost numerator includes successful and unsuccessful attempts, retries, execution infrastructure, tools, platform operations, human oversight, escalation, correction, and rework, with shared costs included only through a disclosed allocation method. Lower values indicate greater cost efficiency only when task definition, acceptance contract, attribution rule, cost boundary, allocation policy, and reporting cohort remain comparable.
 abbreviation: CPT
 unit: currency
 version: 1.0.0
@@ -16,18 +16,24 @@ directionality: lower_is_better
 management_significance:
 - operational
 - managerial
-measurable_entity_kind: dea:BusinessProcess
+measurable_entity_kind: dea:Actor
+applicability:
+  intended_subjects:
+  - dea:Actor
+  - dea:Role
+  - dea:BusinessProcess
+  excluded_subjects: []
 reputability_tier: emerging
 unit_ref: dea:unit-currency
-calculation_definition: Total attributable cost of the task cohort / Accepted completed tasks in the cohort
+calculation_definition: Total attributable cost of tasks attributed to subject S / Accepted completed tasks attributed to S
 formula_definition:
   formula_id: dea:formula-cost-per-task
-  expression: CPT = Total attributable cost of the task cohort / Accepted completed tasks in the cohort
+  expression: CPT = Total attributable cost of tasks attributed to subject S / Accepted completed tasks attributed to subject S
   inputs:
-  - name: Total attributable cost of the task cohort
-    description: Sum of attributable costs for all attempts and supporting work in the defined cohort, including failed attempts, retries, tools, infrastructure, platform operations, human oversight, escalation, correction, and rework.
-  - name: Accepted completed tasks in the cohort
-    description: Distinct tasks in the cohort accepted under the BusinessProcess completion criteria.
+  - name: Total attributable cost of tasks attributed to S
+    description: Sum of attributable costs for all attempts and supporting work in the task cohort explicitly assigned or attributed to subject S, including failed attempts, retries, tools, infrastructure, platform operations, human oversight, escalation, correction, and rework.
+  - name: Accepted completed tasks attributed to S
+    description: Distinct tasks in the subject-specific cohort accepted under the applicable task completion criteria.
   operators:
   - division
   parameters: []
@@ -35,12 +41,15 @@ formula_definition:
     input_units: []
     output_unit: dea:unit-currency
   validation_rules:
-  - Costs from successful and unsuccessful attempts remain in the numerator.
+  - Costs from successful and unsuccessful attempts remain in the numerator for the measured subject.
+  - BusinessProcess cohorts use tasks assigned to that BusinessProcess; Actor cohorts require direct task assignment or evidenced cost attribution to that Actor.
+  - Role cohorts require direct assignment to that Role or attribution through an Actor's temporal dea:fulfills relationship valid for the task assignment or execution interval.
+  - A process-level aggregate MUST NOT be copied, divided, weighted, or otherwise inferred into an Actor or Role result.
+  - Shared or fixed costs require a disclosed, consistently applied allocation method; cost categories must be mutually exclusive.
+  - Costs assigned to Actor, Role, and BusinessProcess views are separate subject views and MUST NOT be summed as disjoint cost pools without reconciliation.
   - Count each accepted completed task once in the denominator.
-  - Shared and fixed costs require a disclosed and consistently applied allocation method.
-  - Cost categories must be mutually exclusive; the same labor or platform cost must not be counted twice.
-  - Currency, task definition, acceptance contract, cohort, and cost boundary must remain consistent for comparison.
-  - If the cohort has no accepted completed tasks, report CPT as not computable; report total cohort cost and accepted-task count separately rather than substituting zero or infinity.
+  - Currency, task definition, acceptance contract, attribution rule, cohort, and cost boundary must remain consistent for comparison.
+  - If no tasks in the cohort are accepted as complete for subject S, report CPT as not computable; report total cohort cost and accepted-task count separately rather than substituting zero or infinity.
   version: 1.0.0
 metadata:
   established_by: CR-MET-026
@@ -48,7 +57,10 @@ metadata:
   change_history:
   - cr: CR-MET-026
     date: '2026-12-23'
-    change: Initial candidate specification; process-level applicability only.
+    change: Initial candidate specification, initially process-anchored.
+  - cr: CR-MET-027
+    date: '2026-12-23'
+    change: Added explicit Actor, Role, and BusinessProcess applicability with subject-relative cost attribution rules.
 quality:
   measurement_evidence:
   - 'Google Cloud, Unit Economics and Continuous FinOps Operations (2026), section 5.4: cost per successful task includes failed attempts, retries, and abandoned interactions. https://services.google.com/fh/files/misc/google_cloud_unit_economics_of_agentic_ai_2026.pdf'
@@ -57,4 +69,5 @@ quality:
   known_limitations:
   - Currency and included cost categories are determined by the measurement implementation and must be disclosed.
   - Allocation of shared/fixed costs is policy-dependent and can materially affect comparability.
+  - Actor and Role results require explicit task and cost attribution evidence; process aggregates cannot be used as substitutes.
   - This Metric measures BusinessProcess task economics and does not attribute cost directly to an Actor or Role.

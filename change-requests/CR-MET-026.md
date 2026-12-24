@@ -3,13 +3,13 @@
 | Field | Value |
 |---|---|
 | CR id | CR-MET-026 |
-| Status | Proposed |
+| Status | Implemented (PR #22; initial process-level tranche) |
 | Owner / Author | Emmanuel A. Otchere |
 | Reviewer | Emmanuel A. Otchere |
 | Date | 2026-12-23 |
 | Target repository | `technehub-labs/dea-catalog-metrics` |
 | Depends on | CR-MET-001/002/003/005/007/009/014/015/020/024/025 |
-| Related | dea-catalog-metrics #20; dea-metamodel #224 (Actor/Role measurement subjects); #225 (runtime Measurement/Baseline/PerformanceTarget binding) |
+| Related | dea-catalog-metrics #20; dea-metamodel CR-MET-025 / PR #227 (Actor/Role measurement subjects); #225 (runtime Measurement/Baseline/PerformanceTarget binding); CR-MET-027 (Metric consumer applicability adoption) |
 
 ## 1. Objective
 
@@ -24,15 +24,15 @@ Both are candidate records, not admitted metrics. Their current measurable subje
 
 ### R1 — Process-level subject only
 
-Both candidates use `measurable_entity_kind: dea:BusinessProcess` and process scope. The current CR-MET-007 subject set contains 16 types and does not include `dea:Actor` or `dea:Role`. No schema enum, subject list, or applicability rule is widened by this CR.
+Both candidates use `measurable_entity_kind: dea:BusinessProcess` and process scope. At this CR's initial landing, the consumer catalogue still used the 16-type CR-MET-007 vocabulary. The metamodel subsequently added `dea:Actor` and `dea:Role` under CR-MET-025 / PR #227. This CR's first tranche remains process-anchored; it does not itself implement the later consumer adoption.
 
 ### R2 — Actor/Role applicability is a later, conditional amendment
 
-If dea-metamodel #224 is ratified and implemented, a subsequent CR may add Actor/Role applicability to these same Metric identities, provided the metamodel relationship, catalogue schema, applicability validator, and consumer conformance rules all support it. That later change must distinguish a direct Actor/Role measurement from the process-level measurement defined here. No automatic inference from a process result to an Actor result is permitted.
+The metamodel prerequisite is now implemented by CR-MET-025 / PR #227. The subsequent consumer adoption is governed separately by CR-MET-027. That change must distinguish direct Actor/Role measurement from process-level measurement; no automatic inference from a process result to an Actor or Role result is permitted.
 
 ### R3 — Actor Utilization remains deferred
 
-Actor Utilization is not authored in this tranche. It is a cross-process capacity measure and has no valid single BusinessProcess subject. It remains blocked until #224 establishes Actor (and any required Role) as valid measurement subjects and the downstream measurement model supports those subjects.
+Actor Utilization is not authored in this tranche. It is a cross-process capacity measure and has no valid single BusinessProcess subject. CR-MET-025 has since established Actor/Role measurement-subject eligibility; Actor Utilization now requires a separate capacity-basis, availability-denominator, and attribution specification.
 
 ### R4 — Runtime records remain out of scope
 
@@ -92,8 +92,15 @@ These sources support the measurement design; they do not establish universal th
 
 ## 7. Explicit exclusions
 
-- No Actor or Role subject is added to the 16-type CR-MET-007 set.
+- This CR does not itself widen the consumer subject vocabulary; the metamodel extension was subsequently implemented under CR-MET-025, with consumer adoption handled by CR-MET-027.
 - No Actor Utilization Metric is authored or represented as process-level.
 - No runtime Measurement, Baseline, or PerformanceTarget records are added.
 - No benchmark threshold, target value, or baseline is invented.
 - No admitted status or industry-standard claim is made.
+
+
+## 8. Post-merge dependency reconciliation
+
+PR #22 merged on 2026-12-23 as commit `0057910b1c656434e9495fc6eef3d07368977bda`; both post-merge validation workflows passed. This implements the initial process-anchored candidate tranche.
+
+The former metamodel blocker, dea-metamodel #224, was fulfilled by CR-MET-025 / PR #227. The catalogue consumer adoption is separated into CR-MET-027 so the metamodel eligibility change is not conflated with Metric record applicability. Runtime record binding remains open under dea-metamodel #225.
