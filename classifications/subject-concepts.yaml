@@ -94,6 +94,9 @@ concepts:
 - concept: dea:subject-activity_based_costing
   subject_phrase: activity_based_costing
   records: 1
+- concept: dea:subject-actor_utilization
+  subject_phrase: actor_utilization
+  records: 1
 - concept: dea:subject-actuarial_data_quality
   subject_phrase: actuarial_data_quality
   records: 1

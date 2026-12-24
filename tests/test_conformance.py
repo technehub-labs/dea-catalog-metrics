@@ -413,3 +413,36 @@ def test_cr_met_027_direct_actor_role_applicability_is_explicit():
     subject_enum = schema["properties"]["measurable_entity_kind"]["enum"]
     assert len(subject_enum) == 18
     assert {"dea:Actor", "dea:Role"}.issubset(set(subject_enum))
+
+
+def test_cr_met_028_actor_utilization_is_cross_process_and_capacity_based():
+    """CR-MET-028: Actor Utilization has a direct Actor-only capacity basis."""
+    records = {mid: metric for mid, metric in load_metrics()}
+    metric = records["dea:metric-actor-utilization"]
+    assert metric["lifecycle_status"] == "candidate"
+    assert metric["version"] == "1.0.0"
+    assert metric["measurable_entity_kind"] == "dea:Actor"
+    assert metric["applicability"]["intended_subjects"] == ["dea:Actor"]
+    assert set(metric["applicability"]["excluded_subjects"]) == {"dea:Role", "dea:BusinessProcess"}
+    assert metric["directionality"] == "target_band"
+    assert metric["scope_classification"] == ["individual_subject"]
+    assert metric["purpose_classification"] == ["capacity", "efficiency"]
+    formula = metric["formula_definition"]
+    assert formula["expression"].startswith("AU =")
+    assert {item["name"] for item in formula["inputs"]} == {
+        "Occupied actor capacity-unit time",
+        "Available actor capacity-unit time",
+    }
+    rules = "\n".join(formula["validation_rules"])
+    for phrase in ["Concurrent work", "overlapping work", "not computable", "exceed 100", "process-level aggregates"]:
+        assert phrase.lower() in rules.lower()
+    assert metric["metadata"]["established_by"] == "CR-MET-028"
+    assert metric["quality"]["measurement_evidence"]
+
+    # This is not a rename or extension of the existing workforce/contact-centre metrics.
+    analyst = records["dea:metric-analyst-utilization-rate"]
+    occupancy = records["dea:metric-agent-occupancy-rate"]
+    assert analyst["measurable_entity_kind"] == "dea:BusinessProcess"
+    assert occupancy["measurable_entity_kind"] == "dea:BusinessProcess"
+    assert "Billable or Project Hours" in analyst["formula_definition"]["expression"]
+    assert "Handle Time" in occupancy["formula_definition"]["expression"]

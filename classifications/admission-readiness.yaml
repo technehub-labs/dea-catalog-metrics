@@ -2,11 +2,11 @@ version: 1.0.0
 authority: CR-MET-019
 generated_by: scripts/admission_readiness.py
 admitted: 4407
-candidates: 28
+candidates: 29
 blocker_free_candidates: 0
-distinct_signatures: 4434
-open_signatures: 27
-singleton_signatures: 26
+distinct_signatures: 4435
+open_signatures: 28
+singleton_signatures: 27
 contested_signatures: 1
 largest_contested_cluster: 2
 signatures:
@@ -480,6 +480,27 @@ signatures:
   held_by_admitted: true
   ready_candidates: 0
   records: []
+- signature:
+    subject_classification:
+    - operations
+    purpose_classification:
+    - capacity
+    - efficiency
+    orientation_classification: null
+    scope_classification:
+    - individual_subject
+    directionality: target_band
+  members: 1
+  candidates: 1
+  held_by_admitted: false
+  ready_candidates: 0
+  records:
+  - id: dea:metric-actor-utilization
+    blockers:
+    - missing_subject_concept
+    - missing_measurement_nature
+    - missing_orientation_classification
+    - missing_measurement_nature_detail
 - signature:
     subject_classification:
     - financial
