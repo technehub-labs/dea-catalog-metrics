@@ -70,4 +70,4 @@ quality:
   - Currency and included cost categories are determined by the measurement implementation and must be disclosed.
   - Allocation of shared/fixed costs is policy-dependent and can materially affect comparability.
   - Actor and Role results require explicit task and cost attribution evidence; process aggregates cannot be used as substitutes.
-  - This Metric measures BusinessProcess task economics and does not attribute cost directly to an Actor or Role.
+  - This Metric measures fully attributed task economics for the declared subject cohort. Actor and Role results require direct task and cost attribution evidence; no BusinessProcess aggregate may be substituted, and subject views are not automatically additive.

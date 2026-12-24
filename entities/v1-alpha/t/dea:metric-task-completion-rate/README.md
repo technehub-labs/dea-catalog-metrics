@@ -30,7 +30,7 @@ TCR = (Eligible tasks attributed to subject S and accepted by committed due time
 
 - **Subject classification:** operations
 - **Purpose classification:** performance, effectiveness
-- **Scope classification:** process
+- **Scope classification:** process (task/process cohort context; not an exclusive subject restriction)
 - **Directionality:** higher_is_better
 - **Management significance:** operational, managerial
 - **Measurable entity kind:** `dea:Actor` (primary dual-anchor subject)

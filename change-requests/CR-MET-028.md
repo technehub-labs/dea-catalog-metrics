@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | CR id | CR-MET-028 |
-| Status | Proposed |
+| Status | Implemented (PR #24; post-merge qualification passed) |
 | Owner / Author | Emmanuel A. Otchere |
 | Reviewer | Emmanuel A. Otchere |
 | Date | 2026-12-24 |
@@ -129,3 +129,10 @@ These references support the general capacity-utilization ratio and the need for
 - No runtime Measurement, Baseline, or PerformanceTarget records.
 - No admission or industry-standard claim.
 - No changes to the existing Analyst, Agent Occupancy, or Asset Utilization Metric records.
+
+
+## 7. Merge and qualification record
+
+PR #24 merged on 2026-12-24 as commit `2d5ea6928b2c366cfea567b4bc60530fb1c5f71e`. The post-merge `validate-allocation` workflow (run [#51480849125](https://github.com/technehub-labs/dea-catalog-metrics/actions/runs/51480849125)) and `validate-metrics` workflow (run [#51480849200](https://github.com/technehub-labs/dea-catalog-metrics/actions/runs/51480849200)) both completed successfully against that merge commit. Catalogue regeneration/currentness, seed fidelity, coverage and reconciliation projections, Gates 1–8, pytest, and allocation validation all passed.
+
+The candidate remains lifecycle `candidate`, reputability `emerging`, and version `1.0.0`. Merge and technical qualification do not constitute Metric admission or establish a benchmark.

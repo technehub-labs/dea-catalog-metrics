@@ -30,7 +30,7 @@ CPT = Total attributable cost of tasks attributed to subject S / Accepted comple
 
 - **Subject classification:** operations
 - **Purpose classification:** efficiency
-- **Scope classification:** process
+- **Scope classification:** process (task/process cohort context; not an exclusive subject restriction)
 - **Directionality:** lower_is_better
 - **Management significance:** operational, managerial
 - **Measurable entity kind:** `dea:Actor` (primary dual-anchor subject)
