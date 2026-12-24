@@ -532,14 +532,16 @@ catalog:
     last_modified: '2026-12-06'
   - id: dea:metric-actor-utilization
     name: Actor Utilization
-    description: Actor Utilization (AU) measures the proportion of an Actor's declared available execution
-      capacity that is occupied by assigned work during a reporting period. It is calculated as occupied
-      actor capacity-unit time divided by available actor capacity-unit time, expressed as a percentage.
-      Capacity-unit time integrates the Actor's time-varying usable capacity over the period; occupied capacity
-      is counted only while work executes or holds a capacity unit unavailable to other work. The capacity
-      basis, availability calendar, concurrency model, reservation policy, and attribution rules must be
-      disclosed. The metric is Actor-scoped across processes and does not infer utilization from process
-      aggregates. An agreed target band, rather than maximization, is used to interpret the result.
+    description: Actor Utilization (AU) measures the proportion of an Actor's declared
+      available execution capacity that is occupied by assigned work during a reporting
+      period. It is calculated as occupied actor capacity-unit time divided by available
+      actor capacity-unit time, expressed as a percentage. Capacity-unit time integrates
+      the Actor's time-varying usable capacity over the period; occupied capacity is counted
+      only while work executes or holds a capacity unit unavailable to other work. The
+      capacity basis, availability calendar, concurrency model, reservation policy, and
+      attribution rules must be disclosed. The metric is Actor-scoped across processes
+      and does not infer utilization from process aggregates. An agreed target band, rather
+      than maximization, is used to interpret the result.
     abbreviation: AU
     unit: percent
     lifecycle_status: candidate
