@@ -37,6 +37,8 @@ For this actor-performance tranche:
 - `applicability.intended_subjects` contains `dea:Actor`, `dea:Role`, and `dea:BusinessProcess`.
 - Existing process context and task acceptance semantics remain explicit.
 
+The retained `scope_classification: process` classifies the task/process cohort context inherited from CR-MET-026; it does not restrict the direct measurement subject to BusinessProcess. Direct Actor and Role subjects are governed by the 18-type subject vocabulary and the explicit `applicability.intended_subjects` declaration above. The Metric is calculated separately for each subject S under its own evidenced cohort and attribution rule.
+
 This does not admit either Metric or establish an industry standard.
 
 ### R3 — Subject-specific task cohort
