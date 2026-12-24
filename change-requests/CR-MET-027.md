@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | CR id | CR-MET-027 |
-| Status | Proposed |
+| Status | Implemented (PR #23; post-merge qualification passed) |
 | Owner / Author | Emmanuel A. Otchere |
 | Reviewer | Emmanuel A. Otchere |
 | Date | 2026-12-23 |
@@ -101,3 +101,10 @@ Actor Utilization is not added by this CR. It is a cross-process capacity measur
 - No runtime Measurement, Baseline, or PerformanceTarget record is created.
 - No result is inferred from a process aggregate to an Actor or Role.
 - No change is made to the metamodel's normative subject vocabulary; CR-MET-025 already established that vocabulary.
+
+
+## 7. Post-merge verification
+
+PR #23 merged on 2026-12-24 as commit `c8e528ffadc22d57c4026d11978374491f86b77a`. The post-merge `validate-allocation` workflow and `validate-metrics` workflow both completed successfully on that merge commit.
+
+The consumer catalogue now accepts direct Actor and Role applicability for the two CR-MET-026 task-performance candidate identities. Actor Utilization remains a separate cross-process candidate specification under CR-MET-028; it is not part of this CR.
