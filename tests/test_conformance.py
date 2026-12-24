@@ -434,7 +434,7 @@ def test_cr_met_028_actor_utilization_is_cross_process_and_capacity_based():
         "Available actor capacity-unit time",
     }
     rules = "\n".join(formula["validation_rules"])
-    for phrase in ["Concurrent work", "overlapping work", "not computable", "exceed 100", "process-level aggregates"]:
+    for phrase in ["Concurrent work", "overlapping work", "not computable", "exceeds 100", "process-level aggregates"]:
         assert phrase.lower() in rules.lower()
     assert metric["metadata"]["established_by"] == "CR-MET-028"
     assert metric["quality"]["measurement_evidence"]
