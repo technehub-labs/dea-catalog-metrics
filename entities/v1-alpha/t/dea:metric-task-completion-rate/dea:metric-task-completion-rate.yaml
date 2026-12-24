@@ -70,4 +70,4 @@ quality:
   - The acceptance contract and task cohort must be defined by the measured BusinessProcess; this Metric does not supply universal acceptance criteria.
   - Actor and Role results require explicit task attribution evidence; process aggregates cannot be used as substitutes.
   - Results depend on committed due-time quality and the disclosed post-period acceptance/late-arrival window.
-  - This Metric measures process-level task completion and does not attribute outcomes to an Actor or Role.
+  - This Metric measures acceptance-based completion of a subject-attributed task cohort. Actor and Role results require direct task attribution evidence; they do not establish causal contribution, and no BusinessProcess aggregate may be substituted.
